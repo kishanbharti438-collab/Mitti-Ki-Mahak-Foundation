@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="मिट्टी की महक फाउंडेशन - शिक्षा, भोजन, स्वास्थ्य और समाज सेवा की एक पहल।">
+<title>मिट्टी की महक फाउंडेशन | इंसानियत की खुशबू</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#26352c;background:#fff;line-height:1.6}
+header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0001}
+.nav{max-width:1150px;margin:auto;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-size:19px;font-weight:bold;color:#176b43}
+.logo span{display:block;font-size:11px;color:#777;font-weight:normal}
+nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+nav a{color:#26352c;text-decoration:none;font-size:14px;font-weight:bold}
+nav a:hover{color:#16834c}
+.lang{border:1px solid #16834c;background:white;color:#16834c;padding:7px 10px;border-radius:7px}
+.hero{background:linear-gradient(120deg,#0b5637,#16834c);color:white;padding:85px 20px;text-align:center}
+.hero h1{font-size:clamp(32px,6vw,55px);line-height:1.2;margin-bottom:18px}
+.hero p{font-size:18px;max-width:700px;margin:0 auto 25px;color:#e5f5eb}
+.btn{display:inline-block;padding:12px 23px;border-radius:7px;text-decoration:none;font-weight:bold;margin:5px}
+.btn-white{background:white;color:#176b43}
+.btn-outline{border:1px solid white;color:white}
+section{padding:65px 18px}
+.container{max-width:1100px;margin:auto}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:30px;color:#176b43;margin-bottom:8px}
+.heading p{color:#69756d}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about-art{background:#e8f5eb;border-radius:18px;padding:35px;text-align:center;font-size:85px}
+.about h2{font-size:30px;color:#176b43;margin-bottom:15px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{padding:25px;background:#fff;border-radius:14px;box-shadow:0 4px 20px #0000000c;border:1px solid #edf1ed}
+.card .emoji{font-size:42px}
+.card h3{color:#176b43;margin:12px 0}
+.green{background:#f0f8f2}
+.mission{background:#145c3c;color:white;text-align:center}
+.mission h2{font-size:30px;margin-bottom:15px}
+.mission p{max-width:760px;margin:auto;color:#e5f5eb}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.step{padding:20px;border:1px solid #ffffff55;border-radius:12px}
+.formbox{max-width:650px;margin:auto;background:white;padding:25px;border-radius:14px;box-shadow:0 4px 20px #0001}
+form input,form textarea,form select{width:100%;padding:13px;margin:8px 0 15px;border:1px solid #ccd6ce;border-radius:7px;font-size:15px}
+form button{background:#176b43;color:white;border:0;padding:13px 22px;border-radius:7px;font-size:16px;width:100%}
+.notice{background:#fff7df;border:1px solid #e8d79e;color:#654e16;padding:15px;border-radius:9px;margin:18px 0}
+.contact{text-align:center}
+footer{background:#123d2b;color:white;padding:35px 18px;text-align:center}
+footer p{color:#d5e6dc;margin:8px}
+footer a{color:white}
+@media(max-width:700px){
+ .nav{align-items:flex-start;flex-wrap:wrap}
+ nav{gap:12px}
+ nav a{font-size:13px}
+ .about{grid-template-columns:1fr}
+ .cards,.steps{grid-template-columns:1fr}
+ .hero{padding:65px 17px}
+ section{padding:48px 16px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="nav">
+<div class="logo">🌱 मिट्टी की महक फाउंडेशन
+<span>इंसानियत की खुशबू, सेवा का संकल्प</span></div>
+<nav>
+<a href="#home">होम</a>
+<a href="#about">हमारे बारे में</a>
+<a href="#work">हमारे कार्य</a>
+<a href="#volunteer">जुड़ें</a>
+<a href="#contact">संपर्क</a>
+<button class="lang" onclick="toggleLanguage()">English</button>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="hero" id="home">
+<h1 id="heroTitle">इंसानियत की खुशबू,<br>सेवा का संकल्प</h1>
+<p id="heroText">एक बेहतर समाज बनाने की छोटी-सी पहल। हमारा उद्देश्य जरूरतमंद लोगों तक शिक्षा, भोजन और स्वास्थ्य सहायता के अवसर पहुँचाना है।</p>
+<a class="btn btn-white" href="#about">हमारे बारे में जानें</a>
+<a class="btn btn-outline" href="#volunteer">हमसे जुड़ें</a>
+</div>
+
+<section id="about">
+<div class="container about">
+<div class="about-art">🤝🌱</div>
+<div>
+<h2>हमारा परिचय</h2>
+<p>मिट्टी की महक फाउंडेशन एक समाज सेवा की पहल है। हमारा सपना है कि हर जरूरतमंद व्यक्ति को सम्मान, सहयोग और आगे बढ़ने का अवसर मिले।</p>
+<br>
+<p>हम शिक्षा, भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग जैसे क्षेत्रों में सकारात्मक बदलाव लाने का संकल्प रखते हैं।</p>
+</div>
+</div>
+</section>
+
+<section class="green" id="work">
+<div class="container">
+<div class="heading">
+<h2>हमारे सेवा क्षेत्र</h2>
+<p>छोटे प्रयासों से बड़े बदलाव की ओर।</p>
+</div>
+<div class="cards">
+<div class="card">
+<div class="emoji">📚</div>
+<h3>शिक्षा सहायता</h3>
+<p>बच्चों की शिक्षा के प्रति जागरूकता और जरूरतमंद विद्यार्थियों को सहयोग देने की पहल।</p>
+</div>
+<div class="card">
+<div class="emoji">🍲</div>
+<h3>भोजन सेवा</h3>
+<p>जरूरतमंद परिवारों तक भोजन और राशन सहायता पहुँचाने का प्रयास।</p>
+</div>
+<div class="card">
+<div class="emoji">🏥</div>
+<h3>स्वास्थ्य जागरूकता</h3>
+<p>स्वास्थ्य संबंधी जानकारी, जागरूकता और जरूरतमंदों को उचित सहायता से जोड़ना।</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="mission">
+<div class="container">
+<h2>हमारा संकल्प</h2>
+<p>हम ऐसा समाज बनाना चाहते हैं जहाँ कोई भी व्यक्ति अकेला महसूस न करे। सेवा, सहयोग और इंसानियत ही हमारी सबसे बड़ी पहचान हो।</p>
+<div class="steps">
+<div class="step"><h3>❤️ सेवा</h3><p>जरूरतमंदों की मदद करना।</p></div>
+<div class="step"><h3>🤝 सहयोग</h3><p>लोगों को अच्छे कार्यों से जोड़ना।</p></div>
+<div class="step"><h3>🌱 बदलाव</h3><p>समाज में सकारात्मक बदलाव लाना।</p></div>
+</div>
+</div>
+</section>
+
+<section id="volunteer">
+<div class="container">
+<div class="heading">
+<h2>हमसे जुड़ें</h2>
+<p>आपका समय और सहयोग समाज के लिए उपयोगी हो सकता है।</p>
+</div>
+<div class="formbox">
+<form onsubmit="volunteerSubmit(event)">
+<label>आपका नाम</label>
+<input type="text" id="vname" placeholder="अपना नाम लिखें" required>
+<label>मोबाइल नंबर</label>
+<input type="tel" id="vphone" placeholder="मोबाइल नंबर लिखें" required>
+<label>आपका शहर</label>
+<input type="text" id="vcity" placeholder="शहर या गाँव का नाम">
+<label>आप कैसे जुड़ना चाहते हैं?</label>
+<select id="vtype">
+<option>स्वयंसेवक</option>
+<option>सेवा सहयोग</option>
+<option>सामाजिक अभियान</option>
+</select>
+<button type="submit">अपनी रुचि दर्ज करें</button>
+</form>
+<div id="formMessage"></div>
+<p style="font-size:12px;color:#777;margin-top:12px">यह अभी केवल डेमो फॉर्म है। जानकारी किसी सर्वर पर जमा नहीं होती।</p>
+</div>
+</div>
+</section>
+
+<section class="green">
+<div class="container">
+<div class="heading">
+<h2>पारदर्शिता और विश्वास</h2>
+<p>हर सामाजिक पहल में ईमानदारी और जवाबदेही जरूरी है।</p>
+</div>
+<div class="card">
+<h3>हमारी प्रतिबद्धता</h3>
+<p>फाउंडेशन के पंजीकरण, बैंक खाते, अधिकृत कार्यों और आवश्यक अनुमतियों की प्रक्रिया पूरी होने के बाद ही वास्तविक गतिविधियों और वित्तीय रिपोर्ट की जानकारी यहाँ प्रकाशित की जाएगी।</p>
+<p>हम बिना प्रमाण के दान, लाभार्थियों या खर्च के आँकड़े प्रकाशित नहीं करेंगे।</p>
+</div>
+<div class="notice">
+<strong>महत्वपूर्ण सूचना:</strong> फाउंडेशन का पंजीकरण और भुगतान व्यवस्था पूरी होने तक यह वेबसाइट जानकारी देने के लिए है। अभी इस वेबसाइट पर वास्तविक दान स्वीकार नहीं किया जा रहा है। 80G कर छूट या विदेशी दान की सुविधा का कोई दावा नहीं किया जा रहा है।
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container contact">
+<div class="heading">
+<h2>संपर्क करें</h2>
+<p>मिट्टी की महक फाउंडेशन</p>
+</div>
+<p>ईमेल: संपर्क विवरण जल्द अपडेट किया जाएगा।</p>
+<p>स्थान: भारत</p>
+<p>वेबसाइट: Mitti Ki Mahak Foundation</p>
+</div>
+</section>
+</main>
+
+<footer>
+<h2>🌱 मिट्टी की महक फाउंडेशन</h2>
+<p>इंसानियत की खुशबू, सेवा का संकल्प।</p>
+<p>© <span id="year"></span> Mitti Ki Mahak Foundation</p>
+<p>सभी अधिकार सुरक्षित।</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+
+function volunteerSubmit(event){
+ event.preventDefault();
+ document.getElementById("formMessage").innerHTML=
+ '<div class="notice">यह डेमो फॉर्म है। आपकी जानकारी कहीं भेजी या सेव नहीं हुई है। वास्तविक फॉर्म जल्द उपलब्ध होगा।</div>';
+}
+
+let english=false;
+function toggleLanguage(){
+ english=!english;
+ document.querySelector(".lang").textContent=english?"हिंदी":"English";
+ document.getElementById("heroTitle").innerHTML=english?"The fragrance of humanity,<br>A promise of service":"इंसानियत की खुशबू,<br>सेवा का संकल्प";
+ document.getElementById("heroText").textContent=english?
+ "A small initiative to build a better society through education, food and health awareness.":
+ "एक बेहतर समाज बनाने की छोटी-सी पहल। हमारा उद्देश्य जरूरतमंद लोगों तक शिक्षा, भोजन और स्वास्थ्य सहायता के अवसर पहुँचाना है।";
+}
+</script>
+
+</body>
+</html>
