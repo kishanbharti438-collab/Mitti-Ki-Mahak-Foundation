@@ -76,6 +76,7 @@ footer a{color:white}
 <nav>
 <a href="#home">होम</a>
 <a href="#about">हमारे बारे में</a>
+<a href="#team">हमारी टीम</a>
 <a href="#work">हमारे कार्य</a>
 <a href="#volunteer">जुड़ें</a>
 <a href="#faq">सवाल-जवाब</a>
@@ -107,6 +108,22 @@ footer a{color:white}
 <p id="founderMessage">“मेरा विश्वास है कि समाज में बदलाव की शुरुआत छोटे-छोटे अच्छे प्रयासों से होती है। मिट्टी की महक फाउंडेशन का उद्देश्य सेवा, सम्मान और सहयोग की भावना को आगे बढ़ाना है। हम हर कदम पारदर्शिता और जिम्मेदारी के साथ उठाने का संकल्प रखते हैं।”</p>
 <p id="founderSign" style="margin-top:12px;color:#176b43;font-weight:bold">— मिट्टी की महक फाउंडेशन की ओर से</p>
 </div>
+</div>
+</section>
+
+
+<section id="team">
+<div class="container">
+<div class="heading">
+<h2 id="teamTitle">हमारी टीम और सहयोग</h2>
+<p id="teamIntro">अच्छे काम की शुरुआत मिलकर चलने से होती है।</p>
+</div>
+<div class="cards">
+<div class="card"><div class="emoji">🤝</div><h3 id="teamRole1">स्वयंसेवक सहयोग</h3><p id="teamDesc1">समाज सेवा के कार्यों में समय और कौशल से सहयोग देने वाले लोग।</p></div>
+<div class="card"><div class="emoji">📚</div><h3 id="teamRole2">शिक्षा और जागरूकता</h3><p id="teamDesc2">शिक्षा और उपयोगी जानकारी को लोगों तक पहुँचाने में सहयोग।</p></div>
+<div class="card"><div class="emoji">🌱</div><h3 id="teamRole3">सेवा समन्वय</h3><p id="teamDesc3">भविष्य की सामाजिक पहलों को जिम्मेदारी से व्यवस्थित करने का प्रयास।</p></div>
+</div>
+<div class="notice" style="max-width:850px;margin:22px auto 0"><strong id="teamNoticeTitle">पारदर्शिता:</strong> <span id="teamNotice">वर्तमान में टीम के सदस्यों के नाम या तस्वीरें प्रकाशित नहीं की गई हैं। पुष्टि और सहमति मिलने के बाद ही वास्तविक परिचय जोड़े जाएँगे।</span></div>
 </div>
 </section>
 
@@ -262,8 +279,8 @@ function toggleLanguage() {
     ? '🌱 Mitti Ki Mahak Foundation<span>The fragrance of humanity, a commitment to service</span>'
     : '🌱 मिट्टी की महक फाउंडेशन<span>इंसानियत की खुशबू, सेवा का संकल्प</span>');
   many("nav a", english
-    ? ["Home", "About Us", "Our Work", "Join Us", "FAQs", "Contact"]
-    : ["होम", "हमारे बारे में", "हमारे कार्य", "जुड़ें", "सवाल-जवाब", "संपर्क"]);
+    ? ["Home", "About Us", "Our Team", "Our Work", "Join Us", "FAQs", "Contact"]
+    : ["होम", "हमारे बारे में", "हमारी टीम", "हमारे कार्य", "जुड़ें", "सवाल-जवाब", "संपर्क"]);
   set(".lang", english ? "हिंदी" : "English");
   setHTML("#heroTitle", english ? "The fragrance of humanity,<br>A promise of service" : "इंसानियत की खुशबू,<br>सेवा का संकल्प");
   set("#heroText", english
@@ -284,6 +301,17 @@ function toggleLanguage() {
     "मिट्टी की महक फाउंडेशन एक समाज सेवा की पहल है। हमारा सपना है कि हर जरूरतमंद व्यक्ति को सम्मान, सहयोग और आगे बढ़ने का अवसर मिले।",
     "हम शिक्षा, भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग जैसे क्षेत्रों में सकारात्मक बदलाव लाने का संकल्प रखते हैं।"
   ]);
+
+  set("#teamTitle", english ? "Our Team and Support" : "हमारी टीम और सहयोग");
+  set("#teamIntro", english ? "Good work begins when people work together." : "अच्छे काम की शुरुआत मिलकर चलने से होती है।");
+  set("#teamRole1", english ? "Volunteer Support" : "स्वयंसेवक सहयोग");
+  set("#teamDesc1", english ? "People contributing their time and skills to social service." : "समाज सेवा के कार्यों में समय और कौशल से सहयोग देने वाले लोग।");
+  set("#teamRole2", english ? "Education and Awareness" : "शिक्षा और जागरूकता");
+  set("#teamDesc2", english ? "Support in sharing education and useful information with people." : "शिक्षा और उपयोगी जानकारी को लोगों तक पहुँचाने में सहयोग।");
+  set("#teamRole3", english ? "Service Coordination" : "सेवा समन्वय");
+  set("#teamDesc3", english ? "An effort to organize future social initiatives responsibly." : "भविष्य की सामाजिक पहलों को जिम्मेदारी से व्यवस्थित करने का प्रयास।");
+  set("#teamNoticeTitle", english ? "Transparency:" : "पारदर्शिता:");
+  set("#teamNotice", english ? "Team member names and photos are not published at this stage. Real introductions will be added only after confirmation and consent." : "वर्तमान में टीम के सदस्यों के नाम या तस्वीरें प्रकाशित नहीं की गई हैं। पुष्टि और सहमति मिलने के बाद ही वास्तविक परिचय जोड़े जाएँगे。");
 
   set("#work .heading h2", english ? "Our Areas of Service" : "हमारे सेवा क्षेत्र");
   set("#work .heading p", english ? "Small efforts towards big changes." : "छोटे प्रयासों से बड़े बदलाव की ओर।");
