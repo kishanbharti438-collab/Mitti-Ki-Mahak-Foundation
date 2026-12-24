@@ -77,6 +77,7 @@ footer a{color:white}
 <a href="#home">होम</a>
 <a href="#about">हमारे बारे में</a>
 <a href="#team">हमारी टीम</a>
+<a href="#goals">उद्देश्य और योजनाएँ</a>
 <a href="#work">हमारे कार्य</a>
 <a href="#volunteer">जुड़ें</a>
 <a href="#faq">सवाल-जवाब</a>
@@ -124,6 +125,22 @@ footer a{color:white}
 <div class="card"><div class="emoji">🌱</div><h3 id="teamRole3">सेवा समन्वय</h3><p id="teamDesc3">भविष्य की सामाजिक पहलों को जिम्मेदारी से व्यवस्थित करने का प्रयास।</p></div>
 </div>
 <div class="notice" style="max-width:850px;margin:22px auto 0"><strong id="teamNoticeTitle">पारदर्शिता:</strong> <span id="teamNotice">वर्तमान में टीम के सदस्यों के नाम या तस्वीरें प्रकाशित नहीं की गई हैं। पुष्टि और सहमति मिलने के बाद ही वास्तविक परिचय जोड़े जाएँगे।</span></div>
+</div>
+</section>
+
+
+<section id="goals">
+<div class="container">
+<div class="heading">
+<h2 id="goalsTitle">हमारे उद्देश्य और भविष्य की योजनाएँ</h2>
+<p id="goalsIntro">हम योजनाबद्ध, जिम्मेदार और पारदर्शी तरीके से आगे बढ़ना चाहते हैं।</p>
+</div>
+<div class="cards">
+<div class="card"><div class="emoji">🎓</div><h3 id="goal1Title">शिक्षा के अवसर</h3><p id="goal1Text">बच्चों और युवाओं में शिक्षा के प्रति जागरूकता बढ़ाने तथा सीखने के अवसरों से जोड़ने की योजना।</p></div>
+<div class="card"><div class="emoji">🥗</div><h3 id="goal2Title">समुदाय का सहयोग</h3><p id="goal2Text">स्थानीय जरूरतों को समझकर भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग की पहल विकसित करना।</p></div>
+<div class="card"><div class="emoji">🌍</div><h3 id="goal3Title">जिम्मेदार विस्तार</h3><p id="goal3Text">उचित पंजीकरण, आवश्यक अनुमतियों और सक्षम टीम के बाद ही गतिविधियों को चरणबद्ध तरीके से आगे बढ़ाना।</p></div>
+</div>
+<div class="notice" style="max-width:900px;margin:24px auto 0"><strong id="roadmapLabel">आगे की राह:</strong> <span id="roadmapText">पहले कानूनी और प्रशासनिक तैयारी, फिर स्थानीय जरूरतों का आकलन, उसके बाद उपलब्ध संसाधनों के अनुसार छोटी और सत्यापित सेवा पहल। ये भविष्य की योजनाएँ हैं, अभी चल रहे कार्यक्रम नहीं।</span></div>
 </div>
 </section>
 
@@ -279,8 +296,8 @@ function toggleLanguage() {
     ? '🌱 Mitti Ki Mahak Foundation<span>The fragrance of humanity, a commitment to service</span>'
     : '🌱 मिट्टी की महक फाउंडेशन<span>इंसानियत की खुशबू, सेवा का संकल्प</span>');
   many("nav a", english
-    ? ["Home", "About Us", "Our Team", "Our Work", "Join Us", "FAQs", "Contact"]
-    : ["होम", "हमारे बारे में", "हमारी टीम", "हमारे कार्य", "जुड़ें", "सवाल-जवाब", "संपर्क"]);
+    ? ["Home", "About Us", "Our Team", "Goals & Plans", "Our Work", "Join Us", "FAQs", "Contact"]
+    : ["होम", "हमारे बारे में", "हमारी टीम", "उद्देश्य और योजनाएँ", "हमारे कार्य", "जुड़ें", "सवाल-जवाब", "संपर्क"]);
   set(".lang", english ? "हिंदी" : "English");
   setHTML("#heroTitle", english ? "The fragrance of humanity,<br>A promise of service" : "इंसानियत की खुशबू,<br>सेवा का संकल्प");
   set("#heroText", english
@@ -312,6 +329,17 @@ function toggleLanguage() {
   set("#teamDesc3", english ? "An effort to organize future social initiatives responsibly." : "भविष्य की सामाजिक पहलों को जिम्मेदारी से व्यवस्थित करने का प्रयास।");
   set("#teamNoticeTitle", english ? "Transparency:" : "पारदर्शिता:");
   set("#teamNotice", english ? "Team member names and photos are not published at this stage. Real introductions will be added only after confirmation and consent." : "वर्तमान में टीम के सदस्यों के नाम या तस्वीरें प्रकाशित नहीं की गई हैं। पुष्टि और सहमति मिलने के बाद ही वास्तविक परिचय जोड़े जाएँगे。");
+
+  set("#goalsTitle", english ? "Our Goals and Future Plans" : "हमारे उद्देश्य और भविष्य की योजनाएँ");
+  set("#goalsIntro", english ? "We aim to move forward in a planned, responsible and transparent way." : "हम योजनाबद्ध, जिम्मेदार और पारदर्शी तरीके से आगे बढ़ना चाहते हैं।");
+  set("#goal1Title", english ? "Education Opportunities" : "शिक्षा के अवसर");
+  set("#goal1Text", english ? "A plan to promote education awareness among children and young people and connect them with learning opportunities." : "बच्चों और युवाओं में शिक्षा के प्रति जागरूकता बढ़ाने तथा सीखने के अवसरों से जोड़ने की योजना।");
+  set("#goal2Title", english ? "Community Support" : "समुदाय का सहयोग");
+  set("#goal2Text", english ? "Developing initiatives for food, health awareness and social support after understanding local needs." : "स्थानीय जरूरतों को समझकर भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग की पहल विकसित करना।");
+  set("#goal3Title", english ? "Responsible Growth" : "जिम्मेदार विस्तार");
+  set("#goal3Text", english ? "Expanding activities step by step only after proper registration, required permissions and a capable team are in place." : "उचित पंजीकरण, आवश्यक अनुमतियों और सक्षम टीम के बाद ही गतिविधियों को चरणबद्ध तरीके से आगे बढ़ाना।");
+  set("#roadmapLabel", english ? "The Road Ahead:" : "आगे की राह:");
+  set("#roadmapText", english ? "First, legal and administrative preparation; then assessment of local needs; and only then small, verified service initiatives based on available resources. These are future plans, not ongoing programs." : "पहले कानूनी और प्रशासनिक तैयारी, फिर स्थानीय जरूरतों का आकलन, उसके बाद उपलब्ध संसाधनों के अनुसार छोटी और सत्यापित सेवा पहल। ये भविष्य की योजनाएँ हैं, अभी चल रहे कार्यक्रम नहीं।");
 
   set("#work .heading h2", english ? "Our Areas of Service" : "हमारे सेवा क्षेत्र");
   set("#work .heading p", english ? "Small efforts towards big changes." : "छोटे प्रयासों से बड़े बदलाव की ओर।");
