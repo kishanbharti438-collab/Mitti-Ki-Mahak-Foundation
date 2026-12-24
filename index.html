@@ -225,6 +225,16 @@ footer a{color:white}
 <p id="donateTransparencyText">भविष्य में प्राप्त दान और खर्च का सत्यापित रिकॉर्ड, लागू नियमों और दानदाताओं की गोपनीयता का ध्यान रखते हुए साझा किया जाएगा।</p>
 </div>
 </div>
+<div class="heading" style="margin-top:34px">
+<h2 id="donateStepsTitle">दान व्यवस्था शुरू करने के चरण</h2>
+<p id="donateStepsIntro">हर चरण की पुष्टि के बाद ही अगला कदम उठाया जाएगा।</p>
+</div>
+<div class="steps" style="color:#26352c">
+<div class="card"><h3 id="donateStep1Title">1. कानूनी पंजीकरण</h3><p id="donateStep1Text">संस्था का सही कानूनी स्वरूप और पंजीकरण पूरा करना।</p></div>
+<div class="card"><h3 id="donateStep2Title">2. बैंक और अनुमति</h3><p id="donateStep2Text">संस्था के नाम का बैंक खाता और लागू अनुमतियाँ सुनिश्चित करना।</p></div>
+<div class="card"><h3 id="donateStep3Title">3. सुरक्षित भुगतान</h3><p id="donateStep3Text">अधिकृत भुगतान सेवा, गोपनीयता और हिसाब-किताब की जाँच करना।</p></div>
+<div class="card"><h3 id="donateStep4Title">4. रसीद और रिपोर्ट</h3><p id="donateStep4Text">सत्यापित भुगतान के बाद क्रमांकित रसीद और पारदर्शी रिपोर्ट की व्यवस्था।</p></div>
+</div>
 <div class="notice" style="max-width:900px;margin:24px auto 0">
 <strong id="donateSafetyTitle">जरूरी सूचना:</strong>
 <span id="donateSafetyText">कृपया अभी किसी व्यक्तिगत खाते या अनौपचारिक लिंक पर पैसे न भेजें। 80G या टैक्स छूट का कोई दावा नहीं किया जा रहा है।</span>
@@ -504,6 +514,17 @@ function toggleLanguage() {
     const pair = (english ? faqEnglish : faqHindi)[i];
     if (pair) { const s = item.querySelector("summary"), p = item.querySelector("p"); if (s) s.textContent = pair[0]; if (p) p.textContent = pair[1]; }
   });
+
+  set("#donateStepsTitle", english ? "Steps Before Donations Can Open" : "दान व्यवस्था शुरू करने के चरण");
+  set("#donateStepsIntro", english ? "Each stage must be verified before moving to the next." : "हर चरण की पुष्टि के बाद ही अगला कदम उठाया जाएगा।");
+  set("#donateStep1Title", english ? "1. Legal Registration" : "1. कानूनी पंजीकरण");
+  set("#donateStep1Text", english ? "Complete the appropriate legal structure and registration for the organisation." : "संस्था का सही कानूनी स्वरूप और पंजीकरण पूरा करना।");
+  set("#donateStep2Title", english ? "2. Bank and Permissions" : "2. बैंक और अनुमति");
+  set("#donateStep2Text", english ? "Arrange an organisation bank account and confirm applicable permissions." : "संस्था के नाम का बैंक खाता और लागू अनुमतियाँ सुनिश्चित करना।");
+  set("#donateStep3Title", english ? "3. Secure Payments" : "3. सुरक्षित भुगतान");
+  set("#donateStep3Text", english ? "Review an authorised payment provider, privacy safeguards and bookkeeping." : "अधिकृत भुगतान सेवा, गोपनीयता और हिसाब-किताब की जाँच करना।");
+  set("#donateStep4Title", english ? "4. Receipts and Reports" : "4. रसीद और रिपोर्ट");
+  set("#donateStep4Text", english ? "Set up numbered receipts and transparent reporting after verified payments." : "सत्यापित भुगतान के बाद क्रमांकित रसीद और पारदर्शी रिपोर्ट की व्यवस्था।");
 
   set("#donateNav", english ? "Donation" : "दान व्यवस्था");
   set("#donateTitle", english ? "Donations and Online Receipts" : "दान और ऑनलाइन रसीद");
