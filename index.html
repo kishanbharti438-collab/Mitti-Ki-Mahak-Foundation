@@ -13,7 +13,8 @@ html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;color:#26352c;background:#fff;line-height:1.6}
 header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0001}
 .nav{max-width:1150px;margin:auto;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.logo{font-size:19px;font-weight:bold;color:#176b43}
+.logo{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:bold;color:#176b43;min-width:225px}
+.logo img{width:48px;height:48px;object-fit:contain;flex:none}
 .logo span{display:block;font-size:11px;color:#777;font-weight:normal}
 nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 nav a{color:#26352c;text-decoration:none;font-size:14px;font-weight:bold}
@@ -71,8 +72,8 @@ footer a{color:white}
 
 <header>
 <div class="nav">
-<div class="logo">🌱 मिट्टी की महक फाउंडेशन
-<span>इंसानियत की खुशबू, सेवा का संकल्प</span></div>
+<div class="logo"><img src="logo.svg" alt="मिट्टी की महक फाउंडेशन का राजस्थानी लोगो"><div>मिट्टी की महक फाउंडेशन
+<span>इंसानियत की खुशबू, सेवा का संकल्प</span></div></div>
 <nav>
 <a href="#home">होम</a>
 <a href="#about">हमारे बारे में</a>
