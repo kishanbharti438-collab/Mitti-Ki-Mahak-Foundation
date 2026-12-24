@@ -85,6 +85,7 @@ footer a{color:white}
 <a href="#volunteer">जुड़ें</a>
 <a href="#faq">सवाल-जवाब</a>
 <a href="#contact">संपर्क</a>
+<a href="#helpdesk" id="helpdeskNav">सहायता केंद्र</a>
 <button class="lang" onclick="toggleLanguage()">English</button>
 </nav>
 </div>
@@ -335,6 +336,20 @@ footer a{color:white}
 <p id="contactPrivacyText" style="margin-top:12px">फिलहाल व्यक्तिगत मोबाइल नंबर सार्वजनिक नहीं किया जा रहा है।</p>
 <p id="contactLocationText" style="margin-top:12px">स्थान: भारत</p>
 </div>
+<div class="card" id="helpdesk" style="max-width:850px;margin:24px auto 0;text-align:left">
+<h3 id="helpdeskTitle" style="color:#176b43">संपर्क और शिकायत सहायता केंद्र</h3>
+<p id="helpdeskIntro" style="margin-top:8px">आपका सुझाव, सवाल या शिकायत हमारे लिए महत्वपूर्ण है। आधिकारिक संपर्क माध्यम तैयार होने पर यहाँ प्रकाशित किया जाएगा।</p>
+<div class="notice" style="margin-top:16px">
+<strong id="helpdeskStatusTitle">अभी सहायता अनुरोध जमा नहीं हो रहे हैं।</strong>
+<p id="helpdeskStatusText">यह जानकारी वाला सेक्शन है, कोई ऑनलाइन शिकायत फॉर्म अभी सक्रिय नहीं है। कृपया यहाँ या किसी अनौपचारिक व्यक्ति को अपना मोबाइल नंबर, पता, पहचान पत्र, पासवर्ड या बैंक जानकारी न भेजें।</p>
+</div>
+<h3 id="helpdeskStepsTitle" style="color:#176b43;margin-top:16px">आगे की प्रक्रिया</h3>
+<ul style="padding-left:22px;margin-top:8px">
+<li id="helpdeskStep1">आधिकारिक ईमेल और जिम्मेदार संपर्क व्यक्ति की पुष्टि की जाएगी।</li>
+<li id="helpdeskStep2">सुझाव और शिकायतों के लिए सुरक्षित माध्यम बनाया जाएगा।</li>
+<li id="helpdeskStep3">मिली जानकारी को गोपनीयता और उचित सहमति के साथ संभाला जाएगा।</li>
+</ul>
+</div>
 </div>
 </section>
 </main>
@@ -579,6 +594,16 @@ function toggleLanguage() {
     ? "For now, no personal mobile number is being published."
     : "फिलहाल व्यक्तिगत मोबाइल नंबर सार्वजनिक नहीं किया जा रहा है।");
   set("#contactLocationText", english ? "Location: India" : "स्थान: भारत");
+  set("#helpdeskNav", english ? "Help Desk" : "सहायता केंद्र");
+  set("#helpdeskTitle", english ? "Contact and Grievance Help Desk" : "संपर्क और शिकायत सहायता केंद्र");
+  set("#helpdeskIntro", english ? "Your suggestions, questions and complaints matter. An official contact channel will be published here when ready." : "आपका सुझाव, सवाल या शिकायत हमारे लिए महत्वपूर्ण है। आधिकारिक संपर्क माध्यम तैयार होने पर यहाँ प्रकाशित किया जाएगा।");
+  set("#helpdeskStatusTitle", english ? "Help requests are not being accepted yet." : "अभी सहायता अनुरोध जमा नहीं हो रहे हैं।");
+  set("#helpdeskStatusText", english ? "This is an information section; no online complaint form is active. Do not share your mobile number, address, identity documents, passwords or bank details here or with unofficial contacts." : "यह जानकारी वाला सेक्शन है, कोई ऑनलाइन शिकायत फॉर्म अभी सक्रिय नहीं है। कृपया यहाँ या किसी अनौपचारिक व्यक्ति को अपना मोबाइल नंबर, पता, पहचान पत्र, पासवर्ड या बैंक जानकारी न भेजें।");
+  set("#helpdeskStepsTitle", english ? "Next Steps" : "आगे की प्रक्रिया");
+  set("#helpdeskStep1", english ? "The official email and responsible contact person will be verified." : "आधिकारिक ईमेल और जिम्मेदार संपर्क व्यक्ति की पुष्टि की जाएगी।");
+  set("#helpdeskStep2", english ? "A secure channel for suggestions and complaints will be prepared." : "सुझाव और शिकायतों के लिए सुरक्षित माध्यम बनाया जाएगा।");
+  set("#helpdeskStep3", english ? "Submitted information will be handled with privacy and appropriate consent." : "मिली जानकारी को गोपनीयता और उचित सहमति के साथ संभाला जाएगा।");
+
   set("footer h2", english ? "🌱 Mitti Ki Mahak Foundation" : "🌱 मिट्टी की महक फाउंडेशन");
   many("footer p", english
     ? ["The fragrance of humanity, a promise of service.", "", "All rights reserved."]
