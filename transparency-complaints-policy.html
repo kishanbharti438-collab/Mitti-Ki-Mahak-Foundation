@@ -15,14 +15,14 @@ h1{font-size:clamp(28px,5vw,42px);line-height:1.25;margin:10px 0}header p{max-wi
 main{padding:30px 0 60px}.notice{background:#fff2d7;border:1px solid #e8ce91;border-left:5px solid var(--gold);padding:16px 18px;border-radius:12px;color:#654b21;margin-bottom:20px}
 section{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px;margin:15px 0;box-shadow:0 7px 22px #4b301008}
 h2{color:var(--maroon);font-size:22px;margin:0 0 10px}h3{font-size:17px;color:#815a25;margin:16px 0 5px}
-ul{padding-left:23px;margin:8px 0}li{margin:5px 0}.en{background:#fffaf0;border:1px solid #eee0c5;border-radius:12px;padding:15px;margin-top:15px;color:#51483c}
+ul{padding-left:23px;margin:8px 0}li{margin:5px 0}.en{display:none;background:#fffaf0;border:1px solid #eee0c5;border-radius:12px;padding:15px;margin-top:15px;color:#51483c}
 footer{background:#33251f;color:#f7e9d5;padding:22px 0;font-size:13px}footer a{color:#f7d99c}
 @media(max-width:650px){section{padding:17px}}
-</style></head><body>
+.language-toggle{cursor:pointer;border:1px solid #ffffff80;border-radius:30px;padding:6px 13px;background:#fff8e9;color:#7f211c;font:inherit;font-weight:700}body.english .en{display:block}body.english section>:not(.en){display:none}body.english [data-hi][data-en]{font-size:inherit}</style></head><body>
 <header><div class="wrap">
-<nav aria-label="मुख्य नेविगेशन"><a href="index.html">होम / Home</a><a href="transparency-records.html">रिकॉर्ड प्रारूप</a><a href="governance-policies.html">नियमावली</a><a href="safeguarding-policy.html">सुरक्षा नीति</a><a href="registration-checklist.html">पंजीकरण तैयारी</a></nav>
-<h1>पारदर्शिता एवं शिकायत निवारण प्रक्रिया</h1>
-<p>जवाबदेही, सही रिकॉर्ड, निष्पक्ष सुनवाई और लोगों की निजता की रक्षा के लिए प्रस्तावित प्रक्रिया।</p>
+<nav aria-label="मुख्य नेविगेशन"><a href="index.html">होम / Home</a><a href="transparency-records.html">रिकॉर्ड प्रारूप</a><a href="governance-policies.html">नियमावली</a><a href="safeguarding-policy.html">सुरक्षा नीति</a><a href="registration-checklist.html">पंजीकरण तैयारी</a><button class="language-toggle" id="languageToggle" type="button" onclick="toggleLanguage()">English</button></nav>
+<h1 data-hi="पारदर्शिता एवं शिकायत निवारण प्रक्रिया" data-en="Transparency and Complaints Policy">पारदर्शिता एवं शिकायत निवारण प्रक्रिया</h1>
+<p data-hi="जवाबदेही, सही रिकॉर्ड, निष्पक्ष सुनवाई और लोगों की निजता की रक्षा के लिए प्रस्तावित प्रक्रिया।" data-en="A proposed process for accountability, accurate records, fair review and protection of people's privacy.">जवाबदेही, सही रिकॉर्ड, निष्पक्ष सुनवाई और लोगों की निजता की रक्षा के लिए प्रस्तावित प्रक्रिया।</p>
 </div></header>
 <main class="wrap">
 <div class="notice"><b>महत्वपूर्ण सूचना:</b> यह केवल भविष्य के लिए प्रस्तावित मसौदा है। संस्था अभी पंजीकृत नहीं है। कोई आधिकारिक शिकायत अधिकारी, सक्रिय हेल्पलाइन, शिकायत फॉर्म या सेवा केंद्र उपलब्ध नहीं है। इस पृष्ठ को शिकायत भेजने का माध्यम न समझें। फिलहाल कोई दान, शुल्क या भुगतान स्वीकार नहीं किया जा रहा है।</div>
@@ -60,4 +60,4 @@ footer{background:#33251f;color:#f7e9d5;padding:22px 0;font-size:13px}footer a{c
 <p><b>अभी यह प्रक्रिया सक्रिय नहीं है और कोई शिकायत यहाँ जमा नहीं की जा सकती।</b></p></section>
 </main>
 <footer><div class="wrap">मिट्टी की महक फाउंडेशन • इंसानियत की खुशबू, सेवा का संकल्प।<br>प्रस्तावित मसौदा; कानूनी सलाह, पंजीकरण या सक्रिय शिकायत व्यवस्था का प्रमाण नहीं। <a href="index.html">मुख्य वेबसाइट पर लौटें</a></div></footer>
-</body></html>
+<script>function toggleLanguage(){const on=document.body.classList.toggle("english");document.documentElement.lang=on?"en":"hi";document.querySelectorAll("[data-hi][data-en]").forEach(el=>{el.textContent=on?el.dataset.en:el.dataset.hi;});document.getElementById("languageToggle").textContent=on?"हिंदी":"English";}</script></body></html>
