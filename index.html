@@ -412,12 +412,28 @@ footer a{color:white}
 </div>
 </section>
 
+
+<section id="safety" class="green">
+<div class="container">
+<div class="heading">
+<h2 id="safetyTitle">सुरक्षा, सम्मान और जिम्मेदार सेवा</h2>
+<p id="safetyIntro">हर व्यक्ति की गरिमा, सहमति और सुरक्षा सबसे पहले है।</p>
+</div>
+<div class="cards">
+<div class="card"><div class="emoji">🛡️</div><h3 id="safety1Title">सम्मान और सहमति</h3><p id="safety1Text">किसी की फोटो, कहानी या निजी जानकारी प्रकाशित करने से पहले स्पष्ट अनुमति लेना जरूरी होगा। किसी पर सहायता लेने या देने का दबाव नहीं बनाया जाएगा।</p></div>
+<div class="card"><div class="emoji">👧</div><h3 id="safety2Title">बच्चों की सुरक्षा</h3><p id="safety2Text">बच्चों से जुड़ी किसी गतिविधि में उनकी सुरक्षा और गरिमा प्राथमिक होगी। पहचान बताने वाली तस्वीर या जानकारी उचित अभिभावकीय सहमति और सुरक्षा समीक्षा के बिना साझा नहीं की जाएगी।</p></div>
+<div class="card"><div class="emoji">🤝</div><h3 id="safety3Title">जवाबदेही</h3><p id="safety3Text">भविष्य की गतिविधियाँ लागू नियमों, सत्यापित सहयोगियों और स्पष्ट जिम्मेदारियों के साथ ही शुरू की जाएँगी। शिकायत या सुरक्षा चिंता के लिए सत्यापित आधिकारिक संपर्क माध्यम उपलब्ध कराया जाएगा।</p></div>
+</div>
+<div class="notice" style="max-width:900px;margin:24px auto 0"><strong id="safetyNoticeTitle">वर्तमान स्थिति:</strong> <span id="safetyNoticeText">यह हमारी प्रस्तावित सुरक्षा प्रतिबद्धता है। अभी कोई सेवा कार्यक्रम या शिकायत व्यवस्था सक्रिय नहीं है। वास्तविक संचालन से पहले इस नीति की जिम्मेदार वयस्क और योग्य सलाहकार से समीक्षा कराई जाएगी। तत्काल खतरे में स्थानीय आपातकालीन सेवाओं से संपर्क करें।</span></div>
+</div>
+</section>
+
 <footer>
 <h2>🌱 मिट्टी की महक फाउंडेशन</h2>
 <p>इंसानियत की खुशबू, सेवा का संकल्प।</p>
 <p>© <span id="year"></span> Mitti Ki Mahak Foundation</p>
 <p>सभी अधिकार सुरक्षित।</p>
-<p><a href="#privacy" id="privacyLink">गोपनीयता नीति</a> | <a href="#terms" id="termsLink">उपयोग की शर्तें</a></p>
+<p><a href="#privacy" id="privacyLink">गोपनीयता नीति</a> | <a href="#terms" id="termsLink">उपयोग की शर्तें</a> | <a href="#safety" id="safetyLink">सुरक्षा नीति</a></p>
 </footer>
 
 <script>
@@ -676,6 +692,18 @@ function toggleLanguage() {
   set("#helpdeskStep3", english ? "Submitted information will be handled with privacy and appropriate consent." : "मिली जानकारी को गोपनीयता और उचित सहमति के साथ संभाला जाएगा।");
 
 
+
+  set("#safetyTitle", english ? "Safety, Respect and Responsible Service" : "सुरक्षा, सम्मान और जिम्मेदार सेवा");
+  set("#safetyIntro", english ? "Every person's dignity, consent and safety come first." : "हर व्यक्ति की गरिमा, सहमति और सुरक्षा सबसे पहले है।");
+  set("#safety1Title", english ? "Respect and consent" : "सम्मान और सहमति");
+  set("#safety1Text", english ? "Clear permission must be obtained before publishing anyone's photo, story or private information. No one should be pressured to seek or provide assistance." : "किसी की फोटो, कहानी या निजी जानकारी प्रकाशित करने से पहले स्पष्ट अनुमति लेना जरूरी होगा। किसी पर सहायता लेने या देने का दबाव नहीं बनाया जाएगा।");
+  set("#safety2Title", english ? "Child safeguarding" : "बच्चों की सुरक्षा");
+  set("#safety2Text", english ? "The safety and dignity of children must come first in any future activity. Identifiable photos or information about children should not be shared without appropriate guardian consent and a safeguarding review." : "बच्चों से जुड़ी किसी गतिविधि में उनकी सुरक्षा और गरिमा प्राथमिक होगी। पहचान बताने वाली तस्वीर या जानकारी उचित अभिभावकीय सहमति और सुरक्षा समीक्षा के बिना साझा नहीं की जाएगी।");
+  set("#safety3Title", english ? "Accountability" : "जवाबदेही");
+  set("#safety3Text", english ? "Future activities should begin only with applicable rules, verified partners and clear responsibilities. A verified official contact channel for complaints or safety concerns will be provided when ready." : "भविष्य की गतिविधियाँ लागू नियमों, सत्यापित सहयोगियों और स्पष्ट जिम्मेदारियों के साथ ही शुरू की जाएँगी। शिकायत या सुरक्षा चिंता के लिए सत्यापित आधिकारिक संपर्क माध्यम उपलब्ध कराया जाएगा।");
+  set("#safetyNoticeTitle", english ? "Current status:" : "वर्तमान स्थिति:");
+  set("#safetyNoticeText", english ? "This is a proposed safeguarding commitment. No service programme or complaint process is active yet. Before operations begin, a responsible adult and qualified adviser should review this policy. In immediate danger, contact local emergency services." : "यह हमारी प्रस्तावित सुरक्षा प्रतिबद्धता है। अभी कोई सेवा कार्यक्रम या शिकायत व्यवस्था सक्रिय नहीं है। वास्तविक संचालन से पहले इस नीति की जिम्मेदार वयस्क और योग्य सलाहकार से समीक्षा कराई जाएगी। तत्काल खतरे में स्थानीय आपातकालीन सेवाओं से संपर्क करें।");
+
   set("#privacyTitle", english ? "Privacy Policy" : "गोपनीयता नीति");
   set("#privacyIntro", english ? "Protecting your personal information is important." : "आपकी निजी जानकारी की सुरक्षा महत्वपूर्ण है।");
   set("#privacyWhatTitle", english ? "What information does this website collect?" : "यह वेबसाइट कौन-सी जानकारी लेती है?");
@@ -701,6 +729,7 @@ function toggleLanguage() {
   set("#termsDraftTitle", english ? "Notice:" : "सूचना:");
   set("#termsDraftText", english ? "These are preliminary website terms, not legal advice or formal terms of a registered organisation. Appropriate review is needed before actual operations begin." : "ये प्रारंभिक वेबसाइट शर्तें हैं, कानूनी सलाह या किसी पंजीकृत संस्था की औपचारिक शर्तें नहीं। वास्तविक संचालन शुरू करने से पहले उचित समीक्षा आवश्यक है।");
 
+  set("#safetyLink", english ? "Safety Policy" : "सुरक्षा नीति");
   set("#privacyLink", english ? "Privacy Policy" : "गोपनीयता नीति");
   set("#termsLink", english ? "Terms of Use" : "उपयोग की शर्तें");
   set("footer h2", english ? "🌱 Mitti Ki Mahak Foundation" : "🌱 मिट्टी की महक फाउंडेशन");
