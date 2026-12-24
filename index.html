@@ -77,6 +77,7 @@ footer a{color:white}
 <a href="#home">होम</a>
 <a href="#about">हमारे बारे में</a>
 <a href="#team">हमारी टीम</a>
+<a href="#membership" id="membershipNav">सदस्यता</a>
 <a href="#goals">उद्देश्य और योजनाएँ</a>
 <a href="#gallery">गैलरी और रिपोर्ट</a>
 <a href="#work">हमारे कार्य</a>
@@ -127,6 +128,22 @@ footer a{color:white}
 <div class="card"><div class="emoji">🌱</div><h3 id="teamRole3">सेवा समन्वय</h3><p id="teamDesc3">भविष्य की सामाजिक पहलों को जिम्मेदारी से व्यवस्थित करने का प्रयास।</p></div>
 </div>
 <div class="notice" style="max-width:850px;margin:22px auto 0"><strong id="teamNoticeTitle">पारदर्शिता:</strong> <span id="teamNotice">वर्तमान में टीम के सदस्यों के नाम या तस्वीरें प्रकाशित नहीं की गई हैं। पुष्टि और सहमति मिलने के बाद ही वास्तविक परिचय जोड़े जाएँगे।</span></div>
+</div>
+</section>
+
+
+<section id="membership" class="green">
+<div class="container">
+<div class="heading">
+<h2 id="membershipTitle">सदस्यता और जुड़ने की जानकारी</h2>
+<p id="membershipIntro">फाउंडेशन से जुड़ने की प्रक्रिया पारदर्शी और जिम्मेदार तरीके से तय की जाएगी।</p>
+</div>
+<div class="cards">
+<div class="card"><div class="emoji">🤝</div><h3 id="membershipRoleTitle">स्वयंसेवक सहयोग</h3><p id="membershipRoleText">भविष्य में इच्छुक लोग अपनी रुचि, उपलब्ध समय और कौशल के अनुसार सहयोग कर सकेंगे।</p></div>
+<div class="card"><div class="emoji">📋</div><h3 id="membershipProcessTitle">प्रक्रिया</h3><p id="membershipProcessText">सदस्यता के नियम, पात्रता और जिम्मेदारियाँ संस्था की कानूनी व प्रशासनिक तैयारी के बाद घोषित की जाएँगी।</p></div>
+<div class="card"><div class="emoji">🔒</div><h3 id="membershipPrivacyTitle">गोपनीयता</h3><p id="membershipPrivacyText">सुरक्षित व्यवस्था और स्पष्ट सहमति के बिना किसी से निजी जानकारी नहीं माँगी जाएगी।</p></div>
+</div>
+<div class="notice" style="max-width:900px;margin:24px auto 0"><strong id="membershipNoticeTitle">महत्वपूर्ण सूचना:</strong> <span id="membershipNoticeText">अभी आधिकारिक सदस्यता शुरू नहीं हुई है। कोई सदस्यता शुल्क या पंजीकरण राशि तय/स्वीकार नहीं की जा रही है। यह सेक्शन केवल जानकारी के लिए है; कृपया अभी नाम, मोबाइल नंबर, पहचान पत्र या भुगतान विवरण साझा न करें।</span></div>
 </div>
 </section>
 
@@ -392,6 +409,18 @@ function toggleLanguage() {
   set("#teamDesc3", english ? "An effort to organize future social initiatives responsibly." : "भविष्य की सामाजिक पहलों को जिम्मेदारी से व्यवस्थित करने का प्रयास।");
   set("#teamNoticeTitle", english ? "Transparency:" : "पारदर्शिता:");
   set("#teamNotice", english ? "Team member names and photos are not published at this stage. Real introductions will be added only after confirmation and consent." : "वर्तमान में टीम के सदस्यों के नाम या तस्वीरें प्रकाशित नहीं की गई हैं। पुष्टि और सहमति मिलने के बाद ही वास्तविक परिचय जोड़े जाएँगे。");
+
+  set("#membershipNav", english ? "Membership" : "सदस्यता");
+  set("#membershipTitle", english ? "Membership and Joining Information" : "सदस्यता और जुड़ने की जानकारी");
+  set("#membershipIntro", english ? "The process for joining will be defined transparently and responsibly." : "फाउंडेशन से जुड़ने की प्रक्रिया पारदर्शी और जिम्मेदार तरीके से तय की जाएगी।");
+  set("#membershipRoleTitle", english ? "Volunteer Support" : "स्वयंसेवक सहयोग");
+  set("#membershipRoleText", english ? "In future, interested people may contribute according to their interests, available time and skills." : "भविष्य में इच्छुक लोग अपनी रुचि, उपलब्ध समय और कौशल के अनुसार सहयोग कर सकेंगे।");
+  set("#membershipProcessTitle", english ? "Process" : "प्रक्रिया");
+  set("#membershipProcessText", english ? "Membership rules, eligibility and responsibilities will be announced after the organisation's legal and administrative preparation." : "सदस्यता के नियम, पात्रता और जिम्मेदारियाँ संस्था की कानूनी व प्रशासनिक तैयारी के बाद घोषित की जाएँगी।");
+  set("#membershipPrivacyTitle", english ? "Privacy" : "गोपनीयता");
+  set("#membershipPrivacyText", english ? "No personal information will be requested without a secure process and clear consent." : "सुरक्षित व्यवस्था और स्पष्ट सहमति के बिना किसी से निजी जानकारी नहीं माँगी जाएगी।");
+  set("#membershipNoticeTitle", english ? "Important Notice:" : "महत्वपूर्ण सूचना:");
+  set("#membershipNoticeText", english ? "Official membership has not opened yet. No membership fee or registration payment is set or accepted. This section is informational only; please do not share your name, mobile number, identity documents or payment details here." : "अभी आधिकारिक सदस्यता शुरू नहीं हुई है। कोई सदस्यता शुल्क या पंजीकरण राशि तय/स्वीकार नहीं की जा रही है। यह सेक्शन केवल जानकारी के लिए है; कृपया अभी नाम, मोबाइल नंबर, पहचान पत्र या भुगतान विवरण साझा न करें।");
 
   set("#goalsTitle", english ? "Our Goals and Future Plans" : "हमारे उद्देश्य और भविष्य की योजनाएँ");
   set("#goalsIntro", english ? "We aim to move forward in a planned, responsible and transparent way." : "हम योजनाबद्ध, जिम्मेदार और पारदर्शी तरीके से आगे बढ़ना चाहते हैं।");
