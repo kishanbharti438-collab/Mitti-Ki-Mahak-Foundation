@@ -118,6 +118,28 @@ footer a{color:white}
 </section>
 
 
+<section id="profile" class="green">
+<div class="container">
+<div class="heading">
+<h2 id="profileTitle">संस्था का परिचय-पत्र</h2>
+<p id="profileIntro">मिट्टी की महक फाउंडेशन — उद्देश्य, कार्यक्षेत्र और वर्तमान स्थिति।</p>
+</div>
+<div class="cards">
+<div class="card"><div class="emoji">🌱</div><h3 id="profileNameTitle">संस्था का नाम</h3><p id="profileNameText">मिट्टी की महक फाउंडेशन (Mitti Ki Mahak Foundation)</p></div>
+<div class="card"><div class="emoji">🎯</div><h3 id="profileVisionTitle">हमारी सोच</h3><p id="profileVisionText">सम्मान, सहयोग और इंसानियत के मूल्यों के साथ समाज में सकारात्मक योगदान देने की आकांक्षा।</p></div>
+<div class="card"><div class="emoji">📚</div><h3 id="profileFocusTitle">प्रस्तावित कार्यक्षेत्र</h3><p id="profileFocusText">शिक्षा जागरूकता, भोजन सहयोग, स्वास्थ्य जागरूकता और सामुदायिक सहभागिता। ये भविष्य के प्रस्तावित क्षेत्र हैं।</p></div>
+</div>
+<div class="card" style="max-width:900px;margin:22px auto 0">
+<h3 id="profileStatusTitle">वर्तमान संस्थागत स्थिति</h3>
+<p id="profileStatusText">यह एक प्रारंभिक सामाजिक सेवा पहल की वेबसाइट है। कानूनी पंजीकरण पूरा होने, आवश्यक अनुमतियाँ मिलने या कोई सेवा कार्यक्रम सक्रिय होने का दावा नहीं किया जा रहा है। अभी दान, भुगतान या आधिकारिक सदस्यता स्वीकार नहीं की जा रही है।</p>
+<h3 id="profileGovernanceTitle" style="margin-top:18px">संचालन और जवाबदेही</h3>
+<p id="profileGovernanceText">कानूनी स्वरूप, जिम्मेदार पदाधिकारियों, संपर्क विवरण और प्रशासनिक प्रक्रियाओं की पुष्टि होने के बाद ही सत्यापित जानकारी प्रकाशित की जाएगी। किसी व्यक्ति का नाम या निजी संपर्क बिना सहमति सार्वजनिक नहीं किया जाएगा।</p>
+<div class="notice"><strong id="profileNoteTitle">महत्वपूर्ण सूचना:</strong> <span id="profileNoteText">यह परिचय-पत्र प्रारंभिक जानकारी के लिए है, पंजीकरण प्रमाणपत्र या कानूनी संस्था होने का प्रमाण नहीं।</span></div>
+</div>
+</div>
+</section>
+
+
 <section id="team">
 <div class="container">
 <div class="heading">
@@ -433,7 +455,7 @@ footer a{color:white}
 <p>इंसानियत की खुशबू, सेवा का संकल्प।</p>
 <p>© <span id="year"></span> Mitti Ki Mahak Foundation</p>
 <p>सभी अधिकार सुरक्षित।</p>
-<p><a href="#privacy" id="privacyLink">गोपनीयता नीति</a> | <a href="#terms" id="termsLink">उपयोग की शर्तें</a> | <a href="#safety" id="safetyLink">सुरक्षा नीति</a></p>
+<p><a href="#profile" id="profileLink">संस्था का परिचय</a> | <a href="#privacy" id="privacyLink">गोपनीयता नीति</a> | <a href="#terms" id="termsLink">उपयोग की शर्तें</a> | <a href="#safety" id="safetyLink">सुरक्षा नीति</a></p>
 </footer>
 
 <script>
@@ -693,6 +715,22 @@ function toggleLanguage() {
 
 
 
+
+  set("#profileTitle", english ? "Organisation Profile" : "संस्था का परिचय-पत्र");
+  set("#profileIntro", english ? "Mitti Ki Mahak Foundation — purpose, focus areas and current status." : "मिट्टी की महक फाउंडेशन — उद्देश्य, कार्यक्षेत्र और वर्तमान स्थिति।");
+  set("#profileNameTitle", english ? "Organisation name" : "संस्था का नाम");
+  set("#profileNameText", english ? "Mitti Ki Mahak Foundation (मिट्टी की महक फाउंडेशन)" : "मिट्टी की महक फाउंडेशन (Mitti Ki Mahak Foundation)");
+  set("#profileVisionTitle", english ? "Our vision" : "हमारी सोच");
+  set("#profileVisionText", english ? "To contribute positively to society through dignity, cooperation and humanity." : "सम्मान, सहयोग और इंसानियत के मूल्यों के साथ समाज में सकारात्मक योगदान देने की आकांक्षा।");
+  set("#profileFocusTitle", english ? "Proposed focus areas" : "प्रस्तावित कार्यक्षेत्र");
+  set("#profileFocusText", english ? "Education awareness, food support, health awareness and community participation. These are proposed future areas." : "शिक्षा जागरूकता, भोजन सहयोग, स्वास्थ्य जागरूकता और सामुदायिक सहभागिता। ये भविष्य के प्रस्तावित क्षेत्र हैं।");
+  set("#profileStatusTitle", english ? "Current organisational status" : "वर्तमान संस्थागत स्थिति");
+  set("#profileStatusText", english ? "This website represents an early-stage social-service initiative. It does not claim that legal registration or required permissions are complete, or that any service programme is active. Donations, payments and official memberships are not currently being accepted." : "यह एक प्रारंभिक सामाजिक सेवा पहल की वेबसाइट है। कानूनी पंजीकरण पूरा होने, आवश्यक अनुमतियाँ मिलने या कोई सेवा कार्यक्रम सक्रिय होने का दावा नहीं किया जा रहा है। अभी दान, भुगतान या आधिकारिक सदस्यता स्वीकार नहीं की जा रही है।");
+  set("#profileGovernanceTitle", english ? "Operations and accountability" : "संचालन और जवाबदेही");
+  set("#profileGovernanceText", english ? "Verified details about legal structure, responsible office-bearers, contact information and administrative processes will be published only after confirmation. No person's name or private contact will be published without consent." : "कानूनी स्वरूप, जिम्मेदार पदाधिकारियों, संपर्क विवरण और प्रशासनिक प्रक्रियाओं की पुष्टि होने के बाद ही सत्यापित जानकारी प्रकाशित की जाएगी। किसी व्यक्ति का नाम या निजी संपर्क बिना सहमति सार्वजनिक नहीं किया जाएगा।");
+  set("#profileNoteTitle", english ? "Important notice:" : "महत्वपूर्ण सूचना:");
+  set("#profileNoteText", english ? "This profile is preliminary information, not a registration certificate or proof of legal entity status." : "यह परिचय-पत्र प्रारंभिक जानकारी के लिए है, पंजीकरण प्रमाणपत्र या कानूनी संस्था होने का प्रमाण नहीं।");
+
   set("#safetyTitle", english ? "Safety, Respect and Responsible Service" : "सुरक्षा, सम्मान और जिम्मेदार सेवा");
   set("#safetyIntro", english ? "Every person's dignity, consent and safety come first." : "हर व्यक्ति की गरिमा, सहमति और सुरक्षा सबसे पहले है।");
   set("#safety1Title", english ? "Respect and consent" : "सम्मान और सहमति");
@@ -729,6 +767,7 @@ function toggleLanguage() {
   set("#termsDraftTitle", english ? "Notice:" : "सूचना:");
   set("#termsDraftText", english ? "These are preliminary website terms, not legal advice or formal terms of a registered organisation. Appropriate review is needed before actual operations begin." : "ये प्रारंभिक वेबसाइट शर्तें हैं, कानूनी सलाह या किसी पंजीकृत संस्था की औपचारिक शर्तें नहीं। वास्तविक संचालन शुरू करने से पहले उचित समीक्षा आवश्यक है।");
 
+  set("#profileLink", english ? "Organisation Profile" : "संस्था का परिचय");
   set("#safetyLink", english ? "Safety Policy" : "सुरक्षा नीति");
   set("#privacyLink", english ? "Privacy Policy" : "गोपनीयता नीति");
   set("#termsLink", english ? "Terms of Use" : "उपयोग की शर्तें");
