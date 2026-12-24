@@ -102,6 +102,11 @@ footer a{color:white}
 <br>
 <p>हम शिक्षा, भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग जैसे क्षेत्रों में सकारात्मक बदलाव लाने का संकल्प रखते हैं।</p>
 </div>
+<div class="card founder-message" style="grid-column:1/-1;border-left:4px solid #16834c;background:#f8fcf9">
+<h3 id="founderTitle">संस्थापक का संदेश</h3>
+<p id="founderMessage">“मेरा विश्वास है कि समाज में बदलाव की शुरुआत छोटे-छोटे अच्छे प्रयासों से होती है। मिट्टी की महक फाउंडेशन का उद्देश्य सेवा, सम्मान और सहयोग की भावना को आगे बढ़ाना है। हम हर कदम पारदर्शिता और जिम्मेदारी के साथ उठाने का संकल्प रखते हैं।”</p>
+<p id="founderSign" style="margin-top:12px;color:#176b43;font-weight:bold">— मिट्टी की महक फाउंडेशन की ओर से</p>
+</div>
 </div>
 </section>
 
@@ -267,6 +272,11 @@ function toggleLanguage() {
   many(".hero .btn", english ? ["Learn About Us", "Join Us"] : ["हमारे बारे में जानें", "हमसे जुड़ें"]);
 
   set("#about h2", english ? "About Us" : "हमारा परिचय");
+  set("#founderTitle", english ? "A Message from the Founder" : "संस्थापक का संदेश");
+  set("#founderMessage", english
+    ? "“I believe positive change in society begins with small acts of kindness. The purpose of Mitti Ki Mahak Foundation is to encourage service, dignity and cooperation. We are committed to taking every step with transparency and responsibility.”"
+    : "“मेरा विश्वास है कि समाज में बदलाव की शुरुआत छोटे-छोटे अच्छे प्रयासों से होती है। मिट्टी की महक फाउंडेशन का उद्देश्य सेवा, सम्मान और सहयोग की भावना को आगे बढ़ाना है। हम हर कदम पारदर्शिता और जिम्मेदारी के साथ उठाने का संकल्प रखते हैं।”");
+  set("#founderSign", english ? "— On behalf of Mitti Ki Mahak Foundation" : "— मिट्टी की महक फाउंडेशन की ओर से");
   many("#about .about p", english ? [
     "Mitti Ki Mahak Foundation is a social service initiative. Our dream is to give every person in need dignity, support and opportunities to grow.",
     "We are committed to bringing positive change through education, food, health awareness and community support."
