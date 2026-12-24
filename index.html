@@ -269,9 +269,12 @@ footer a{color:white}
 <h2>संपर्क करें</h2>
 <p>मिट्टी की महक फाउंडेशन</p>
 </div>
-<p>ईमेल: संपर्क विवरण जल्द अपडेट किया जाएगा।</p>
-<p>स्थान: भारत</p>
-<p>वेबसाइट: Mitti Ki Mahak Foundation</p>
+<div class="card" style="max-width:700px;margin:auto">
+<h3 id="contactOfficialTitle">आधिकारिक संपर्क</h3>
+<p id="contactOfficialText">फाउंडेशन का आधिकारिक ईमेल और सुरक्षित संपर्क माध्यम तैयार होने पर यहाँ प्रकाशित किया जाएगा।</p>
+<p id="contactPrivacyText" style="margin-top:12px">फिलहाल व्यक्तिगत मोबाइल नंबर सार्वजनिक नहीं किया जा रहा है।</p>
+<p id="contactLocationText" style="margin-top:12px">स्थान: भारत</p>
+</div>
 </div>
 </section>
 </main>
@@ -471,9 +474,14 @@ function toggleLanguage() {
 
   set("#contact .heading h2", english ? "Contact Us" : "संपर्क करें");
   set("#contact .heading p", english ? "Mitti Ki Mahak Foundation" : "मिट्टी की महक फाउंडेशन");
-  many("#contact .container.contact > p", english
-    ? ["Email: Contact details will be updated soon.", "Location: India", "Website: Mitti Ki Mahak Foundation"]
-    : ["ईमेल: संपर्क विवरण जल्द अपडेट किया जाएगा।", "स्थान: भारत", "वेबसाइट: Mitti Ki Mahak Foundation"]);
+  set("#contactOfficialTitle", english ? "Official Contact" : "आधिकारिक संपर्क");
+  set("#contactOfficialText", english
+    ? "The foundation's official email and secure contact channel will be published here once they are ready."
+    : "फाउंडेशन का आधिकारिक ईमेल और सुरक्षित संपर्क माध्यम तैयार होने पर यहाँ प्रकाशित किया जाएगा।");
+  set("#contactPrivacyText", english
+    ? "For now, no personal mobile number is being published."
+    : "फिलहाल व्यक्तिगत मोबाइल नंबर सार्वजनिक नहीं किया जा रहा है।");
+  set("#contactLocationText", english ? "Location: India" : "स्थान: भारत");
   set("footer h2", english ? "🌱 Mitti Ki Mahak Foundation" : "🌱 मिट्टी की महक फाउंडेशन");
   many("footer p", english
     ? ["The fragrance of humanity, a promise of service.", "", "All rights reserved."]
