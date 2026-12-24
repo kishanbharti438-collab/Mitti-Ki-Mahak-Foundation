@@ -24,7 +24,7 @@ footer{background:#33251f;color:#f7e9d5;padding:22px 0;font-size:13px}footer a{c
 <body>
 <div class="wrap"><button class="language-toggle" id="languageToggle" type="button" onclick="toggleLanguage()">English</button></div>
 <div class="hi"><header><div class="wrap">
-<nav aria-label="मुख्य नेविगेशन"><a href="index.html">होम / Home</a><a href="progress-roadmap.html">प्रगति योजना</a><a href="annual-plan-2027.html">वार्षिक योजना</a><a href="governance-policies.html">नियम एवं नीतियाँ</a><a href="registration-checklist.html">पंजीकरण चेकलिस्ट</a></nav>
+<nav aria-label="मुख्य नेविगेशन"><a href="index.html" data-hi="🏠 मुख्य पृष्ठ" data-en="🏠 Home">🏠 मुख्य पृष्ठ</a><a href="progress-roadmap.html" data-hi="📍 प्रगति एवं योजनाएँ" data-en="📍 Progress & Roadmap">📍 प्रगति एवं योजनाएँ</a><a href="annual-plan-2027.html" data-hi="🗓️ वार्षिक कार्ययोजना" data-en="🗓️ Annual Action Plan">🗓️ वार्षिक कार्ययोजना</a><a href="governance-policies.html" data-hi="📜 नियमावली एवं नीतियाँ" data-en="📜 Governance & Policies">📜 नियमावली एवं नीतियाँ</a><a href="registration-checklist.html" data-hi="🗂️ पंजीकरण चेकलिस्ट" data-en="🗂️ Registration Checklist">🗂️ पंजीकरण चेकलिस्ट</a></nav>
 <span class="pill">प्रारंभिक तैयारी • Draft only</span>
 <h1>समुदाय की जरूरतों का आकलन</h1>
 <p>मिट्टी की महक फाउंडेशन का उद्देश्य भविष्य में किसी भी सामाजिक पहल की योजना बनाने से पहले स्थानीय जरूरतों, उपलब्ध संसाधनों और सुरक्षा संबंधी बातों को जिम्मेदारी से समझना है।</p>
@@ -84,4 +84,5 @@ footer{background:#33251f;color:#f7e9d5;padding:22px 0;font-size:13px}footer a{c
 <footer><div class="wrap">Mitti Ki Mahak Foundation • The fragrance of humanity, a commitment to service.<br>This is a preliminary draft, not legal advice or proof of registered status. <a href="index.html">Return to the main website</a></div></footer>
 </div>
 <script>function toggleLanguage(){const on=document.body.classList.toggle("english");document.documentElement.lang=on?"en":"hi";document.getElementById("languageToggle").textContent=on?"हिंदी":"English";}</script>
+<script>(function(){function syncNavLanguage(){var english=document.documentElement.lang==='en'||document.body.classList.contains('english')||document.body.classList.contains('show-en')||document.body.classList.contains('show-english');document.querySelectorAll('nav a[data-hi][data-en]').forEach(function(a){a.textContent=english?a.dataset.en:a.dataset.hi;});}document.addEventListener('click',function(e){if(e.target.closest('#lang,#langBtn,#langToggle,#languageButton,#languageToggle,[onclick*="toggleLang"],[onclick*="toggle()"],[onclick*="english"]')){setTimeout(syncNavLanguage,0);setTimeout(syncNavLanguage,80);}});syncNavLanguage();})();</script>
 </body></html>
