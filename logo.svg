@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t d">
+<title id="t">मिट्टी की महक फाउंडेशन</title><desc id="d">राजस्थानी किले, उगते पौधे और सेवा का प्रतीक</desc>
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#fff4cf"/><stop offset="1" stop-color="#f5d58a"/></linearGradient></defs>
+<circle cx="120" cy="120" r="113" fill="url(#g)" stroke="#a82018" stroke-width="8"/><circle cx="120" cy="120" r="102" fill="none" stroke="#d99b27" stroke-width="3"/>
+<path d="M34 107V81h17V67h13V81h13V57h16V81h14V69h16V81h14V60h16V81h15V70h14v37Z" fill="#b85c24" stroke="#743717" stroke-width="3"/>
+<path d="M28 111h184" stroke="#9a401e" stroke-width="5"/><path d="M62 112q58-20 116 0" fill="#e6a83d"/>
+<path d="M120 163v-42m0 16q-28-28-39-4 20 18 39 9m0-1q28-28 39-4-20 18-39 9" fill="#267b42" stroke="#15552f" stroke-width="3"/>
+<path d="M83 170q37-17 74 0l-37 18Z" fill="#79502d"/><path d="M56 195q64 22 128 0" fill="none" stroke="#a82018" stroke-width="5" stroke-linecap="round"/>
+<text x="120" y="35" text-anchor="middle" font-size="17" font-weight="bold" fill="#9b241c">राजस्थान</text>
+<text x="120" y="217" text-anchor="middle" font-size="13" font-weight="bold" fill="#165b35">सेवा • सहयोग • समर्पण</text>
+</svg>
