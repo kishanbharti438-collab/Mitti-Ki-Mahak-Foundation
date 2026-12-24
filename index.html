@@ -204,152 +204,138 @@ footer a{color:white}
 </footer>
 
 <script>
+let english = false;
 document.getElementById("year").textContent = new Date().getFullYear();
 
 function volunteerSubmit(event) {
   event.preventDefault();
-  document.getElementById("formMessage").innerHTML =
-    '<div class="notice">' + (english
-      ? "This is a demo form. Your information has not been sent or saved."
-      : "यह डेमो फॉर्म है। आपकी जानकारी कहीं भेजी या सेव नहीं हुई है।") + '</div>';
+  document.getElementById("formMessage").innerHTML = '<div class="notice">' +
+    (english ? "This is a demo form. Your information has not been sent or saved." : "यह डेमो फॉर्म है। आपकी जानकारी कहीं भेजी या सेव नहीं हुई है।") + '</div>';
 }
-
-let english = false;
 
 function toggleLanguage() {
   english = !english;
-  const en = english;
-  const put = (selector, hi, eng) => {
-    const el = document.querySelector(selector);
-    if (el) el.textContent = en ? eng : hi;
+  const set = (selector, value, index) => {
+    try {
+      const nodes = document.querySelectorAll(selector);
+      if (index === undefined) nodes.forEach(el => el.textContent = value);
+      else if (nodes[index]) nodes[index].textContent = value;
+    } catch (e) {}
+  };
+  const setHTML = (selector, value) => {
+    try { const el = document.querySelector(selector); if (el) el.innerHTML = value; } catch (e) {}
+  };
+  const many = (selector, values) => {
+    try { document.querySelectorAll(selector).forEach((el, i) => { if (values[i] !== undefined) el.textContent = values[i]; }); } catch (e) {}
   };
 
-  const logo = document.querySelector(".logo");
-  if (logo) logo.innerHTML = en
+  setHTML(".logo", english
     ? '🌱 Mitti Ki Mahak Foundation<span>The fragrance of humanity, a commitment to service</span>'
-    : '🌱 मिट्टी की महक फाउंडेशन<span>इंसानियत की खुशबू, सेवा का संकल्प</span>';
+    : '🌱 मिट्टी की महक फाउंडेशन<span>इंसानियत की खुशबू, सेवा का संकल्प</span>');
+  many("nav a", english
+    ? ["Home", "About Us", "Our Work", "Join Us", "Contact"]
+    : ["होम", "हमारे बारे में", "हमारे कार्य", "जुड़ें", "संपर्क"]);
+  set(".lang", english ? "हिंदी" : "English");
+  setHTML("#heroTitle", english ? "The fragrance of humanity,<br>A promise of service" : "इंसानियत की खुशबू,<br>सेवा का संकल्प");
+  set("#heroText", english
+    ? "A small initiative to build a better society. Our goal is to connect people in need with education, food and healthcare support."
+    : "एक बेहतर समाज बनाने की छोटी-सी पहल। हमारा उद्देश्य जरूरतमंद लोगों तक शिक्षा, भोजन और स्वास्थ्य सहायता के अवसर पहुँचाना है।");
+  many(".hero .btn", english ? ["Learn About Us", "Join Us"] : ["हमारे बारे में जानें", "हमसे जुड़ें"]);
 
-  const nav = document.querySelectorAll("nav a");
-  const navHi = ["होम", "हमारे बारे में", "हमारे कार्य", "जुड़ें", "संपर्क"];
-  const navEn = ["Home", "About Us", "Our Work", "Join Us", "Contact"];
-  nav.forEach((el, i) => el.textContent = en ? navEn[i] : navHi[i]);
-
-  put(".lang", "English", "हिंदी");
-  put("#heroTitle", "इंसानियत की खुशबू, सेवा का संकल्प", "The fragrance of humanity, a promise of service");
-  const heroTitle = document.getElementById("heroTitle");
-  if (heroTitle) heroTitle.innerHTML = en
-    ? "The fragrance of humanity,<br>A promise of service"
-    : "इंसानियत की खुशबू,<br>सेवा का संकल्प";
-  put("#heroText",
-    "एक बेहतर समाज बनाने की छोटी-सी पहल। हमारा उद्देश्य जरूरतमंद लोगों तक शिक्षा, भोजन और स्वास्थ्य सहायता के अवसर पहुँचाना है।",
-    "A small initiative to build a better society. Our goal is to connect people in need with education, food and healthcare support.");
-  put(".hero .btn-white", "हमारे बारे में जानें", "Learn About Us");
-  put(".hero .btn-outline", "हमसे जुड़ें", "Join Us");
-
-  put("#about h2", "हमारा परिचय", "About Us");
-  const about = document.querySelectorAll("#about .about p");
-  const aboutHi = [
-    "मिट्टी की महक फाउंडेशन एक समाज सेवा की पहल है। हमारा सपना है कि हर जरूरतमंद व्यक्ति को सम्मान, सहयोग और आगे बढ़ने का अवसर मिले।",
-    "हम शिक्षा, भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग जैसे क्षेत्रों में सकारात्मक बदलाव लाने का संकल्प रखते हैं।"
-  ];
-  const aboutEn = [
+  set("#about h2", english ? "About Us" : "हमारा परिचय");
+  many("#about .about p", english ? [
     "Mitti Ki Mahak Foundation is a social service initiative. Our dream is to give every person in need dignity, support and opportunities to grow.",
     "We are committed to bringing positive change through education, food, health awareness and community support."
-  ];
-  about.forEach((el, i) => el.textContent = en ? aboutEn[i] : aboutHi[i]);
+  ] : [
+    "मिट्टी की महक फाउंडेशन एक समाज सेवा की पहल है। हमारा सपना है कि हर जरूरतमंद व्यक्ति को सम्मान, सहयोग और आगे बढ़ने का अवसर मिले।",
+    "हम शिक्षा, भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग जैसे क्षेत्रों में सकारात्मक बदलाव लाने का संकल्प रखते हैं।"
+  ]);
 
-  put("#work .heading h2", "हमारे सेवा क्षेत्र", "Our Areas of Service");
-  put("#work .heading p", "छोटे प्रयासों से बड़े बदलाव की ओर।", "Small efforts towards big changes.");
-  const cards = document.querySelectorAll("#work .card");
-  const cardHi = [
+  set("#work .heading h2", english ? "Our Areas of Service" : "हमारे सेवा क्षेत्र");
+  set("#work .heading p", english ? "Small efforts towards big changes." : "छोटे प्रयासों से बड़े बदलाव की ओर।");
+  const workCards = document.querySelectorAll("#work .card");
+  const workText = english ? [
+    ["Education Support", "Promoting education awareness and supporting students in need."],
+    ["Food Service", "An effort to provide food and ration support to families in need."],
+    ["Health Awareness", "Sharing health information and connecting people with appropriate support."]
+  ] : [
     ["शिक्षा सहायता", "बच्चों की शिक्षा के प्रति जागरूकता और जरूरतमंद विद्यार्थियों को सहयोग देने की पहल।"],
     ["भोजन सेवा", "जरूरतमंद परिवारों तक भोजन और राशन सहायता पहुँचाने का प्रयास।"],
     ["स्वास्थ्य जागरूकता", "स्वास्थ्य संबंधी जानकारी, जागरूकता और जरूरतमंदों को उचित सहायता से जोड़ना।"]
   ];
-  const cardEn = [
-    ["Education Support", "Promoting education awareness and supporting students in need."],
-    ["Food Service", "An effort to provide food and ration support to families in need."],
-    ["Health Awareness", "Sharing health information and connecting people with appropriate support."]
+  workCards.forEach((card, i) => {
+    if (workText[i]) {
+      const h = card.querySelector("h3"), p = card.querySelector("p");
+      if (h) h.textContent = workText[i][0];
+      if (p) p.textContent = workText[i][1];
+    }
+  });
+
+  set(".mission h2", english ? "Our Commitment" : "हमारा संकल्प");
+  set(".mission .container > p", english
+    ? "We want to build a society where no one feels alone. Service, support and humanity are our greatest values."
+    : "हम ऐसा समाज बनाना चाहते हैं जहाँ कोई भी व्यक्ति अकेला महसूस न करे। सेवा, सहयोग और इंसानियत ही हमारी सबसे बड़ी पहचान हो।");
+  const stepText = english ? [
+    ["❤️ Service", "Helping people in need."],
+    ["🤝 Cooperation", "Bringing people together for good work."],
+    ["🌱 Change", "Creating positive change in society."]
+  ] : [
+    ["❤️ सेवा", "जरूरतमंदों की मदद करना।"],
+    ["🤝 सहयोग", "लोगों को अच्छे कार्यों से जोड़ना।"],
+    ["🌱 बदलाव", "समाज में सकारात्मक बदलाव लाना।"]
   ];
-  cards.forEach((el, i) => {
-    el.querySelector("h3").textContent = (en ? cardEn : cardHi)[i][0];
-    el.querySelector("p").textContent = (en ? cardEn : cardHi)[i][1];
+  document.querySelectorAll(".step").forEach((el, i) => {
+    if (stepText[i]) {
+      const h = el.querySelector("h3"), p = el.querySelector("p");
+      if (h) h.textContent = stepText[i][0];
+      if (p) p.textContent = stepText[i][1];
+    }
   });
 
-  put(".mission h2", "हमारा संकल्प", "Our Commitment");
-  put(".mission .container > p",
-    "हम ऐसा समाज बनाना चाहते हैं जहाँ कोई भी व्यक्ति अकेला महसूस न करे। सेवा, सहयोग और इंसानियत ही हमारी सबसे बड़ी पहचान हो।",
-    "We want to build a society where no one feels alone. Service, support and humanity are our greatest values.");
-  const steps = document.querySelectorAll(".step");
-  const stepHi = [["❤️ सेवा", "जरूरतमंदों की मदद करना।"], ["🤝 सहयोग", "लोगों को अच्छे कार्यों से जोड़ना।"], ["🌱 बदलाव", "समाज में सकारात्मक बदलाव लाना।"]];
-  const stepEn = [["❤️ Service", "Helping people in need."], ["🤝 Cooperation", "Bringing people together for good work."], ["🌱 Change", "Creating positive change in society."]];
-  steps.forEach((el, i) => {
-    el.querySelector("h3").textContent = (en ? stepEn : stepHi)[i][0];
-    el.querySelector("p").textContent = (en ? stepEn : stepHi)[i][1];
-  });
-
-  put("#volunteer .heading h2", "हमसे जुड़ें", "Join Us");
-  put("#volunteer .heading p", "आपका समय और सहयोग समाज के लिए उपयोगी हो सकता है।", "Your time and support can make a difference in society.");
-  const labels = document.querySelectorAll("#volunteer label");
-  const labelHi = ["आपका नाम", "मोबाइल नंबर", "आपका शहर", "आप कैसे जुड़ना चाहते हैं?"];
-  const labelEn = ["Your Name", "Mobile Number", "Your City", "How would you like to participate?"];
-  labels.forEach((el, i) => el.textContent = en ? labelEn[i] : labelHi[i]);
-
-  const placeholders = [
-    ["अपना नाम लिखें", "Enter your name"],
-    ["मोबाइल नंबर लिखें", "Enter mobile number"],
-    ["शहर या गाँव का नाम", "Enter city or village"]
+  set("#volunteer .heading h2", english ? "Join Us" : "हमसे जुड़ें");
+  set("#volunteer .heading p", english ? "Your time and support can make a difference in society." : "आपका समय और सहयोग समाज के लिए उपयोगी हो सकता है।");
+  many("#volunteer label", english
+    ? ["Your Name", "Mobile Number", "Your City", "How would you like to participate?"]
+    : ["आपका नाम", "मोबाइल नंबर", "आपका शहर", "आप कैसे जुड़ना चाहते हैं?"]);
+  const inputs = [
+    ["#vname", "अपना नाम लिखें", "Enter your name"],
+    ["#vphone", "मोबाइल नंबर लिखें", "Enter mobile number"],
+    ["#vcity", "शहर या गाँव का नाम", "Enter city or village"]
   ];
-  ["#vname", "#vphone", "#vcity"].forEach((id, i) => {
-    const el = document.querySelector(id);
-    if (el) el.placeholder = en ? placeholders[i][1] : placeholders[i][0];
-  });
-  const options = document.querySelectorAll("#vtype option");
-  const optHi = ["स्वयंसेवक", "सेवा सहयोग", "सामाजिक अभियान"];
-  const optEn = ["Volunteer", "Service Support", "Social Campaign"];
-  options.forEach((el, i) => el.textContent = en ? optEn[i] : optHi[i]);
-  put("#volunteer form button", "अपनी रुचि दर्ज करें", "Submit Your Interest");
-  put(".formbox > p", "यह अभी केवल डेमो फॉर्म है। जानकारी किसी सर्वर पर जमा नहीं होती।", "This is a demo form. Information is not stored on a server.");
+  inputs.forEach(([id, hi, en]) => { const el = document.querySelector(id); if (el) el.placeholder = english ? en : hi; });
+  many("#vtype option", english ? ["Volunteer", "Service Support", "Social Campaign"] : ["स्वयंसेवक", "सेवा सहयोग", "सामाजिक अभियान"]);
+  set("#volunteer form button", english ? "Submit Your Interest" : "अपनी रुचि दर्ज करें");
+  set(".formbox > p", english ? "This is a demo form. Information is not stored on a server." : "यह अभी केवल डेमो फॉर्म है। जानकारी किसी सर्वर पर जमा नहीं होती।");
 
-  const workSection = document.querySelector("#work");
-  const transparency = workSection ? workSection.nextElementSibling : null;
-  // The transparency panel is the second green section on this page.
-  const greenSections = document.querySelectorAll("section.green");
-  const panel = greenSections[1];
+  const panel = document.querySelectorAll("section.green")[1];
   if (panel) {
-    putFrom(panel, ".heading h2", "पारदर्शिता और विश्वास", "Transparency and Trust", en);
-    putFrom(panel, ".heading p", "हर सामाजिक पहल में ईमानदारी और जवाबदेही जरूरी है.", "Honesty and accountability are essential in every social initiative.", en);
-    putFrom(panel, ".card h3", "हमारी प्रतिबद्धता", "Our Commitment", en);
+    const h = panel.querySelector(".heading h2"), intro = panel.querySelector(".heading p"), ch = panel.querySelector(".card h3");
+    if (h) h.textContent = english ? "Transparency and Trust" : "पारदर्शिता और विश्वास";
+    if (intro) intro.textContent = english ? "Honesty and accountability are essential in every social initiative." : "हर सामाजिक पहल में ईमानदारी और जवाबदेही जरूरी है।";
+    if (ch) ch.textContent = english ? "Our Commitment" : "हमारी प्रतिबद्धता";
     const ps = panel.querySelectorAll(".card p");
-    if (ps[0]) ps[0].textContent = en
+    if (ps[0]) ps[0].textContent = english
       ? "Information about actual activities and financial reports will be published only after foundation registration, banking arrangements and required permissions are completed."
       : "फाउंडेशन के पंजीकरण, बैंक खाते, अधिकृत कार्यों और आवश्यक अनुमतियों की प्रक्रिया पूरी होने के बाद ही वास्तविक गतिविधियों और वित्तीय रिपोर्ट की जानकारी यहाँ प्रकाशित की जाएगी।";
-    if (ps[1]) ps[1].textContent = en
+    if (ps[1]) ps[1].textContent = english
       ? "We will not publish unverified donation, beneficiary or expense figures."
       : "हम बिना प्रमाण के दान, लाभार्थियों या खर्च के आँकड़े प्रकाशित नहीं करेंगे।";
     const notice = panel.querySelector(".notice");
-    if (notice) notice.innerHTML = en
+    if (notice) notice.innerHTML = english
       ? "<strong>Important Notice:</strong> Until foundation registration and payment arrangements are completed, this website is for information only. Real donations are not being accepted. No claim is made about 80G tax benefits or foreign donations."
       : "<strong>महत्वपूर्ण सूचना:</strong> फाउंडेशन का पंजीकरण और भुगतान व्यवस्था पूरी होने तक यह वेबसाइट जानकारी देने के लिए है। अभी इस वेबसाइट पर वास्तविक दान स्वीकार नहीं किया जा रहा है। 80G कर छूट या विदेशी दान की सुविधा का कोई दावा नहीं किया जा रहा है।";
   }
 
-  put("#contact .heading h2", "संपर्क करें", "Contact Us");
-  put("#contact .heading p", "मिट्टी की महक फाउंडेशन", "Mitti Ki Mahak Foundation");
-  const contact = document.querySelectorAll("#contact .container.contact > p");
-  const contactHi = ["ईमेल: संपर्क विवरण जल्द अपडेट किया जाएगा।", "स्थान: भारत", "वेबसाइट: Mitti Ki Mahak Foundation"];
-  const contactEn = ["Email: Contact details will be updated soon.", "Location: India", "Website: Mitti Ki Mahak Foundation"];
-  contact.forEach((el, i) => el.textContent = en ? contactEn[i] : contactHi[i]);
-
-  put("footer h2", "🌱 मिट्टी की महक फाउंडेशन", "🌱 Mitti Ki Mahak Foundation");
-  const footer = document.querySelectorAll("footer p");
-  if (footer[0]) footer[0].textContent = en ? "The fragrance of humanity, a promise of service." : "इंसानियत की खुशबू, सेवा का संकल्प।";
-  if (footer[2]) footer[2].textContent = en ? "All rights reserved." : "सभी अधिकार सुरक्षित।";
-  document.documentElement.lang = en ? "en" : "hi";
-}
-
-function putFrom(parent, selector, hindi, englishText, isEnglish) {
-  const el = parent.querySelector(selector);
-  if (el) el.textContent = isEnglish ? englishText : hindi;
+  set("#contact .heading h2", english ? "Contact Us" : "संपर्क करें");
+  set("#contact .heading p", english ? "Mitti Ki Mahak Foundation" : "मिट्टी की महक फाउंडेशन");
+  many("#contact .container.contact > p", english
+    ? ["Email: Contact details will be updated soon.", "Location: India", "Website: Mitti Ki Mahak Foundation"]
+    : ["ईमेल: संपर्क विवरण जल्द अपडेट किया जाएगा।", "स्थान: भारत", "वेबसाइट: Mitti Ki Mahak Foundation"]);
+  set("footer h2", english ? "🌱 Mitti Ki Mahak Foundation" : "🌱 मिट्टी की महक फाउंडेशन");
+  many("footer p", english
+    ? ["The fragrance of humanity, a promise of service.", "", "All rights reserved."]
+    : ["इंसानियत की खुशबू, सेवा का संकल्प।", "", "सभी अधिकार सुरक्षित।"]);
+  document.documentElement.lang = english ? "en" : "hi";
 }
 </script>
 
