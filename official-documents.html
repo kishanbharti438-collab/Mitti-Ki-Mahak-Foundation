@@ -12,18 +12,18 @@ nav{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}nav a,.print{background:v
 .stamp{display:inline-block;border:1px solid var(--m);color:var(--m);padding:3px 10px;font-size:12px;font-weight:bold;letter-spacing:.5px;margin:10px 0}
 h2{color:var(--m)}h3{color:var(--g)}.line{border-bottom:1px solid #aaa;display:inline-block;min-width:180px;height:24px}
 table{border-collapse:collapse;width:100%;margin:10px 0}td,th{border:1px solid #bbb;padding:8px;text-align:left}
-.small{font-size:13px;color:#625b53}.en{border-top:3px solid var(--g);margin-top:35px;padding-top:20px}
+.small{font-size:13px;color:#625b53}.en{display:none;border-top:3px solid var(--g);margin-top:35px;padding-top:20px}body.english .en{display:block}body.english .hi-doc{display:none}.language-tools{display:flex;justify-content:flex-end;margin:12px 0}.language-tools button{background:var(--m);color:white;border:0;border-radius:7px;padding:9px 15px;font-weight:bold;cursor:pointer}
 footer{text-align:center;padding:25px;color:#665b53}
 @media print{body{background:white}.wrap{max-width:none;padding:0}.paper{box-shadow:none;border:0;margin:0;padding:12mm;page-break-after:always}.notice,nav,.noprint,footer{display:none}header{background:white;color:var(--m);padding:10px;border-bottom:2px solid var(--s)}}
 @media(max-width:600px){.paper{padding:18px}}
 </style></head><body>
 <header><h1>मिट्टी की महक फाउंडेशन</h1><p>इंसानियत की खुशबू, सेवा का संकल्प।</p><small>MITTI KI MAHAK FOUNDATION</small></header>
-<main class="wrap">
+<main class="wrap">\n<div class="language-tools noprint"><button id="languageButton" type="button" onclick="toggleLanguage()">English</button></div>
 <div class="notice"><b>महत्वपूर्ण:</b> ये केवल नमूना प्रारूप हैं। संस्था का कानूनी पंजीकरण अभी पूरा नहीं हुआ है। इनका उपयोग आधिकारिक प्रमाणपत्र, नियुक्ति-पत्र, दान रसीद, कानूनी नोटिस या सरकारी दस्तावेज़ के रूप में न करें। कोई वास्तविक दान, भुगतान, सदस्यता या नियुक्ति अभी स्वीकार नहीं की जा रही है।</div>
 <nav class="noprint"><a href="index.html">मुख्य वेबसाइट</a><a href="profile.html">संस्था परिचय</a><button class="print" onclick="window.print()">प्रिंट / PDF सेव करें</button></nav>
 
 <article class="paper">
-<div class="brand"><h2>मिट्टी की महक फाउंडेशन</h2><p>इंसानियत की खुशबू, सेवा का संकल्प।</p><p>MITTI KI MAHAK FOUNDATION</p></div>
+<div class="hi-doc"><div class="brand"><h2>मिट्टी की महक फाउंडेशन</h2><p>इंसानियत की खुशबू, सेवा का संकल्प।</p><p>MITTI KI MAHAK FOUNDATION</p></div>
 <center><span class="stamp">नमूना लेटरहेड • SAMPLE ONLY</span></center>
 <p><b>पत्र क्रमांक:</b> [डेमो संदर्भ] <span style="float:right"><b>दिनांक:</b> [दिनांक]</span></p>
 <p><b>प्रति,</b><br>[प्राप्तकर्ता का नाम / पद]<br>[संस्था / पता — केवल आवश्यकता होने पर]</p>
@@ -32,7 +32,7 @@ footer{text-align:center;padding:25px;color:#665b53}
 <p>[यहाँ पत्र का मुख्य संदेश स्पष्ट, विनम्र और तथ्यात्मक भाषा में लिखें। केवल सत्यापित जानकारी शामिल करें।]</p>
 <p>धन्यवाद।</p><p>सादर,<br><b>[नाम / प्रस्तावित संपर्क व्यक्ति]</b><br>[भूमिका — केवल सत्यापित होने पर]</p>
 <p class="small">यह प्रारूप केवल अभ्यास/डिज़ाइन के लिए है। इसे जारी करने से पहले संस्था की कानूनी स्थिति, अधिकृत हस्ताक्षरकर्ता और संपर्क विवरण की पुष्टि आवश्यक है।</p>
-<div class="en"><h2>English Letterhead Template</h2><center><span class="stamp">SAMPLE ONLY — NOT AN OFFICIAL LETTER</span></center>
+</div><div class="en"><h2>English Letterhead Template</h2><center><span class="stamp">SAMPLE ONLY — NOT AN OFFICIAL LETTER</span></center>
 <p><b>Reference:</b> [Draft reference] <span style="float:right"><b>Date:</b> [Date]</span></p>
 <p><b>To,</b><br>[Recipient name / designation]<br>[Organisation / address, if needed]</p>
 <p><b>Subject:</b> [Enter subject]</p><p>Dear Sir / Madam,</p>
@@ -41,7 +41,7 @@ footer{text-align:center;padding:25px;color:#665b53}
 </article>
 
 <article class="paper">
-<center><h2>बैठक कार्यवाही का नमूना</h2><span class="stamp">DEMO TEMPLATE</span></center>
+<div class="hi-doc"><center><h2>बैठक कार्यवाही का नमूना</h2><span class="stamp">DEMO TEMPLATE</span></center>
 <p><b>बैठक की तारीख:</b> [ ] &nbsp; <b>समय:</b> [ ]</p><p><b>स्थान / ऑनलाइन माध्यम:</b> [ ]</p>
 <p><b>बैठक का उद्देश्य:</b> [ ]</p><h3>उपस्थित वयस्क जिम्मेदार व्यक्ति</h3>
 <table><tr><th>क्रम</th><th>नाम / भूमिका</th><th>उपस्थिति की पुष्टि</th></tr><tr><td>1</td><td>[ ]</td><td>[ ]</td></tr><tr><td>2</td><td>[ ]</td><td>[ ]</td></tr></table>
@@ -49,17 +49,17 @@ footer{text-align:center;padding:25px;color:#665b53}
 <table><tr><th>कार्य</th><th>जिम्मेदार व्यक्ति</th><th>लक्ष्य तिथि</th></tr><tr><td>[ ]</td><td>[ ]</td><td>[ ]</td></tr></table>
 <p><b>कार्यवाही लिखने वाले:</b> [ ] &nbsp; <b>समीक्षा:</b> [ ]</p>
 <p class="small">यह खाली नमूना है, किसी वास्तविक बैठक या निर्णय का रिकॉर्ड नहीं। नाबालिगों की बैठक/गतिविधि में जिम्मेदार वयस्क की निगरानी आवश्यक है।</p>
-<div class="en"><h2>Meeting Minutes — Sample</h2><p><b>Date:</b> [ ] &nbsp; <b>Time:</b> [ ] &nbsp; <b>Venue/platform:</b> [ ]</p><p><b>Purpose:</b> [ ]</p><p><b>Attendees:</b> [List only confirmed attendees, with appropriate consent.]</p><p><b>Discussion:</b> [Record only what actually happened.]</p><p><b>Decisions and actions:</b> [Action, responsible adult, target date.]</p><p class="small">Blank template only; not evidence of an actual meeting or resolution.</p></div>
+</div><div class="en"><h2>Meeting Minutes — Sample</h2><p><b>Date:</b> [ ] &nbsp; <b>Time:</b> [ ] &nbsp; <b>Venue/platform:</b> [ ]</p><p><b>Purpose:</b> [ ]</p><p><b>Attendees:</b> [List only confirmed attendees, with appropriate consent.]</p><p><b>Discussion:</b> [Record only what actually happened.]</p><p><b>Decisions and actions:</b> [Action, responsible adult, target date.]</p><p class="small">Blank template only; not evidence of an actual meeting or resolution.</p></div>
 </article>
 
 <article class="paper">
-<center><h2>गतिविधि रिपोर्ट का नमूना</h2><span class="stamp">DEMO TEMPLATE</span></center>
+<div class="hi-doc"><center><h2>गतिविधि रिपोर्ट का नमूना</h2><span class="stamp">DEMO TEMPLATE</span></center>
 <p><b>गतिविधि का नाम:</b> [ ]</p><p><b>तारीख / स्थान:</b> [ ]</p><p><b>उद्देश्य:</b> [ ]</p><p><b>आयोजन की स्थिति:</b> प्रस्तावित / पूर्ण (सही विकल्प चुनें)</p>
 <h3>गतिविधि का विवरण</h3><p>[यदि गतिविधि वास्तव में हुई है तो क्या किया गया, इसका संक्षिप्त और तथ्यात्मक विवरण दें। प्रस्तावित हो तो भविष्यकाल में लिखें।]</p>
 <h3>संसाधन और खर्च</h3><p>[केवल सत्यापित रसीदों और रिकॉर्ड के आधार पर विवरण भरें।]</p>
 <h3>सुरक्षा और सहमति</h3><p>[वयस्क पर्यवेक्षण, अनुमति और गोपनीयता उपायों का विवरण। बच्चों की पहचान वाली फोटो/जानकारी बिना उचित अभिभावकीय अनुमति न जोड़ें।]</p>
 <h3>सीख और अगला कदम</h3><p>[ ]</p>
-<div class="en"><h2>Activity Report — Sample</h2><p><b>Activity:</b> [ ]</p><p><b>Date / location:</b> [ ]</p><p><b>Purpose:</b> [ ]</p><p><b>Status:</b> Proposed / Completed (select accurately)</p><p><b>Description:</b> [Use factual details. Use future tense for proposed activities.]</p><p><b>Resources and expenses:</b> [Enter only verified records.]</p><p><b>Safeguarding and consent:</b> [Describe adult supervision, permissions and privacy measures.]</p><p><b>Learning and next steps:</b> [ ]</p></div>
+</div><div class="en"><h2>Activity Report — Sample</h2><p><b>Activity:</b> [ ]</p><p><b>Date / location:</b> [ ]</p><p><b>Purpose:</b> [ ]</p><p><b>Status:</b> Proposed / Completed (select accurately)</p><p><b>Description:</b> [Use factual details. Use future tense for proposed activities.]</p><p><b>Resources and expenses:</b> [Enter only verified records.]</p><p><b>Safeguarding and consent:</b> [Describe adult supervision, permissions and privacy measures.]</p><p><b>Learning and next steps:</b> [ ]</p></div>
 </article>
 <footer>सेवा • सहयोग • समर्पण<br>प्रारंभिक नमूने — पंजीकरण या आधिकारिक अधिकार का प्रमाण नहीं।</footer>
-</main></body></html>
+</main><script>function toggleLanguage(){const english=document.body.classList.toggle("english");document.documentElement.lang=english?"en":"hi";document.getElementById("languageButton").textContent=english?"हिन्दी":"English";}</script></body></html>
