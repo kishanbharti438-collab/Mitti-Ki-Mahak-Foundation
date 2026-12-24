@@ -1,792 +1,94 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="hi">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#9b241c">
-<link rel="icon" type="image/svg+xml" href="logo.svg">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#7f211c">
+<meta name="description" content="मिट्टी की महक फाउंडेशन — इंसानियत की खुशबू, सेवा का संकल्प। एक प्रारंभिक सामाजिक सेवा पहल।">
 <meta property="og:title" content="मिट्टी की महक फाउंडेशन">
 <meta property="og:description" content="इंसानियत की खुशबू, सेवा का संकल्प।">
-<meta name="description" content="मिट्टी की महक फाउंडेशन - शिक्षा, भोजन, स्वास्थ्य और समाज सेवा की एक पहल।">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <title>मिट्टी की महक फाउंडेशन | इंसानियत की खुशबू</title>
-
 <style>
-:root{--brand-maroon:#9b241c;--brand-saffron:#d99b27;--brand-green:#176b43;--brand-earth:#79502d;--brand-cream:#fff4cf;--brand-text:#26352c}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#26352c;background:#fff;line-height:1.6}
-header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #0001}
-.nav{max-width:1150px;margin:auto;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.logo{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:bold;color:#176b43;min-width:225px}
-.logo img{width:48px;height:48px;object-fit:contain;flex:none}
-.logo span{display:block;font-size:11px;color:#777;font-weight:normal}
-nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-nav a{color:#26352c;text-decoration:none;font-size:14px;font-weight:bold}
-nav a:hover{color:#16834c}
-.faq-list{max-width:820px;margin:auto;display:grid;gap:12px}
-.faq-list details{background:#fff;border:1px solid #e3ebe5;border-radius:10px;padding:16px 18px}
-.faq-list summary{cursor:pointer;color:#176b43;font-weight:bold}
-.faq-list details p{margin-top:10px;color:#58665d}
-.lang{border:1px solid #16834c;background:white;color:#16834c;padding:7px 10px;border-radius:7px}
-.hero{background:linear-gradient(120deg,#0b5637,#16834c);color:white;padding:85px 20px;text-align:center}
-.hero h1{font-size:clamp(32px,6vw,55px);line-height:1.2;margin-bottom:18px}
-.hero p{font-size:18px;max-width:700px;margin:0 auto 25px;color:#e5f5eb}
-.btn{display:inline-block;padding:12px 23px;border-radius:7px;text-decoration:none;font-weight:bold;margin:5px}
-.btn-white{background:white;color:#176b43}
-.btn-outline{border:1px solid white;color:white}
-section{padding:65px 18px}
-.container{max-width:1100px;margin:auto}
-.heading{text-align:center;margin-bottom:35px}
-.heading h2{font-size:30px;color:#176b43;margin-bottom:8px}
-.heading p{color:#69756d}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
-.about-art{background:#e8f5eb;border-radius:18px;padding:35px;text-align:center;font-size:85px}
-.about h2{font-size:30px;color:#176b43;margin-bottom:15px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{padding:25px;background:#fff;border-radius:14px;box-shadow:0 4px 20px #0000000c;border:1px solid #edf1ed}
-.card .emoji{font-size:42px}
-.card h3{color:#176b43;margin:12px 0}
-.green{background:#f0f8f2}
-.mission{background:#145c3c;color:white;text-align:center}
-.mission h2{font-size:30px;margin-bottom:15px}
-.mission p{max-width:760px;margin:auto;color:#e5f5eb}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
-.step{padding:20px;border:1px solid #ffffff55;border-radius:12px}
-.formbox{max-width:650px;margin:auto;background:white;padding:25px;border-radius:14px;box-shadow:0 4px 20px #0001}
-form input,form textarea,form select{width:100%;padding:13px;margin:8px 0 15px;border:1px solid #ccd6ce;border-radius:7px;font-size:15px}
-form button{background:#176b43;color:white;border:0;padding:13px 22px;border-radius:7px;font-size:16px;width:100%}
-.notice{background:#fff7df;border:1px solid #e8d79e;color:#654e16;padding:15px;border-radius:9px;margin:18px 0}
-.contact{text-align:center}
-footer{background:#123d2b;color:white;padding:35px 18px;text-align:center}
-footer p{color:#d5e6dc;margin:8px}
-footer a{color:white}
-@media(max-width:700px){
- .nav{align-items:flex-start;flex-wrap:wrap}
- nav{gap:12px}
- nav a{font-size:13px}
- .about{grid-template-columns:1fr}
- .cards,.steps{grid-template-columns:1fr}
- .hero{padding:65px 17px}
- section{padding:48px 16px}
-}
+:root{--maroon:#7f211c;--red:#9b3027;--saffron:#d69b32;--green:#225b43;--deep:#173d30;--cream:#fff8e9;--ink:#26352e;--muted:#66736b;--line:#e9e4d8;--white:#fff;--shadow:0 14px 38px #26352e12}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",Arial,sans-serif;color:var(--ink);line-height:1.7;background:#fff}a{color:inherit}button{font:inherit}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+.topline{background:var(--deep);color:#f8ead0;text-align:center;padding:7px 12px;font-size:12px;letter-spacing:.2px}
+header{position:sticky;top:0;z-index:50;background:#fffdf8ed;backdrop-filter:blur(12px);border-bottom:1px solid #eee8dc}
+.navwrap{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:245px}.brand img{width:55px;height:55px;object-fit:contain}.brandname{font-weight:850;color:var(--maroon);font-size:18px;line-height:1.25}.tagline{display:block;color:var(--muted);font-size:11px;font-weight:500;margin-top:4px}
+nav{display:flex;align-items:center;justify-content:flex-end;gap:16px;flex-wrap:wrap}nav a{text-decoration:none;font-size:13px;font-weight:700;color:#34463b}nav a:hover{color:var(--red)}
+.navactions{display:flex;gap:8px;align-items:center}.lang,.menu{border:1px solid #d8cbb8;background:#fff;color:var(--green);border-radius:999px;padding:8px 13px;font-weight:750;cursor:pointer}.menu{display:none}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 20%,#d69b3230,transparent 26%),linear-gradient(115deg,#173d30 0%,#225b43 58%,#2d6c4d 100%);color:white;padding:90px 0 86px}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #f1d49a45;border-radius:50%;width:430px;height:430px;right:-120px;top:-180px}.hero:after{width:300px;height:300px;right:-55px;top:-115px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#f6d99e;border:1px solid #f6d99e66;background:#ffffff0d;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:750;letter-spacing:.3px}
+h1{font-size:clamp(38px,5.7vw,66px);line-height:1.18;letter-spacing:-1.2px;margin:20px 0 17px;max-width:760px}.hero p{font-size:17px;color:#e2eee6;max-width:650px;margin:0 0 28px}
+.actions{display:flex;gap:11px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:9px;padding:12px 19px;font-weight:800;font-size:14px;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn-gold{background:var(--saffron);color:#2b2418}.btn-glass{border:1px solid #ffffff80;color:white;background:#ffffff0b}
+.hero-panel{background:#fffaf0;color:var(--ink);border:1px solid #f2dfb9;border-radius:22px;padding:27px;box-shadow:0 20px 50px #071e1533;transform:rotate(1deg)}.seal{width:66px;height:66px;border-radius:18px;background:#f6ead1;display:grid;place-items:center;font-size:34px;margin-bottom:16px}.hero-panel h2{font-size:22px;color:var(--maroon);margin:0 0 8px}.hero-panel p{font-size:14px;color:#58665d;margin:0}.panel-line{height:1px;background:#e9ddc9;margin:18px 0}.panel-foot{font-size:12px;color:var(--green);font-weight:800}
+.status{background:#fff5df;border-bottom:1px solid #f0dfb9}.status-inner{display:flex;gap:12px;align-items:flex-start;padding:15px 0;color:#624b21;font-size:13px}.status strong{color:#70421b}
+section{padding:76px 0}.section-head{text-align:center;max-width:760px;margin:0 auto 36px}.kicker{font-size:12px;color:var(--red);font-weight:850;letter-spacing:1.4px;text-transform:uppercase}.section-head h2{font-size:clamp(27px,3.4vw,39px);line-height:1.25;color:var(--deep);margin:8px 0 10px}.section-head p{margin:0;color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:46px;align-items:center}.about-art{min-height:330px;border-radius:24px;background:linear-gradient(145deg,#f7ead0,#e6f0e6);display:grid;place-items:center;position:relative;overflow:hidden}.about-art:before{content:"";position:absolute;width:240px;height:240px;border:1px solid #9b302744;border-radius:50%}.about-art:after{content:"";position:absolute;width:190px;height:190px;border:1px dashed #225b4370;border-radius:50%}.art-mark{font-size:90px;z-index:1}.about-copy h2{font-size:30px;color:var(--deep);line-height:1.3;margin:0 0 15px}.about-copy p{color:var(--muted);margin:0 0 14px}.mini-note{border-left:4px solid var(--saffron);padding:13px 16px;background:#fff9ed;border-radius:0 10px 10px 0;font-size:13px;color:#675536;margin-top:20px}
+.soft{background:#fbfaf6}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 6px 22px #1b38260a}.card-icon{width:49px;height:49px;border-radius:14px;background:#f7efdf;display:grid;place-items:center;font-size:25px}.card h3{font-size:18px;color:var(--green);margin:15px 0 7px}.card p{font-size:14px;color:var(--muted);margin:0}
+.values{background:var(--deep);color:white}.values .section-head h2{color:white}.values .section-head p{color:#d6e4da}.values .kicker{color:#f0c979}.value-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.value{padding:20px 17px;border:1px solid #ffffff2b;border-radius:14px;background:#ffffff0a}.value b{display:block;color:#f3d28e;font-size:16px;margin-bottom:5px}.value span{font-size:13px;color:#d7e5dc}
+.roadmap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}.road{border:1px solid var(--line);border-radius:16px;padding:23px;background:white}.road-no{font-size:12px;color:var(--red);font-weight:900;letter-spacing:1px}.road h3{margin:8px 0;color:var(--deep);font-size:18px}.road p{margin:0;color:var(--muted);font-size:14px}
+.resource-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.resource{display:flex;gap:14px;align-items:center;padding:17px;border:1px solid var(--line);border-radius:13px;text-decoration:none;background:#fff;transition:.2s}.resource:hover{border-color:#c9aa70;transform:translateY(-2px);box-shadow:var(--shadow)}.resource-icon{width:43px;height:43px;flex:none;border-radius:12px;background:#f5eddd;display:grid;place-items:center;font-size:21px}.resource b{display:block;color:var(--green);font-size:14px}.resource small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.faq{max-width:850px;margin:auto;display:grid;gap:11px}.faq details{background:white;border:1px solid var(--line);border-radius:12px;padding:16px 19px}.faq summary{font-weight:800;color:var(--green);cursor:pointer}.faq p{color:var(--muted);font-size:14px;margin:10px 0 0}
+.contactbox{background:linear-gradient(120deg,#f7efdf,#edf4ed);border:1px solid #e7dfcf;border-radius:22px;padding:35px;text-align:center}.contactbox h2{color:var(--deep);margin:0 0 8px;font-size:28px}.contactbox p{color:var(--muted);max-width:700px;margin:0 auto 18px}.contactbox .btn{background:var(--green);color:white}
+footer{background:#102e23;color:white;padding:40px 0 22px}.footgrid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px}.footbrand{font-size:20px;font-weight:850;color:#f3d28e}.footgrid p{color:#c7d7cc;font-size:13px;max-width:520px}.footlinks{display:flex;flex-wrap:wrap;gap:10px 17px;align-content:start}.footlinks a{color:#e6eee8;text-decoration:none;font-size:13px}.copyright{border-top:1px solid #ffffff24;margin-top:25px;padding-top:16px;color:#aebfb4;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr .8fr;gap:25px}nav{gap:10px}nav a{font-size:12px}.brand{min-width:210px}.cards,.resource-grid{grid-template-columns:repeat(2,1fr)}.value-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.container{width:min(100% - 30px,560px)}.navwrap{min-height:70px;flex-wrap:wrap;padding:9px 0}.brand img{width:47px;height:47px}.brandname{font-size:16px}.menu{display:inline-block}.navactions{margin-left:auto}nav{display:none;width:100%;padding:8px 0 14px;justify-content:flex-start;gap:8px}nav.open{display:flex}nav a{padding:7px 9px;background:#f7f4ec;border-radius:7px;font-size:12px}.hero{padding:62px 0}.hero-grid{grid-template-columns:1fr}.hero-panel{max-width:440px;transform:none}.hero p{font-size:15px}section{padding:56px 0}.about-grid{grid-template-columns:1fr;gap:25px}.about-art{min-height:220px}.art-mark{font-size:70px}.cards,.roadmap,.resource-grid{grid-template-columns:1fr}.value-grid{grid-template-columns:repeat(2,1fr)}.contactbox{padding:25px 18px}.footgrid{grid-template-columns:1fr;gap:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
-
 <body>
-
-<header>
-<div class="nav">
-<div class="logo"><img src="logo.svg" alt="मिट्टी की महक फाउंडेशन का राजस्थानी लोगो"><div>मिट्टी की महक फाउंडेशन
-<span>इंसानियत की खुशबू, सेवा का संकल्प</span></div></div>
-<nav>
-<a href="#home">होम</a>
-<a href="#about">हमारे बारे में</a>
-<a href="#team">हमारी टीम</a>
-<a href="volunteer.html" target="_blank" rel="noopener">स्वयंसेवक जिम्मेदारियाँ</a>
-<a href="volunteer-handbook.html" target="_blank" rel="noopener">प्रशिक्षण पुस्तिका</a>
-<a href="#membership" id="membershipNav">सदस्यता</a>
-<a href="#goals">उद्देश्य और योजनाएँ</a>
-<a href="#gallery">गैलरी और रिपोर्ट</a>
-<a href="#transparency" id="transparencyNav">पारदर्शिता</a>
-<a href="#work">हमारे कार्य</a>
-<a href="#donate" id="donateNav">दान व्यवस्था</a>
-<a href="#volunteer">जुड़ें</a>
-<a href="#faq">सवाल-जवाब</a>
-<a href="#contact">संपर्क</a>
-<a href="stationery.html" target="_blank" rel="noopener">लेटरहेड / विजिटिंग कार्ड</a> <a href="official-documents.html" target="_blank" rel="noopener">दस्तावेज़ प्रारूप</a> <a href="transparency-records.html" target="_blank" rel="noopener">पारदर्शिता रिकॉर्ड प्रारूप</a> | <a href="profile.html" target="_blank" rel="noopener">संस्था की परिचय पुस्तिका</a>
-<a href="#helpdesk" id="helpdeskNav">सहायता केंद्र</a>
-<button class="lang" onclick="toggleLanguage()">English</button>
+<div class="topline" data-hi="राजस्थानी मिट्टी से प्रेरित • सेवा, सम्मान और पारदर्शिता" data-en="Inspired by Rajasthan • Service, dignity and transparency">राजस्थानी मिट्टी से प्रेरित • सेवा, सम्मान और पारदर्शिता</div>
+<header><div class="container navwrap">
+<a class="brand" href="#home"><img src="logo.svg" alt="मिट्टी की महक फाउंडेशन लोगो"><span class="brandname">मिट्टी की महक फाउंडेशन<span class="tagline" data-hi="इंसानियत की खुशबू, सेवा का संकल्प" data-en="The fragrance of humanity, a promise of service">इंसानियत की खुशबू, सेवा का संकल्प</span></span></a>
+<div class="navactions"><button class="lang" id="langBtn" type="button">English</button><button class="menu" id="menuBtn" type="button" aria-expanded="false">मेन्यू ☰</button></div>
+<nav id="mainNav" aria-label="मुख्य नेविगेशन">
+<a href="#home" data-hi="होम" data-en="Home">होम</a><a href="#about" data-hi="परिचय" data-en="About">परिचय</a><a href="#focus" data-hi="उद्देश्य" data-en="Focus">उद्देश्य</a><a href="#journey" data-hi="आगे की राह" data-en="Roadmap">आगे की राह</a><a href="#resources" data-hi="दस्तावेज़" data-en="Resources">दस्तावेज़</a><a href="#faq" data-hi="सवाल-जवाब" data-en="FAQ">सवाल-जवाब</a><a href="#contact" data-hi="संपर्क" data-en="Contact">संपर्क</a>
 </nav>
-</div>
-</header>
-
+</div></header>
 <main>
-<div class="hero" id="home">
-<h1 id="heroTitle">इंसानियत की खुशबू,<br>सेवा का संकल्प</h1>
-<p id="heroText">एक बेहतर समाज बनाने की छोटी-सी पहल। हमारा उद्देश्य जरूरतमंद लोगों तक शिक्षा, भोजन और स्वास्थ्य सहायता के अवसर पहुँचाना है।</p>
-<a class="btn btn-white" href="#about">हमारे बारे में जानें</a>
-<a class="btn btn-outline" href="#volunteer">हमसे जुड़ें</a>
-</div>
-
-<section id="about">
-<div class="container about">
-<div class="about-art">🤝🌱</div>
-<div>
-<h2>हमारा परिचय</h2>
-<p>मिट्टी की महक फाउंडेशन एक समाज सेवा की पहल है। हमारा सपना है कि हर जरूरतमंद व्यक्ति को सम्मान, सहयोग और आगे बढ़ने का अवसर मिले।</p>
-<br>
-<p>हम शिक्षा, भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग जैसे क्षेत्रों में सकारात्मक बदलाव लाने का संकल्प रखते हैं।</p>
-</div>
-<div class="card founder-message" style="grid-column:1/-1;border-left:4px solid #16834c;background:#f8fcf9">
-<h3 id="founderTitle">संस्थापक का संदेश</h3>
-<p id="founderMessage">“मेरा विश्वास है कि समाज में बदलाव की शुरुआत छोटे-छोटे अच्छे प्रयासों से होती है। मिट्टी की महक फाउंडेशन का उद्देश्य सेवा, सम्मान और सहयोग की भावना को आगे बढ़ाना है। हम हर कदम पारदर्शिता और जिम्मेदारी के साथ उठाने का संकल्प रखते हैं।”</p>
-<p id="founderSign" style="margin-top:12px;color:#176b43;font-weight:bold">— मिट्टी की महक फाउंडेशन की ओर से</p>
-</div>
-</div>
-</section>
-
-
-<section id="profile" class="green">
-<div class="container">
-<div class="heading">
-<h2 id="profileTitle">संस्था का परिचय-पत्र</h2>
-<p id="profileIntro">मिट्टी की महक फाउंडेशन — उद्देश्य, कार्यक्षेत्र और वर्तमान स्थिति।</p>
-</div>
-<div class="cards">
-<div class="card"><div class="emoji">🌱</div><h3 id="profileNameTitle">संस्था का नाम</h3><p id="profileNameText">मिट्टी की महक फाउंडेशन (Mitti Ki Mahak Foundation)</p></div>
-<div class="card"><div class="emoji">🎯</div><h3 id="profileVisionTitle">हमारी सोच</h3><p id="profileVisionText">सम्मान, सहयोग और इंसानियत के मूल्यों के साथ समाज में सकारात्मक योगदान देने की आकांक्षा।</p></div>
-<div class="card"><div class="emoji">📚</div><h3 id="profileFocusTitle">प्रस्तावित कार्यक्षेत्र</h3><p id="profileFocusText">शिक्षा जागरूकता, भोजन सहयोग, स्वास्थ्य जागरूकता और सामुदायिक सहभागिता। ये भविष्य के प्रस्तावित क्षेत्र हैं।</p></div>
-</div>
-<div class="card" style="max-width:900px;margin:22px auto 0">
-<h3 id="profileStatusTitle">वर्तमान संस्थागत स्थिति</h3>
-<p id="profileStatusText">यह एक प्रारंभिक सामाजिक सेवा पहल की वेबसाइट है। कानूनी पंजीकरण पूरा होने, आवश्यक अनुमतियाँ मिलने या कोई सेवा कार्यक्रम सक्रिय होने का दावा नहीं किया जा रहा है। अभी दान, भुगतान या आधिकारिक सदस्यता स्वीकार नहीं की जा रही है।</p>
-<h3 id="profileGovernanceTitle" style="margin-top:18px">संचालन और जवाबदेही</h3>
-<p id="profileGovernanceText">कानूनी स्वरूप, जिम्मेदार पदाधिकारियों, संपर्क विवरण और प्रशासनिक प्रक्रियाओं की पुष्टि होने के बाद ही सत्यापित जानकारी प्रकाशित की जाएगी। किसी व्यक्ति का नाम या निजी संपर्क बिना सहमति सार्वजनिक नहीं किया जाएगा।</p>
-<div class="notice"><strong id="profileNoteTitle">महत्वपूर्ण सूचना:</strong> <span id="profileNoteText">यह परिचय-पत्र प्रारंभिक जानकारी के लिए है, पंजीकरण प्रमाणपत्र या कानूनी संस्था होने का प्रमाण नहीं।</span></div>
-</div>
-</div>
-</section>
-
-
-<section id="team">
-<div class="container">
-<div class="heading">
-<h2 id="teamTitle">हमारी टीम और सहयोग</h2>
-<p id="teamIntro">अच्छे काम की शुरुआत मिलकर चलने से होती है।</p>
-</div>
-<div class="cards">
-<div class="card"><div class="emoji">🤝</div><h3 id="teamRole1">स्वयंसेवक सहयोग</h3><p id="teamDesc1">समाज सेवा के कार्यों में समय और कौशल से सहयोग देने वाले लोग।</p></div>
-<div class="card"><div class="emoji">📚</div><h3 id="teamRole2">शिक्षा और जागरूकता</h3><p id="teamDesc2">शिक्षा और उपयोगी जानकारी को लोगों तक पहुँचाने में सहयोग।</p></div>
-<div class="card"><div class="emoji">🌱</div><h3 id="teamRole3">सेवा समन्वय</h3><p id="teamDesc3">भविष्य की सामाजिक पहलों को जिम्मेदारी से व्यवस्थित करने का प्रयास।</p></div>
-</div>
-<div class="notice" style="max-width:850px;margin:22px auto 0"><strong id="teamNoticeTitle">पारदर्शिता:</strong> <span id="teamNotice">वर्तमान में टीम के सदस्यों के नाम या तस्वीरें प्रकाशित नहीं की गई हैं। पुष्टि और सहमति मिलने के बाद ही वास्तविक परिचय जोड़े जाएँगे।</span></div>
-</div>
-</section>
-
-
-<section id="membership" class="green">
-<div class="container">
-<div class="heading">
-<h2 id="membershipTitle">सदस्यता और जुड़ने की जानकारी</h2>
-<p id="membershipIntro">फाउंडेशन से जुड़ने की प्रक्रिया पारदर्शी और जिम्मेदार तरीके से तय की जाएगी।</p>
-</div>
-<div class="cards">
-<div class="card"><div class="emoji">🤝</div><h3 id="membershipRoleTitle">स्वयंसेवक सहयोग</h3><p id="membershipRoleText">भविष्य में इच्छुक लोग अपनी रुचि, उपलब्ध समय और कौशल के अनुसार सहयोग कर सकेंगे।</p></div>
-<div class="card"><div class="emoji">📋</div><h3 id="membershipProcessTitle">प्रक्रिया</h3><p id="membershipProcessText">सदस्यता के नियम, पात्रता और जिम्मेदारियाँ संस्था की कानूनी व प्रशासनिक तैयारी के बाद घोषित की जाएँगी।</p></div>
-<div class="card"><div class="emoji">🔒</div><h3 id="membershipPrivacyTitle">गोपनीयता</h3><p id="membershipPrivacyText">सुरक्षित व्यवस्था और स्पष्ट सहमति के बिना किसी से निजी जानकारी नहीं माँगी जाएगी।</p></div>
-</div>
-<div class="notice" style="max-width:900px;margin:24px auto 0"><strong id="membershipNoticeTitle">महत्वपूर्ण सूचना:</strong> <span id="membershipNoticeText">अभी आधिकारिक सदस्यता शुरू नहीं हुई है। कोई सदस्यता शुल्क या पंजीकरण राशि तय/स्वीकार नहीं की जा रही है। यह सेक्शन केवल जानकारी के लिए है; कृपया अभी नाम, मोबाइल नंबर, पहचान पत्र या भुगतान विवरण साझा न करें।</span></div>
-</div>
-</section>
-
-
-<section id="goals">
-<div class="container">
-<div class="heading">
-<h2 id="goalsTitle">हमारे उद्देश्य और भविष्य की योजनाएँ</h2>
-<p id="goalsIntro">हम योजनाबद्ध, जिम्मेदार और पारदर्शी तरीके से आगे बढ़ना चाहते हैं।</p>
-</div>
-<div class="cards">
-<div class="card"><div class="emoji">🎓</div><h3 id="goal1Title">शिक्षा के अवसर</h3><p id="goal1Text">बच्चों और युवाओं में शिक्षा के प्रति जागरूकता बढ़ाने तथा सीखने के अवसरों से जोड़ने की योजना।</p></div>
-<div class="card"><div class="emoji">🥗</div><h3 id="goal2Title">समुदाय का सहयोग</h3><p id="goal2Text">स्थानीय जरूरतों को समझकर भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग की पहल विकसित करना।</p></div>
-<div class="card"><div class="emoji">🌍</div><h3 id="goal3Title">जिम्मेदार विस्तार</h3><p id="goal3Text">उचित पंजीकरण, आवश्यक अनुमतियों और सक्षम टीम के बाद ही गतिविधियों को चरणबद्ध तरीके से आगे बढ़ाना।</p></div>
-</div>
-<div class="notice" style="max-width:900px;margin:24px auto 0"><strong id="roadmapLabel">आगे की राह:</strong> <span id="roadmapText">पहले कानूनी और प्रशासनिक तैयारी, फिर स्थानीय जरूरतों का आकलन, उसके बाद उपलब्ध संसाधनों के अनुसार छोटी और सत्यापित सेवा पहल। ये भविष्य की योजनाएँ हैं, अभी चल रहे कार्यक्रम नहीं।</span></div>
-</div>
-</section>
-
-
-<section id="transparency">
-<div class="container">
-<div class="heading">
-<h2 id="transparencyTitle">पारदर्शिता और वार्षिक रिपोर्ट</h2>
-<p id="transparencyIntro">विश्वास का आधार सही जानकारी, जवाबदेही और सत्यापित रिकॉर्ड हैं।</p>
-</div>
-<div class="cards">
-<div class="card"><div class="emoji">📑</div><h3 id="transparencyAnnualTitle">वार्षिक रिपोर्ट</h3><p id="transparencyAnnualText">संस्था की गतिविधियाँ शुरू होने और सत्यापित रिकॉर्ड उपलब्ध होने के बाद ही वार्षिक रिपोर्ट यहाँ प्रकाशित की जाएगी।</p></div>
-<div class="card"><div class="emoji">💰</div><h3 id="transparencyFinanceTitle">आय-व्यय विवरण</h3><p id="transparencyFinanceText">लागू नियमों के अनुसार अधिकृत वित्तीय रिकॉर्ड तैयार होने पर ही सही आय-व्यय विवरण साझा किया जाएगा। अभी कोई दान स्वीकार नहीं किया जा रहा है।</p></div>
-<div class="card"><div class="emoji">🛡️</div><h3 id="transparencyAuditTitle">जाँच और जवाबदेही</h3><p id="transparencyAuditText">जहाँ आवश्यक होगा, संबंधित रिकॉर्ड और रिपोर्ट उचित समीक्षा के बाद साझा किए जाएँगे। किसी अप्रमाणित आँकड़े या उपलब्धि का दावा नहीं किया जाएगा।</p></div>
-</div>
-<div class="notice" style="max-width:900px;margin:24px auto 0"><strong id="transparencyNoticeTitle">वर्तमान स्थिति:</strong> <span id="transparencyNoticeText">यह सेक्शन भविष्य की रिपोर्टिंग व्यवस्था के लिए है। अभी कोई वार्षिक रिपोर्ट, ऑडिट या वित्तीय आँकड़ा उपलब्ध होने का दावा नहीं है।</span></div>
-</div>
-</section>
-
-
-<section id="gallery" class="green">
-<div class="container">
-<div class="heading">
-<h2 id="galleryTitle">फोटो गैलरी और गतिविधियों की रिपोर्ट</h2>
-<p id="galleryIntro">हम केवल वास्तविक और सत्यापित गतिविधियों की जानकारी साझा करेंगे।</p>
-</div>
-<div class="cards">
-<div class="card"><div class="emoji">📷</div><h3 id="galleryCard1Title">फोटो गैलरी</h3><p id="galleryCard1Text">अभी कोई सत्यापित गतिविधि फोटो उपलब्ध नहीं है। अनुमति मिलने के बाद ही तस्वीरें प्रकाशित की जाएँगी।</p></div>
-<div class="card"><div class="emoji">📝</div><h3 id="galleryCard2Title">कार्य रिपोर्ट</h3><p id="galleryCard2Text">वास्तविक सेवा गतिविधियाँ शुरू होने पर तारीख, स्थान और कार्य का संक्षिप्त विवरण यहाँ दिया जाएगा।</p></div>
-<div class="card"><div class="emoji">📊</div><h3 id="galleryCard3Title">पारदर्शिता रिकॉर्ड</h3><p id="galleryCard3Text">सत्यापित जानकारी और लागू नियमों के अनुसार रिपोर्ट उपलब्ध होने पर यहाँ प्रकाशित की जाएगी।</p></div>
-</div>
-<div class="notice" style="max-width:900px;margin:24px auto 0"><strong id="galleryNoticeTitle">महत्वपूर्ण:</strong> <span id="galleryNoticeText">यह सेक्शन अभी खाली है क्योंकि कोई गतिविधि या रिपोर्ट सत्यापित रूप से दर्ज नहीं की गई है। कोई नकली फोटो, आँकड़ा या उपलब्धि नहीं दिखाई जाएगी।</span></div>
-</div>
-</section>
-
-<section class="green" id="work">
-<div class="container">
-<div class="heading">
-<h2>हमारे सेवा क्षेत्र</h2>
-<p>छोटे प्रयासों से बड़े बदलाव की ओर।</p>
-</div>
-<div class="cards">
-<div class="card">
-<div class="emoji">📚</div>
-<h3>शिक्षा सहायता</h3>
-<p>बच्चों की शिक्षा के प्रति जागरूकता और जरूरतमंद विद्यार्थियों को सहयोग देने की पहल।</p>
-</div>
-<div class="card">
-<div class="emoji">🍲</div>
-<h3>भोजन सेवा</h3>
-<p>जरूरतमंद परिवारों तक भोजन और राशन सहायता पहुँचाने का प्रयास।</p>
-</div>
-<div class="card">
-<div class="emoji">🏥</div>
-<h3>स्वास्थ्य जागरूकता</h3>
-<p>स्वास्थ्य संबंधी जानकारी, जागरूकता और जरूरतमंदों को उचित सहायता से जोड़ना।</p>
-</div>
-</div>
-</div>
-</section>
-
-<section class="mission">
-<div class="container">
-<h2>हमारा संकल्प</h2>
-<p>हम ऐसा समाज बनाना चाहते हैं जहाँ कोई भी व्यक्ति अकेला महसूस न करे। सेवा, सहयोग और इंसानियत ही हमारी सबसे बड़ी पहचान हो।</p>
-<div class="steps">
-<div class="step"><h3>❤️ सेवा</h3><p>जरूरतमंदों की मदद करना।</p></div>
-<div class="step"><h3>🤝 सहयोग</h3><p>लोगों को अच्छे कार्यों से जोड़ना।</p></div>
-<div class="step"><h3>🌱 बदलाव</h3><p>समाज में सकारात्मक बदलाव लाना।</p></div>
-</div>
-</div>
-</section>
-
-
-<section id="donate" class="green">
-<div class="container">
-<div class="heading">
-<h2 id="donateTitle">दान और ऑनलाइन रसीद</h2>
-<p id="donateIntro">पारदर्शी और जिम्मेदार दान व्यवस्था की तैयारी।</p>
-</div>
-<div class="cards">
-<div class="card">
-<div class="emoji">🤝</div>
-<h3 id="donateStatusTitle">दान अभी शुरू नहीं हुआ है</h3>
-<p id="donateStatusText">फाउंडेशन का कानूनी पंजीकरण, संस्था के नाम का बैंक खाता और आवश्यक अनुमतियाँ पूरी होने तक कोई भुगतान या दान स्वीकार नहीं किया जाएगा।</p>
-</div>
-<div class="card">
-<div class="emoji">🧾</div>
-<h3 id="receiptTitle">ऑनलाइन रसीद — नमूना</h3>
-<p id="receiptText">पंजीकरण और अधिकृत रसीद व्यवस्था पूरी होने के बाद ही वास्तविक रसीद जारी होगी। अभी कोई रसीद या भुगतान प्रमाणपत्र जारी नहीं किया जाता।</p>
-<div class="notice" style="margin-top:14px"><strong id="receiptDemoLabel">DEMO — मान्य रसीद नहीं</strong><p id="receiptDemoText">मिट्टी की महक फाउंडेशन | दानकर्ता: नमूना | राशि: ₹0 | रसीद संख्या: जारी नहीं</p></div>
-</div>
-<div class="card">
-<div class="emoji">📊</div>
-<h3 id="donateTransparencyTitle">दान का हिसाब</h3>
-<p id="donateTransparencyText">भविष्य में प्राप्त दान और खर्च का सत्यापित रिकॉर्ड, लागू नियमों और दानदाताओं की गोपनीयता का ध्यान रखते हुए साझा किया जाएगा।</p>
-</div>
-</div>
-<div class="heading" style="margin-top:34px">
-<h2 id="donateStepsTitle">दान व्यवस्था शुरू करने के चरण</h2>
-<p id="donateStepsIntro">हर चरण की पुष्टि के बाद ही अगला कदम उठाया जाएगा।</p>
-</div>
-<div class="steps" style="color:#26352c">
-<div class="card"><h3 id="donateStep1Title">1. कानूनी पंजीकरण</h3><p id="donateStep1Text">संस्था का सही कानूनी स्वरूप और पंजीकरण पूरा करना।</p></div>
-<div class="card"><h3 id="donateStep2Title">2. बैंक और अनुमति</h3><p id="donateStep2Text">संस्था के नाम का बैंक खाता और लागू अनुमतियाँ सुनिश्चित करना।</p></div>
-<div class="card"><h3 id="donateStep3Title">3. सुरक्षित भुगतान</h3><p id="donateStep3Text">अधिकृत भुगतान सेवा, गोपनीयता और हिसाब-किताब की जाँच करना।</p></div>
-<div class="card"><h3 id="donateStep4Title">4. रसीद और रिपोर्ट</h3><p id="donateStep4Text">सत्यापित भुगतान के बाद क्रमांकित रसीद और पारदर्शी रिपोर्ट की व्यवस्था।</p></div>
-</div>
-<div class="notice" style="max-width:900px;margin:24px auto 0">
-<strong id="donateSafetyTitle">जरूरी सूचना:</strong>
-<span id="donateSafetyText">कृपया अभी किसी व्यक्तिगत खाते या अनौपचारिक लिंक पर पैसे न भेजें। 80G या टैक्स छूट का कोई दावा नहीं किया जा रहा है।</span>
-</div>
-</div>
-</section>
-
-<section id="volunteer">
-<div class="container">
-<div class="heading">
-<h2>हमसे जुड़ें</h2>
-<p>आपका समय और सहयोग समाज के लिए उपयोगी हो सकता है।</p>
-</div>
-<div class="formbox">
-<form onsubmit="volunteerSubmit(event)">
-<label>आपका नाम</label>
-<input type="text" id="vname" placeholder="अपना नाम लिखें" required>
-<label>मोबाइल नंबर</label>
-<input type="tel" id="vphone" placeholder="मोबाइल नंबर लिखें" required>
-<label>आपका शहर</label>
-<input type="text" id="vcity" placeholder="शहर या गाँव का नाम">
-<label>आप कैसे जुड़ना चाहते हैं?</label>
-<select id="vtype">
-<option>स्वयंसेवक</option>
-<option>सेवा सहयोग</option>
-<option>सामाजिक अभियान</option>
-</select>
-<label style="display:flex;align-items:flex-start;gap:9px;font-weight:normal;margin:5px 0 15px">
-<input type="checkbox" id="vconsent" required style="width:auto;margin:4px 0 0">
-<span id="consentText">मैं समझता/समझती हूँ कि यह अभी डेमो फॉर्म है और मेरी जानकारी कहीं जमा नहीं होगी।</span>
-</label>
-<button type="submit">अपनी रुचि दर्ज करें</button>
-</form>
-<div id="formMessage"></div>
-<p style="font-size:12px;color:#777;margin-top:12px" id="privacyNote">महत्वपूर्ण: डेटाबेस जुड़ने तक यह फॉर्म केवल प्रदर्शन के लिए है। कृपया अभी वास्तविक मोबाइल नंबर या निजी जानकारी दर्ज न करें।</p>
-</div>
-</div>
-</section>
-
-<section class="green">
-<div class="container">
-<div class="heading">
-<h2>पारदर्शिता और विश्वास</h2>
-<p>हर सामाजिक पहल में ईमानदारी और जवाबदेही जरूरी है।</p>
-</div>
-<div class="card">
-<h3>हमारी प्रतिबद्धता</h3>
-<p>फाउंडेशन के पंजीकरण, बैंक खाते, अधिकृत कार्यों और आवश्यक अनुमतियों की प्रक्रिया पूरी होने के बाद ही वास्तविक गतिविधियों और वित्तीय रिपोर्ट की जानकारी यहाँ प्रकाशित की जाएगी।</p>
-<p>हम बिना प्रमाण के दान, लाभार्थियों या खर्च के आँकड़े प्रकाशित नहीं करेंगे।</p>
-</div>
-<div class="notice">
-<strong>महत्वपूर्ण सूचना:</strong> फाउंडेशन का पंजीकरण और भुगतान व्यवस्था पूरी होने तक यह वेबसाइट जानकारी देने के लिए है। अभी इस वेबसाइट पर वास्तविक दान स्वीकार नहीं किया जा रहा है। 80G कर छूट या विदेशी दान की सुविधा का कोई दावा नहीं किया जा रहा है।
-</div>
-</div>
-</section>
-
-<section id="faq" class="green">
-<div class="container">
-<div class="heading">
-<h2>अक्सर पूछे जाने वाले सवाल</h2>
-<p>फाउंडेशन से जुड़ने से पहले जरूरी जानकारी।</p>
-</div>
-<div class="faq-list">
-<details><summary>क्या फाउंडेशन का पंजीकरण हो चुका है?</summary><p>पंजीकरण की प्रक्रिया अभी पूरी नहीं हुई है। पंजीकरण और आवश्यक अनुमतियाँ पूरी होने के बाद सही जानकारी यहाँ अपडेट की जाएगी।</p></details>
-<details><summary>क्या अभी दान दिया जा सकता है?</summary><p>नहीं। फिलहाल वेबसाइट केवल जानकारी के लिए है। अभी कोई वास्तविक दान या भुगतान स्वीकार नहीं किया जा रहा है।</p></details>
-<details><summary>मैं स्वयंसेवक के रूप में कैसे जुड़ सकता/सकती हूँ?</summary><p>आप रुचि फॉर्म देख सकते हैं। डेटाबेस जुड़ने तक यह डेमो है और आपकी जानकारी सेव या भेजी नहीं जाती।</p></details>
-<details><summary>क्या अभी कोई सेवा कार्यक्रम चल रहा है?</summary><p>इस वेबसाइट पर अभी किसी चल रहे कार्यक्रम या लाभार्थी का दावा नहीं किया जा रहा है। सत्यापित जानकारी उपलब्ध होने पर अपडेट की जाएगी।</p></details>
-</div>
-</div>
-</section>
-
-<section id="contact">
-<div class="container contact">
-<div class="heading">
-<h2>संपर्क करें</h2>
-<p>मिट्टी की महक फाउंडेशन</p>
-</div>
-<div class="card" style="max-width:700px;margin:auto">
-<h3 id="contactOfficialTitle">आधिकारिक संपर्क</h3>
-<p id="contactOfficialText">फाउंडेशन का आधिकारिक ईमेल और सुरक्षित संपर्क माध्यम तैयार होने पर यहाँ प्रकाशित किया जाएगा।</p>
-<p id="contactPrivacyText" style="margin-top:12px">फिलहाल व्यक्तिगत मोबाइल नंबर सार्वजनिक नहीं किया जा रहा है।</p>
-<p id="contactLocationText" style="margin-top:12px">स्थान: भारत</p>
-</div>
-<div class="card" id="helpdesk" style="max-width:850px;margin:24px auto 0;text-align:left">
-<h3 id="helpdeskTitle" style="color:#176b43">संपर्क और शिकायत सहायता केंद्र</h3>
-<p id="helpdeskIntro" style="margin-top:8px">आपका सुझाव, सवाल या शिकायत हमारे लिए महत्वपूर्ण है। आधिकारिक संपर्क माध्यम तैयार होने पर यहाँ प्रकाशित किया जाएगा।</p>
-<div class="notice" style="margin-top:16px">
-<strong id="helpdeskStatusTitle">अभी सहायता अनुरोध जमा नहीं हो रहे हैं।</strong>
-<p id="helpdeskStatusText">यह जानकारी वाला सेक्शन है, कोई ऑनलाइन शिकायत फॉर्म अभी सक्रिय नहीं है। कृपया यहाँ या किसी अनौपचारिक व्यक्ति को अपना मोबाइल नंबर, पता, पहचान पत्र, पासवर्ड या बैंक जानकारी न भेजें।</p>
-</div>
-<h3 id="helpdeskStepsTitle" style="color:#176b43;margin-top:16px">आगे की प्रक्रिया</h3>
-<ul style="padding-left:22px;margin-top:8px">
-<li id="helpdeskStep1">आधिकारिक ईमेल और जिम्मेदार संपर्क व्यक्ति की पुष्टि की जाएगी।</li>
-<li id="helpdeskStep2">सुझाव और शिकायतों के लिए सुरक्षित माध्यम बनाया जाएगा।</li>
-<li id="helpdeskStep3">मिली जानकारी को गोपनीयता और उचित सहमति के साथ संभाला जाएगा।</li>
-</ul>
-</div>
-</div>
-</section>
+<section class="hero" id="home"><div class="container hero-grid">
+<div><span class="eyebrow" data-hi="🌾 राजस्थान की धरती • इंसानियत का संकल्प" data-en="🌾 Rooted in Rajasthan • Committed to humanity">🌾 राजस्थान की धरती • इंसानियत का संकल्प</span>
+<h1 data-hi="इंसानियत की खुशबू,<br>सेवा का संकल्प" data-en="The fragrance of humanity,<br>a promise of service">इंसानियत की खुशबू,<br>सेवा का संकल्प</h1>
+<p data-hi="मिट्टी की महक फाउंडेशन एक प्रारंभिक सामाजिक सेवा पहल है। हमारा सपना है—सम्मान, सहयोग और जागरूकता के माध्यम से एक संवेदनशील और बेहतर समाज की दिशा में कदम बढ़ाना।" data-en="Mitti Ki Mahak Foundation is an early-stage social-service initiative. Our aspiration is to take thoughtful steps toward a more caring society through dignity, cooperation and awareness.">मिट्टी की महक फाउंडेशन एक प्रारंभिक सामाजिक सेवा पहल है। हमारा सपना है—सम्मान, सहयोग और जागरूकता के माध्यम से एक संवेदनशील और बेहतर समाज की दिशा में कदम बढ़ाना।</p>
+<div class="actions"><a class="btn btn-gold" href="#about" data-hi="हमारी सोच जानें →" data-en="Discover our vision →">हमारी सोच जानें →</a><a class="btn btn-glass" href="#journey" data-hi="हमारी योजना देखें" data-en="Explore our roadmap">हमारी योजना देखें</a></div></div>
+<aside class="hero-panel"><div class="seal">🌱</div><h2 data-hi="छोटे कदम, बड़ा संकल्प" data-en="Small steps, a meaningful purpose">छोटे कदम, बड़ा संकल्प</h2><p data-hi="सेवा की शुरुआत सही तैयारी, जिम्मेदारी और पारदर्शिता से होती है। हम पहले मजबूत आधार बनाने पर ध्यान दे रहे हैं।" data-en="Meaningful service begins with preparation, responsibility and transparency. We are focusing first on building a sound foundation.">सेवा की शुरुआत सही तैयारी, जिम्मेदारी और पारदर्शिता से होती है। हम पहले मजबूत आधार बनाने पर ध्यान दे रहे हैं।</p><div class="panel-line"></div><div class="panel-foot" data-hi="सम्मान • सहयोग • जवाबदेही" data-en="Dignity • Cooperation • Accountability">सम्मान • सहयोग • जवाबदेही</div></aside>
+</div></section>
+<div class="status"><div class="container status-inner"><span>ⓘ</span><div><strong data-hi="वर्तमान स्थिति:" data-en="Current status:">वर्तमान स्थिति:</strong> <span data-hi="यह पहल अभी प्रारंभिक चरण में है और कानूनी पंजीकरण पूरा होने का दावा नहीं करती। फिलहाल दान, भुगतान या आधिकारिक सदस्यता स्वीकार नहीं की जा रही है।" data-en="This initiative is at an early stage and does not claim completed legal registration. Donations, payments and official memberships are not currently being accepted.">यह पहल अभी प्रारंभिक चरण में है और कानूनी पंजीकरण पूरा होने का दावा नहीं करती। फिलहाल दान, भुगतान या आधिकारिक सदस्यता स्वीकार नहीं की जा रही है।</span></div></div></div>
+<section id="about"><div class="container about-grid"><div class="about-art"><div class="art-mark">🤝🌱</div></div><div class="about-copy"><span class="kicker" data-hi="हमारा परिचय" data-en="Who we are">हमारा परिचय</span><h2 data-hi="अपनी मिट्टी से जुड़कर, समाज के लिए सकारात्मक सोच" data-en="Rooted in our community, guided by a positive purpose">अपनी मिट्टी से जुड़कर, समाज के लिए सकारात्मक सोच</h2><p data-hi="मिट्टी की महक फाउंडेशन का विचार इंसानियत, आपसी सहयोग और सामाजिक जिम्मेदारी के मूल्यों पर आधारित है। हम चाहते हैं कि भविष्य में स्थानीय जरूरतों को समझकर उपयोगी और सम्मानजनक पहल विकसित की जाएँ।" data-en="Mitti Ki Mahak Foundation is inspired by humanity, mutual support and social responsibility. Our hope is to understand local needs and develop useful, respectful initiatives in the future.">मिट्टी की महक फाउंडेशन का विचार इंसानियत, आपसी सहयोग और सामाजिक जिम्मेदारी के मूल्यों पर आधारित है। हम चाहते हैं कि भविष्य में स्थानीय जरूरतों को समझकर उपयोगी और सम्मानजनक पहल विकसित की जाएँ।</p><p data-hi="राजस्थान की संस्कृति, सादगी और सामुदायिक भावना हमारी पहचान की प्रेरणा हैं।" data-en="The culture, simplicity and community spirit of Rajasthan inspire our identity.">राजस्थान की संस्कृति, सादगी और सामुदायिक भावना हमारी पहचान की प्रेरणा हैं।</p><div class="mini-note" data-hi="यह वेबसाइट अभी पहल का परिचय और भविष्य की तैयारी साझा करती है—यह किसी सक्रिय सेवा, सरकारी मान्यता या पंजीकृत संस्था का दावा नहीं है।" data-en="This website currently introduces the initiative and its future preparation; it does not claim active services, government recognition or registered-entity status.">यह वेबसाइट अभी पहल का परिचय और भविष्य की तैयारी साझा करती है—यह किसी सक्रिय सेवा, सरकारी मान्यता या पंजीकृत संस्था का दावा नहीं है।</div></div></div></section>
+<section class="soft" id="focus"><div class="container"><div class="section-head"><span class="kicker" data-hi="हमारी प्राथमिकताएँ" data-en="Our priorities">हमारी प्राथमिकताएँ</span><h2 data-hi="भविष्य के प्रस्तावित कार्यक्षेत्र" data-en="Proposed areas of future work">भविष्य के प्रस्तावित कार्यक्षेत्र</h2><p data-hi="ये हमारी सोच और संभावित प्राथमिकताएँ हैं; अभी कोई सेवा कार्यक्रम सक्रिय नहीं है।" data-en="These are aspirations and possible priorities; no service programme is active at present.">ये हमारी सोच और संभावित प्राथमिकताएँ हैं; अभी कोई सेवा कार्यक्रम सक्रिय नहीं है।</p></div><div class="cards">
+<article class="card"><div class="card-icon">📚</div><h3 data-hi="शिक्षा जागरूकता" data-en="Education awareness">शिक्षा जागरूकता</h3><p data-hi="सीखने, पढ़ने और उपयोगी जानकारी तक पहुँच के महत्व को बढ़ावा देना।" data-en="Encouraging the importance of learning, reading and access to useful information.">सीखने, पढ़ने और उपयोगी जानकारी तक पहुँच के महत्व को बढ़ावा देना।</p></article>
+<article class="card"><div class="card-icon">🥗</div><h3 data-hi="समुदाय सहयोग" data-en="Community support">समुदाय सहयोग</h3><p data-hi="स्थानीय जरूरतों को समझकर सम्मानजनक सहयोग की संभावनाएँ तलाशना।" data-en="Understanding local needs and exploring respectful ways to support communities.">स्थानीय जरूरतों को समझकर सम्मानजनक सहयोग की संभावनाएँ तलाशना।</p></article>
+<article class="card"><div class="card-icon">🩺</div><h3 data-hi="स्वास्थ्य जागरूकता" data-en="Health awareness">स्वास्थ्य जागरूकता</h3><p data-hi="विश्वसनीय जानकारी और जागरूकता के माध्यम से स्वस्थ जीवन के प्रति समझ बढ़ाना।" data-en="Promoting understanding of healthy living through reliable information and awareness.">विश्वसनीय जानकारी और जागरूकता के माध्यम से स्वस्थ जीवन के प्रति समझ बढ़ाना।</p></article>
+</div></div></section>
+<section class="values"><div class="container"><div class="section-head"><span class="kicker" data-hi="हमारे मूल मूल्य" data-en="Our values">हमारे मूल मूल्य</span><h2 data-hi="सेवा का आधार—सही नीयत और जिम्मेदारी" data-en="Service begins with integrity and responsibility">सेवा का आधार—सही नीयत और जिम्मेदारी</h2><p data-hi="हर भविष्य की पहल इन सिद्धांतों को ध्यान में रखकर तैयार की जाएगी।" data-en="Every future initiative will be planned with these principles in mind.">हर भविष्य की पहल इन सिद्धांतों को ध्यान में रखकर तैयार की जाएगी।</p></div><div class="value-grid"><div class="value"><b data-hi="सम्मान" data-en="Dignity">सम्मान</b><span data-hi="हर व्यक्ति की गरिमा और सहमति सर्वोपरि।" data-en="Every person's dignity and consent come first.">हर व्यक्ति की गरिमा और सहमति सर्वोपरि।</span></div><div class="value"><b data-hi="पारदर्शिता" data-en="Transparency">पारदर्शिता</b><span data-hi="सही जानकारी और स्पष्ट रिकॉर्ड का संकल्प।" data-en="A commitment to accurate information and clear records.">सही जानकारी और स्पष्ट रिकॉर्ड का संकल्प।</span></div><div class="value"><b data-hi="सुरक्षा" data-en="Safeguarding">सुरक्षा</b><span data-hi="बच्चों और सभी लोगों की सुरक्षा को प्राथमिकता।" data-en="Prioritising the safety of children and everyone.">बच्चों और सभी लोगों की सुरक्षा को प्राथमिकता।</span></div><div class="value"><b data-hi="जवाबदेही" data-en="Accountability">जवाबदेही</b><span data-hi="स्पष्ट जिम्मेदारियाँ और उचित समीक्षा।" data-en="Clear responsibilities and appropriate review.">स्पष्ट जिम्मेदारियाँ और उचित समीक्षा।</span></div></div></div></section>
+<section id="journey"><div class="container"><div class="section-head"><span class="kicker" data-hi="आगे की राह" data-en="The road ahead">आगे की राह</span><h2 data-hi="मजबूत आधार से जिम्मेदार शुरुआत तक" data-en="From a sound foundation to a responsible start">मजबूत आधार से जिम्मेदार शुरुआत तक</h2><p data-hi="किसी भी वास्तविक गतिविधि से पहले जरूरी तैयारी और समीक्षा की जाएगी।" data-en="Necessary preparation and review will take place before any real activity begins.">किसी भी वास्तविक गतिविधि से पहले जरूरी तैयारी और समीक्षा की जाएगी।</p></div><div class="roadmap"><article class="road"><span class="road-no">चरण 01</span><h3 data-hi="कानूनी और प्रशासनिक तैयारी" data-en="Legal and administrative preparation">कानूनी और प्रशासनिक तैयारी</h3><p data-hi="उचित कानूनी स्वरूप, जिम्मेदार वयस्क मार्गदर्शन और आवश्यक सलाह की व्यवस्था।" data-en="Establishing an appropriate legal structure, responsible adult guidance and necessary advice.">उचित कानूनी स्वरूप, जिम्मेदार वयस्क मार्गदर्शन और आवश्यक सलाह की व्यवस्था।</p></article><article class="road"><span class="road-no">चरण 02</span><h3 data-hi="स्थानीय जरूरतों का आकलन" data-en="Understanding local needs">स्थानीय जरूरतों का आकलन</h3><p data-hi="समुदाय की प्राथमिकताओं को समझना और सुरक्षित, व्यावहारिक योजना बनाना।" data-en="Understanding community priorities and preparing a safe, practical plan.">समुदाय की प्राथमिकताओं को समझना और सुरक्षित, व्यावहारिक योजना बनाना।</p></article><article class="road"><span class="road-no">चरण 03</span><h3 data-hi="सत्यापित पहल की शुरुआत" data-en="Starting verified initiatives">सत्यापित पहल की शुरुआत</h3><p data-hi="आवश्यक तैयारी पूरी होने पर ही सीमित और जवाबदेह गतिविधियों पर विचार।" data-en="Considering limited, accountable activities only after the necessary preparation is complete.">आवश्यक तैयारी पूरी होने पर ही सीमित और जवाबदेह गतिविधियों पर विचार।</p></article></div></div></section>
+<section class="soft" id="resources"><div class="container"><div class="section-head"><span class="kicker" data-hi="उपयोगी जानकारी" data-en="Useful information">उपयोगी जानकारी</span><h2 data-hi="परिचय और प्रारूप" data-en="Profiles and document templates">परिचय और प्रारूप</h2><p data-hi="नीचे दिए गए दस्तावेज़ प्रारंभिक/नमूना सामग्री हैं; इन्हें आधिकारिक प्रमाणपत्र न समझें।" data-en="The documents below are preliminary/sample materials, not official certificates.">नीचे दिए गए दस्तावेज़ प्रारंभिक/नमूना सामग्री हैं; इन्हें आधिकारिक प्रमाणपत्र न समझें।</p></div><div class="resource-grid">
+<a class="resource" href="profile.html"><span class="resource-icon">📘</span><span><b data-hi="संस्था की परिचय पुस्तिका" data-en="Organisation profile">संस्था की परिचय पुस्तिका</b><small data-hi="हिंदी और अंग्रेज़ी में" data-en="Hindi and English">हिंदी और अंग्रेज़ी में</small></span></a>
+<a class="resource" href="volunteer.html"><span class="resource-icon">🤝</span><span><b data-hi="स्वयंसेवक परिचय व जिम्मेदारियाँ" data-en="Volunteer roles and responsibilities">स्वयंसेवक परिचय व जिम्मेदारियाँ</b><small data-hi="जानकारी हेतु प्रारूप" data-en="Information template">जानकारी हेतु प्रारूप</small></span></a>
+<a class="resource" href="volunteer-handbook.html"><span class="resource-icon">📗</span><span><b data-hi="प्रशिक्षण एवं आचार-संहिता" data-en="Training and code of conduct">प्रशिक्षण एवं आचार-संहिता</b><small data-hi="प्रारंभिक पुस्तिका" data-en="Preliminary handbook">प्रारंभिक पुस्तिका</small></span></a>
+<a class="resource" href="official-documents.html"><span class="resource-icon">📄</span><span><b data-hi="दस्तावेज़ प्रारूप" data-en="Document templates">दस्तावेज़ प्रारूप</b><small data-hi="नमूना लेटरहेड और रिपोर्ट" data-en="Sample letterhead and reports">नमूना लेटरहेड और रिपोर्ट</small></span></a>
+<a class="resource" href="transparency-records.html"><span class="resource-icon">📊</span><span><b data-hi="पारदर्शिता रिकॉर्ड प्रारूप" data-en="Transparency record templates">पारदर्शिता रिकॉर्ड प्रारूप</b><small data-hi="रिक्त नमूना रजिस्टर" data-en="Blank sample registers">रिक्त नमूना रजिस्टर</small></span></a>
+<a class="resource" href="stationery.html"><span class="resource-icon">🗂️</span><span><b data-hi="लेटरहेड और विजिटिंग कार्ड" data-en="Letterhead and visiting card">लेटरहेड और विजिटिंग कार्ड</b><small data-hi="ड्राफ्ट डिज़ाइन" data-en="Draft designs">ड्राफ्ट डिज़ाइन</small></span></a>
+</div></div></section>
+<section id="faq"><div class="container"><div class="section-head"><span class="kicker" data-hi="सवाल-जवाब" data-en="Frequently asked questions">सवाल-जवाब</span><h2 data-hi="कुछ जरूरी बातें" data-en="A few important answers">कुछ जरूरी बातें</h2></div><div class="faq">
+<details><summary data-hi="क्या फाउंडेशन का कानूनी पंजीकरण पूरा हो गया है?" data-en="Has the foundation completed legal registration?">क्या फाउंडेशन का कानूनी पंजीकरण पूरा हो गया है?</summary><p data-hi="नहीं। वेबसाइट इसे पंजीकृत संस्था या सरकारी मान्यता प्राप्त संगठन नहीं बताती। पंजीकरण और आवश्यक प्रक्रियाओं की पुष्टि होने पर ही स्थिति अपडेट की जाएगी।" data-en="No. This website does not present the initiative as a registered or government-recognised organisation. Its status will be updated only after the relevant processes are verified.">नहीं। वेबसाइट इसे पंजीकृत संस्था या सरकारी मान्यता प्राप्त संगठन नहीं बताती। पंजीकरण और आवश्यक प्रक्रियाओं की पुष्टि होने पर ही स्थिति अपडेट की जाएगी।</p></details>
+<details><summary data-hi="क्या अभी दान या सदस्यता ली जा रही है?" data-en="Are donations or memberships being accepted now?">क्या अभी दान या सदस्यता ली जा रही है?</summary><p data-hi="नहीं। अभी कोई दान, भुगतान, सदस्यता शुल्क या आधिकारिक स्वयंसेवक नियुक्ति स्वीकार नहीं की जा रही है। किसी अनौपचारिक भुगतान अनुरोध से सावधान रहें।" data-en="No. Donations, payments, membership fees and official volunteer appointments are not currently being accepted. Be cautious of unofficial payment requests.">नहीं। अभी कोई दान, भुगतान, सदस्यता शुल्क या आधिकारिक स्वयंसेवक नियुक्ति स्वीकार नहीं की जा रही है। किसी अनौपचारिक भुगतान अनुरोध से सावधान रहें।</p></details>
+<details><summary data-hi="क्या वेबसाइट का स्वयंसेवक फॉर्म सक्रिय है?" data-en="Is the volunteer form active?">क्या वेबसाइट का स्वयंसेवक फॉर्म सक्रिय है?</summary><p data-hi="नहीं। उपलब्ध फॉर्म केवल डेमो है; उसमें दर्ज जानकारी सेव या भेजी नहीं जाती। कृपया वास्तविक निजी जानकारी न भरें।" data-en="No. Any available form is a demo; information entered is not saved or sent. Please do not enter real personal information.">नहीं। उपलब्ध फॉर्म केवल डेमो है; उसमें दर्ज जानकारी सेव या भेजी नहीं जाती। कृपया वास्तविक निजी जानकारी न भरें।</p></details>
+</div></div></section>
+<section id="contact"><div class="container"><div class="contactbox"><span class="kicker" data-hi="संपर्क और जानकारी" data-en="Contact and information">संपर्क और जानकारी</span><h2 data-hi="जिम्मेदार शुरुआत की ओर" data-en="Toward a responsible beginning">जिम्मेदार शुरुआत की ओर</h2><p data-hi="आधिकारिक संपर्क माध्यम की पुष्टि होने तक कृपया इस वेबसाइट पर या किसी अनौपचारिक व्यक्ति के साथ अपना मोबाइल नंबर, पता, पहचान-पत्र, बैंक विवरण या पासवर्ड साझा न करें।" data-en="Until an official contact channel is verified, please do not share your phone number, address, identity documents, bank details or passwords through this website or with unofficial individuals.">आधिकारिक संपर्क माध्यम की पुष्टि होने तक कृपया इस वेबसाइट पर या किसी अनौपचारिक व्यक्ति के साथ अपना मोबाइल नंबर, पता, पहचान-पत्र, बैंक विवरण या पासवर्ड साझा न करें।</p><a class="btn" href="profile.html" data-hi="हमारा परिचय पढ़ें" data-en="Read our profile">हमारा परिचय पढ़ें</a></div></div></section>
 </main>
-
-
-<section id="privacy" class="green">
-<div class="container">
-<div class="heading">
-<h2 id="privacyTitle">गोपनीयता नीति</h2>
-<p id="privacyIntro">आपकी निजी जानकारी की सुरक्षा महत्वपूर्ण है।</p>
-</div>
-<div class="card" style="max-width:900px;margin:auto">
-<h3 id="privacyWhatTitle">यह वेबसाइट कौन-सी जानकारी लेती है?</h3>
-<p id="privacyWhatText">यह वेबसाइट फिलहाल केवल जानकारी देती है। स्वयंसेवक रुचि फॉर्म डेमो है; उसमें भरी जानकारी वेबसाइट द्वारा सेव या भेजी नहीं जाती। कृपया उसमें वास्तविक नाम, मोबाइल नंबर, पता, पहचान पत्र या अन्य निजी जानकारी न डालें।</p>
-<h3 id="privacyUseTitle" style="margin-top:18px">जानकारी का उपयोग और तकनीकी रिकॉर्ड</h3>
-<p id="privacyUseText">हम इस वेबसाइट पर अभी कोई सक्रिय ऑनलाइन सदस्यता, शिकायत या दान फॉर्म नहीं चला रहे हैं। वेबसाइट होस्टिंग सेवा सुरक्षा और संचालन के लिए तकनीकी लॉग या अन्य सीमित डेटा संसाधित कर सकती है; इसकी प्रक्रिया संबंधित होस्टिंग प्रदाता की नीतियों के अधीन है।</p>
-<h3 id="privacyShareTitle" style="margin-top:18px">साझाकरण और संपर्क</h3>
-<p id="privacyShareText">हम इस वेबसाइट के डेमो फॉर्म से कोई जानकारी प्राप्त नहीं करते। आधिकारिक संपर्क माध्यम प्रकाशित होने तक किसी अनौपचारिक व्यक्ति को निजी या वित्तीय जानकारी न भेजें।</p>
-<h3 id="privacyUpdateTitle" style="margin-top:18px">नीति में बदलाव</h3>
-<p id="privacyUpdateText">यदि वेबसाइट पर वास्तविक डेटा संग्रह या ऑनलाइन सेवाएँ शुरू होती हैं, तो उपयोग से पहले इस नीति को अपडेट किया जाएगा और आवश्यक जानकारी स्पष्ट की जाएगी।</p>
-<div class="notice"><strong id="privacyDraftTitle">महत्वपूर्ण:</strong> <span id="privacyDraftText">यह प्रारंभिक सामान्य जानकारी है, अंतिम कानूनी नीति नहीं। किसी वास्तविक सेवा या डेटा संग्रह से पहले जिम्मेदार वयस्क और योग्य कानूनी सलाहकार से इसकी समीक्षा कराएँ।</span></div>
-</div>
-</div>
-</section>
-
-<section id="terms">
-<div class="container">
-<div class="heading">
-<h2 id="termsTitle">वेबसाइट उपयोग की शर्तें</h2>
-<p id="termsIntro">इस वेबसाइट का उपयोग करते समय कृपया नीचे दी गई बातों का ध्यान रखें।</p>
-</div>
-<div class="card" style="max-width:900px;margin:auto">
-<h3 id="termsInfoTitle">केवल जानकारी के लिए</h3>
-<p id="termsInfoText">वेबसाइट पर दी गई सामग्री सामान्य जानकारी और भविष्य की योजनाओं का परिचय है। इसे किसी सेवा, सहायता, सदस्यता या लाभ की गारंटी न समझें।</p>
-<h3 id="termsStatusTitle" style="margin-top:18px">वर्तमान स्थिति</h3>
-<p id="termsStatusText">फाउंडेशन का पंजीकरण पूरा होने, आवश्यक अनुमतियाँ मिलने और व्यवस्थाएँ तैयार होने का दावा नहीं किया जा रहा है। अभी दान, भुगतान, आधिकारिक सदस्यता या शिकायत आवेदन स्वीकार नहीं किए जा रहे हैं।</p>
-<h3 id="termsConductTitle" style="margin-top:18px">उचित उपयोग</h3>
-<p id="termsConductText">वेबसाइट का उपयोग कानूनसम्मत और सम्मानजनक तरीके से करें। किसी अन्य व्यक्ति की निजी जानकारी उसकी अनुमति के बिना साझा न करें और किसी अनौपचारिक भुगतान अनुरोध पर भरोसा न करें।</p>
-<h3 id="termsChangesTitle" style="margin-top:18px">अपडेट</h3>
-<p id="termsChangesText">वेबसाइट की जानकारी और ये शर्तें समय-समय पर बदली जा सकती हैं। किसी महत्वपूर्ण बदलाव के बाद नया संस्करण इसी वेबसाइट पर प्रकाशित किया जाएगा।</p>
-<div class="notice"><strong id="termsDraftTitle">सूचना:</strong> <span id="termsDraftText">ये प्रारंभिक वेबसाइट शर्तें हैं, कानूनी सलाह या किसी पंजीकृत संस्था की औपचारिक शर्तें नहीं। वास्तविक संचालन शुरू करने से पहले उचित समीक्षा आवश्यक है।</span></div>
-</div>
-</div>
-</section>
-
-
-<section id="safety" class="green">
-<div class="container">
-<div class="heading">
-<h2 id="safetyTitle">सुरक्षा, सम्मान और जिम्मेदार सेवा</h2>
-<p id="safetyIntro">हर व्यक्ति की गरिमा, सहमति और सुरक्षा सबसे पहले है।</p>
-</div>
-<div class="cards">
-<div class="card"><div class="emoji">🛡️</div><h3 id="safety1Title">सम्मान और सहमति</h3><p id="safety1Text">किसी की फोटो, कहानी या निजी जानकारी प्रकाशित करने से पहले स्पष्ट अनुमति लेना जरूरी होगा। किसी पर सहायता लेने या देने का दबाव नहीं बनाया जाएगा।</p></div>
-<div class="card"><div class="emoji">👧</div><h3 id="safety2Title">बच्चों की सुरक्षा</h3><p id="safety2Text">बच्चों से जुड़ी किसी गतिविधि में उनकी सुरक्षा और गरिमा प्राथमिक होगी। पहचान बताने वाली तस्वीर या जानकारी उचित अभिभावकीय सहमति और सुरक्षा समीक्षा के बिना साझा नहीं की जाएगी।</p></div>
-<div class="card"><div class="emoji">🤝</div><h3 id="safety3Title">जवाबदेही</h3><p id="safety3Text">भविष्य की गतिविधियाँ लागू नियमों, सत्यापित सहयोगियों और स्पष्ट जिम्मेदारियों के साथ ही शुरू की जाएँगी। शिकायत या सुरक्षा चिंता के लिए सत्यापित आधिकारिक संपर्क माध्यम उपलब्ध कराया जाएगा।</p></div>
-</div>
-<div class="notice" style="max-width:900px;margin:24px auto 0"><strong id="safetyNoticeTitle">वर्तमान स्थिति:</strong> <span id="safetyNoticeText">यह हमारी प्रस्तावित सुरक्षा प्रतिबद्धता है। अभी कोई सेवा कार्यक्रम या शिकायत व्यवस्था सक्रिय नहीं है। वास्तविक संचालन से पहले इस नीति की जिम्मेदार वयस्क और योग्य सलाहकार से समीक्षा कराई जाएगी। तत्काल खतरे में स्थानीय आपातकालीन सेवाओं से संपर्क करें।</span></div>
-</div>
-</section>
-
-<footer>
-<h2>🌱 मिट्टी की महक फाउंडेशन</h2>
-<p>इंसानियत की खुशबू, सेवा का संकल्प।</p>
-<p>© <span id="year"></span> Mitti Ki Mahak Foundation</p>
-<p>सभी अधिकार सुरक्षित।</p>
-<p><a href="stationery.html" target="_blank" rel="noopener">लेटरहेड / विजिटिंग कार्ड</a> | a href="#profile" id="profileLink">संस्था का परिचय</a> | <a href="#privacy" id="privacyLink">गोपनीयता नीति</a> | <a href="#terms" id="termsLink">उपयोग की शर्तें</a> | <a href="#safety" id="safetyLink">सुरक्षा नीति</a></p>
-</footer>
-
+<footer><div class="container"><div class="footgrid"><div><div class="footbrand">🌱 मिट्टी की महक फाउंडेशन</div><p data-hi="इंसानियत की खुशबू, सेवा का संकल्प। राजस्थान की संस्कृति और सामुदायिक भावना से प्रेरित एक प्रारंभिक सामाजिक सेवा पहल।" data-en="The fragrance of humanity, a promise of service. An early-stage social-service initiative inspired by Rajasthan's culture and community spirit.">इंसानियत की खुशबू, सेवा का संकल्प। राजस्थान की संस्कृति और सामुदायिक भावना से प्रेरित एक प्रारंभिक सामाजिक सेवा पहल।</p></div><div class="footlinks"><a href="profile.html" data-hi="परिचय पुस्तिका" data-en="Organisation profile">परिचय पुस्तिका</a><a href="official-documents.html" data-hi="दस्तावेज़" data-en="Documents">दस्तावेज़</a><a href="transparency-records.html" data-hi="पारदर्शिता रिकॉर्ड" data-en="Transparency records">पारदर्शिता रिकॉर्ड</a><a href="volunteer-handbook.html" data-hi="प्रशिक्षण पुस्तिका" data-en="Volunteer handbook">प्रशिक्षण पुस्तिका</a><a href="stationery.html" data-hi="स्टेशनरी" data-en="Stationery">स्टेशनरी</a></div></div><div class="copyright"><span data-hi="© मिट्टी की महक फाउंडेशन — सभी अधिकार सुरक्षित।" data-en="© Mitti Ki Mahak Foundation — All rights reserved.">© मिट्टी की महक फाउंडेशन — सभी अधिकार सुरक्षित।</span><span data-hi="प्रारंभिक वेबसाइट • पंजीकरण/सेवाओं का दावा नहीं" data-en="Preliminary website • No claim of registration or active services">प्रारंभिक वेबसाइट • पंजीकरण/सेवाओं का दावा नहीं</span></div></div></footer>
 <script>
-let english = false;
-document.getElementById("year").textContent = new Date().getFullYear();
-
-function volunteerSubmit(event) {
-  event.preventDefault();
-  document.getElementById("formMessage").innerHTML = '<div class="notice">' +
-    (english ? "This is a demo form. Your information has not been sent or saved." : "यह डेमो फॉर्म है। आपकी जानकारी कहीं भेजी या सेव नहीं हुई है।") + '</div>';
-}
-
-function toggleLanguage() {
-  english = !english;
-  const set = (selector, value, index) => {
-    try {
-      const nodes = document.querySelectorAll(selector);
-      if (index === undefined) nodes.forEach(el => el.textContent = value);
-      else if (nodes[index]) nodes[index].textContent = value;
-    } catch (e) {}
-  };
-  const setHTML = (selector, value) => {
-    try { const el = document.querySelector(selector); if (el) el.innerHTML = value; } catch (e) {}
-  };
-  const many = (selector, values) => {
-    try { document.querySelectorAll(selector).forEach((el, i) => { if (values[i] !== undefined) el.textContent = values[i]; }); } catch (e) {}
-  };
-
-  setHTML(".logo", english
-    ? '🌱 Mitti Ki Mahak Foundation<span>The fragrance of humanity, a commitment to service</span>'
-    : '🌱 मिट्टी की महक फाउंडेशन<span>इंसानियत की खुशबू, सेवा का संकल्प</span>');
-  many("nav a", english
-    ? ["Home", "About Us", "Our Team", "Goals & Plans", "Gallery & Reports", "Our Work", "Join Us", "FAQs", "Contact"]
-    : ["होम", "हमारे बारे में", "हमारी टीम", "उद्देश्य और योजनाएँ", "गैलरी और रिपोर्ट", "हमारे कार्य", "जुड़ें", "सवाल-जवाब", "संपर्क"]);
-  set(".lang", english ? "हिंदी" : "English");
-  setHTML("#heroTitle", english ? "The fragrance of humanity,<br>A promise of service" : "इंसानियत की खुशबू,<br>सेवा का संकल्प");
-  set("#heroText", english
-    ? "A small initiative to build a better society. Our goal is to connect people in need with education, food and healthcare support."
-    : "एक बेहतर समाज बनाने की छोटी-सी पहल। हमारा उद्देश्य जरूरतमंद लोगों तक शिक्षा, भोजन और स्वास्थ्य सहायता के अवसर पहुँचाना है।");
-  many(".hero .btn", english ? ["Learn About Us", "Join Us"] : ["हमारे बारे में जानें", "हमसे जुड़ें"]);
-
-  set("#about h2", english ? "About Us" : "हमारा परिचय");
-  set("#founderTitle", english ? "A Message from the Founder" : "संस्थापक का संदेश");
-  set("#founderMessage", english
-    ? "“I believe positive change in society begins with small acts of kindness. The purpose of Mitti Ki Mahak Foundation is to encourage service, dignity and cooperation. We are committed to taking every step with transparency and responsibility.”"
-    : "“मेरा विश्वास है कि समाज में बदलाव की शुरुआत छोटे-छोटे अच्छे प्रयासों से होती है। मिट्टी की महक फाउंडेशन का उद्देश्य सेवा, सम्मान और सहयोग की भावना को आगे बढ़ाना है। हम हर कदम पारदर्शिता और जिम्मेदारी के साथ उठाने का संकल्प रखते हैं।”");
-  set("#founderSign", english ? "— On behalf of Mitti Ki Mahak Foundation" : "— मिट्टी की महक फाउंडेशन की ओर से");
-  many("#about .about p", english ? [
-    "Mitti Ki Mahak Foundation is a social service initiative. Our dream is to give every person in need dignity, support and opportunities to grow.",
-    "We are committed to bringing positive change through education, food, health awareness and community support."
-  ] : [
-    "मिट्टी की महक फाउंडेशन एक समाज सेवा की पहल है। हमारा सपना है कि हर जरूरतमंद व्यक्ति को सम्मान, सहयोग और आगे बढ़ने का अवसर मिले।",
-    "हम शिक्षा, भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग जैसे क्षेत्रों में सकारात्मक बदलाव लाने का संकल्प रखते हैं।"
-  ]);
-
-  set("#teamTitle", english ? "Our Team and Support" : "हमारी टीम और सहयोग");
-  set("#teamIntro", english ? "Good work begins when people work together." : "अच्छे काम की शुरुआत मिलकर चलने से होती है।");
-  set("#teamRole1", english ? "Volunteer Support" : "स्वयंसेवक सहयोग");
-  set("#teamDesc1", english ? "People contributing their time and skills to social service." : "समाज सेवा के कार्यों में समय और कौशल से सहयोग देने वाले लोग।");
-  set("#teamRole2", english ? "Education and Awareness" : "शिक्षा और जागरूकता");
-  set("#teamDesc2", english ? "Support in sharing education and useful information with people." : "शिक्षा और उपयोगी जानकारी को लोगों तक पहुँचाने में सहयोग।");
-  set("#teamRole3", english ? "Service Coordination" : "सेवा समन्वय");
-  set("#teamDesc3", english ? "An effort to organize future social initiatives responsibly." : "भविष्य की सामाजिक पहलों को जिम्मेदारी से व्यवस्थित करने का प्रयास।");
-  set("#teamNoticeTitle", english ? "Transparency:" : "पारदर्शिता:");
-  set("#teamNotice", english ? "Team member names and photos are not published at this stage. Real introductions will be added only after confirmation and consent." : "वर्तमान में टीम के सदस्यों के नाम या तस्वीरें प्रकाशित नहीं की गई हैं। पुष्टि और सहमति मिलने के बाद ही वास्तविक परिचय जोड़े जाएँगे。");
-
-  set("#membershipNav", english ? "Membership" : "सदस्यता");
-  set("#membershipTitle", english ? "Membership and Joining Information" : "सदस्यता और जुड़ने की जानकारी");
-  set("#membershipIntro", english ? "The process for joining will be defined transparently and responsibly." : "फाउंडेशन से जुड़ने की प्रक्रिया पारदर्शी और जिम्मेदार तरीके से तय की जाएगी।");
-  set("#membershipRoleTitle", english ? "Volunteer Support" : "स्वयंसेवक सहयोग");
-  set("#membershipRoleText", english ? "In future, interested people may contribute according to their interests, available time and skills." : "भविष्य में इच्छुक लोग अपनी रुचि, उपलब्ध समय और कौशल के अनुसार सहयोग कर सकेंगे।");
-  set("#membershipProcessTitle", english ? "Process" : "प्रक्रिया");
-  set("#membershipProcessText", english ? "Membership rules, eligibility and responsibilities will be announced after the organisation's legal and administrative preparation." : "सदस्यता के नियम, पात्रता और जिम्मेदारियाँ संस्था की कानूनी व प्रशासनिक तैयारी के बाद घोषित की जाएँगी।");
-  set("#membershipPrivacyTitle", english ? "Privacy" : "गोपनीयता");
-  set("#membershipPrivacyText", english ? "No personal information will be requested without a secure process and clear consent." : "सुरक्षित व्यवस्था और स्पष्ट सहमति के बिना किसी से निजी जानकारी नहीं माँगी जाएगी।");
-  set("#membershipNoticeTitle", english ? "Important Notice:" : "महत्वपूर्ण सूचना:");
-  set("#membershipNoticeText", english ? "Official membership has not opened yet. No membership fee or registration payment is set or accepted. This section is informational only; please do not share your name, mobile number, identity documents or payment details here." : "अभी आधिकारिक सदस्यता शुरू नहीं हुई है। कोई सदस्यता शुल्क या पंजीकरण राशि तय/स्वीकार नहीं की जा रही है। यह सेक्शन केवल जानकारी के लिए है; कृपया अभी नाम, मोबाइल नंबर, पहचान पत्र या भुगतान विवरण साझा न करें।");
-
-  set("#goalsTitle", english ? "Our Goals and Future Plans" : "हमारे उद्देश्य और भविष्य की योजनाएँ");
-  set("#goalsIntro", english ? "We aim to move forward in a planned, responsible and transparent way." : "हम योजनाबद्ध, जिम्मेदार और पारदर्शी तरीके से आगे बढ़ना चाहते हैं।");
-  set("#goal1Title", english ? "Education Opportunities" : "शिक्षा के अवसर");
-  set("#goal1Text", english ? "A plan to promote education awareness among children and young people and connect them with learning opportunities." : "बच्चों और युवाओं में शिक्षा के प्रति जागरूकता बढ़ाने तथा सीखने के अवसरों से जोड़ने की योजना।");
-  set("#goal2Title", english ? "Community Support" : "समुदाय का सहयोग");
-  set("#goal2Text", english ? "Developing initiatives for food, health awareness and social support after understanding local needs." : "स्थानीय जरूरतों को समझकर भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग की पहल विकसित करना।");
-  set("#goal3Title", english ? "Responsible Growth" : "जिम्मेदार विस्तार");
-  set("#goal3Text", english ? "Expanding activities step by step only after proper registration, required permissions and a capable team are in place." : "उचित पंजीकरण, आवश्यक अनुमतियों और सक्षम टीम के बाद ही गतिविधियों को चरणबद्ध तरीके से आगे बढ़ाना।");
-  set("#roadmapLabel", english ? "The Road Ahead:" : "आगे की राह:");
-  set("#roadmapText", english ? "First, legal and administrative preparation; then assessment of local needs; and only then small, verified service initiatives based on available resources. These are future plans, not ongoing programs." : "पहले कानूनी और प्रशासनिक तैयारी, फिर स्थानीय जरूरतों का आकलन, उसके बाद उपलब्ध संसाधनों के अनुसार छोटी और सत्यापित सेवा पहल। ये भविष्य की योजनाएँ हैं, अभी चल रहे कार्यक्रम नहीं।");
-
-  set("#transparencyNav", english ? "Transparency" : "पारदर्शिता");
-  set("#transparencyTitle", english ? "Transparency and Annual Reports" : "पारदर्शिता और वार्षिक रिपोर्ट");
-  set("#transparencyIntro", english ? "Trust is built on accurate information, accountability and verified records." : "विश्वास का आधार सही जानकारी, जवाबदेही और सत्यापित रिकॉर्ड हैं।");
-  set("#transparencyAnnualTitle", english ? "Annual Reports" : "वार्षिक रिपोर्ट");
-  set("#transparencyAnnualText", english ? "Annual reports will be published here only after activities begin and verified records are available." : "संस्था की गतिविधियाँ शुरू होने और सत्यापित रिकॉर्ड उपलब्ध होने के बाद ही वार्षिक रिपोर्ट यहाँ प्रकाशित की जाएगी।");
-  set("#transparencyFinanceTitle", english ? "Income and Expenditure" : "आय-व्यय विवरण");
-  set("#transparencyFinanceText", english ? "Accurate financial statements will be shared only when authorised records are prepared under applicable rules. No donations are being accepted at present." : "लागू नियमों के अनुसार अधिकृत वित्तीय रिकॉर्ड तैयार होने पर ही सही आय-व्यय विवरण साझा किया जाएगा। अभी कोई दान स्वीकार नहीं किया जा रहा है।");
-  set("#transparencyAuditTitle", english ? "Review and Accountability" : "जाँच और जवाबदेही");
-  set("#transparencyAuditText", english ? "Relevant records and reports will be shared after appropriate review where required. No unverified figures or achievements will be claimed." : "जहाँ आवश्यक होगा, संबंधित रिकॉर्ड और रिपोर्ट उचित समीक्षा के बाद साझा किए जाएँगे। किसी अप्रमाणित आँकड़े या उपलब्धि का दावा नहीं किया जाएगा।");
-  set("#transparencyNoticeTitle", english ? "Current Status:" : "वर्तमान स्थिति:");
-  set("#transparencyNoticeText", english ? "This section is for future reporting. No annual report, audit or financial figures are currently claimed to be available." : "यह सेक्शन भविष्य की रिपोर्टिंग व्यवस्था के लिए है। अभी कोई वार्षिक रिपोर्ट, ऑडिट या वित्तीय आँकड़ा उपलब्ध होने का दावा नहीं है।");
-
-  set("#galleryTitle", english ? "Photo Gallery and Activity Reports" : "फोटो गैलरी और गतिविधियों की रिपोर्ट");
-  set("#galleryIntro", english ? "We will share information only about real and verified activities." : "हम केवल वास्तविक और सत्यापित गतिविधियों की जानकारी साझा करेंगे।");
-  set("#galleryCard1Title", english ? "Photo Gallery" : "फोटो गैलरी");
-  set("#galleryCard1Text", english ? "No verified activity photos are available yet. Photos will be published only after permission is obtained." : "अभी कोई सत्यापित गतिविधि फोटो उपलब्ध नहीं है। अनुमति मिलने के बाद ही तस्वीरें प्रकाशित की जाएँगी।");
-  set("#galleryCard2Title", english ? "Activity Reports" : "कार्य रिपोर्ट");
-  set("#galleryCard2Text", english ? "Once real service activities begin, a brief description with date, location and work details will be shared here." : "वास्तविक सेवा गतिविधियाँ शुरू होने पर तारीख, स्थान और कार्य का संक्षिप्त विवरण यहाँ दिया जाएगा।");
-  set("#galleryCard3Title", english ? "Transparency Records" : "पारदर्शिता रिकॉर्ड");
-  set("#galleryCard3Text", english ? "Reports will be published here when verified and in accordance with applicable rules." : "सत्यापित जानकारी और लागू नियमों के अनुसार रिपोर्ट उपलब्ध होने पर यहाँ प्रकाशित की जाएगी।");
-  set("#galleryNoticeTitle", english ? "Important:" : "महत्वपूर्ण:");
-  set("#galleryNoticeText", english ? "This section is currently empty because no activity or report has been verified and recorded. No fake photos, figures or achievements will be displayed." : "यह सेक्शन अभी खाली है क्योंकि कोई गतिविधि या रिपोर्ट सत्यापित रूप से दर्ज नहीं की गई है। कोई नकली फोटो, आँकड़ा या उपलब्धि नहीं दिखाई जाएगी।");
-
-  set("#work .heading h2", english ? "Our Areas of Service" : "हमारे सेवा क्षेत्र");
-  set("#work .heading p", english ? "Small efforts towards big changes." : "छोटे प्रयासों से बड़े बदलाव की ओर।");
-  const workCards = document.querySelectorAll("#work .card");
-  const workText = english ? [
-    ["Education Support", "Promoting education awareness and supporting students in need."],
-    ["Food Service", "An effort to provide food and ration support to families in need."],
-    ["Health Awareness", "Sharing health information and connecting people with appropriate support."]
-  ] : [
-    ["शिक्षा सहायता", "बच्चों की शिक्षा के प्रति जागरूकता और जरूरतमंद विद्यार्थियों को सहयोग देने की पहल।"],
-    ["भोजन सेवा", "जरूरतमंद परिवारों तक भोजन और राशन सहायता पहुँचाने का प्रयास।"],
-    ["स्वास्थ्य जागरूकता", "स्वास्थ्य संबंधी जानकारी, जागरूकता और जरूरतमंदों को उचित सहायता से जोड़ना।"]
-  ];
-  workCards.forEach((card, i) => {
-    if (workText[i]) {
-      const h = card.querySelector("h3"), p = card.querySelector("p");
-      if (h) h.textContent = workText[i][0];
-      if (p) p.textContent = workText[i][1];
-    }
-  });
-
-  set(".mission h2", english ? "Our Commitment" : "हमारा संकल्प");
-  set(".mission .container > p", english
-    ? "We want to build a society where no one feels alone. Service, support and humanity are our greatest values."
-    : "हम ऐसा समाज बनाना चाहते हैं जहाँ कोई भी व्यक्ति अकेला महसूस न करे। सेवा, सहयोग और इंसानियत ही हमारी सबसे बड़ी पहचान हो।");
-  const stepText = english ? [
-    ["❤️ Service", "Helping people in need."],
-    ["🤝 Cooperation", "Bringing people together for good work."],
-    ["🌱 Change", "Creating positive change in society."]
-  ] : [
-    ["❤️ सेवा", "जरूरतमंदों की मदद करना।"],
-    ["🤝 सहयोग", "लोगों को अच्छे कार्यों से जोड़ना।"],
-    ["🌱 बदलाव", "समाज में सकारात्मक बदलाव लाना।"]
-  ];
-  document.querySelectorAll(".step").forEach((el, i) => {
-    if (stepText[i]) {
-      const h = el.querySelector("h3"), p = el.querySelector("p");
-      if (h) h.textContent = stepText[i][0];
-      if (p) p.textContent = stepText[i][1];
-    }
-  });
-
-  set("#volunteer .heading h2", english ? "Join Us" : "हमसे जुड़ें");
-  set("#volunteer .heading p", english ? "Your time and support can make a difference in society." : "आपका समय और सहयोग समाज के लिए उपयोगी हो सकता है।");
-  many("#volunteer label", english
-    ? ["Your Name", "Mobile Number", "Your City", "How would you like to participate?"]
-    : ["आपका नाम", "मोबाइल नंबर", "आपका शहर", "आप कैसे जुड़ना चाहते हैं?"]);
-  const inputs = [
-    ["#vname", "अपना नाम लिखें", "Enter your name"],
-    ["#vphone", "मोबाइल नंबर लिखें", "Enter mobile number"],
-    ["#vcity", "शहर या गाँव का नाम", "Enter city or village"]
-  ];
-  inputs.forEach(([id, hi, en]) => { const el = document.querySelector(id); if (el) el.placeholder = english ? en : hi; });
-  many("#vtype option", english ? ["Volunteer", "Service Support", "Social Campaign"] : ["स्वयंसेवक", "सेवा सहयोग", "सामाजिक अभियान"]);
-  set("#volunteer form button", english ? "Submit Your Interest" : "अपनी रुचि दर्ज करें");
-  set("#consentText", english
-    ? "I understand this is currently a demo form and my information will not be saved."
-    : "मैं समझता/समझती हूँ कि यह अभी डेमो फॉर्म है और मेरी जानकारी कहीं जमा नहीं होगी।");
-  set("#privacyNote", english
-    ? "Important: Until a database is connected, this form is for demonstration only. Please do not enter a real mobile number or private information."
-    : "महत्वपूर्ण: डेटाबेस जुड़ने तक यह फॉर्म केवल प्रदर्शन के लिए है। कृपया अभी वास्तविक मोबाइल नंबर या निजी जानकारी दर्ज न करें.");
-
-  const panel = document.querySelectorAll("section.green")[1];
-  if (panel) {
-    const h = panel.querySelector(".heading h2"), intro = panel.querySelector(".heading p"), ch = panel.querySelector(".card h3");
-    if (h) h.textContent = english ? "Transparency and Trust" : "पारदर्शिता और विश्वास";
-    if (intro) intro.textContent = english ? "Honesty and accountability are essential in every social initiative." : "हर सामाजिक पहल में ईमानदारी और जवाबदेही जरूरी है।";
-    if (ch) ch.textContent = english ? "Our Commitment" : "हमारी प्रतिबद्धता";
-    const ps = panel.querySelectorAll(".card p");
-    if (ps[0]) ps[0].textContent = english
-      ? "Information about actual activities and financial reports will be published only after foundation registration, banking arrangements and required permissions are completed."
-      : "फाउंडेशन के पंजीकरण, बैंक खाते, अधिकृत कार्यों और आवश्यक अनुमतियों की प्रक्रिया पूरी होने के बाद ही वास्तविक गतिविधियों और वित्तीय रिपोर्ट की जानकारी यहाँ प्रकाशित की जाएगी।";
-    if (ps[1]) ps[1].textContent = english
-      ? "We will not publish unverified donation, beneficiary or expense figures."
-      : "हम बिना प्रमाण के दान, लाभार्थियों या खर्च के आँकड़े प्रकाशित नहीं करेंगे।";
-    const notice = panel.querySelector(".notice");
-    if (notice) notice.innerHTML = english
-      ? "<strong>Important Notice:</strong> Until foundation registration and payment arrangements are completed, this website is for information only. Real donations are not being accepted. No claim is made about 80G tax benefits or foreign donations."
-      : "<strong>महत्वपूर्ण सूचना:</strong> फाउंडेशन का पंजीकरण और भुगतान व्यवस्था पूरी होने तक यह वेबसाइट जानकारी देने के लिए है। अभी इस वेबसाइट पर वास्तविक दान स्वीकार नहीं किया जा रहा है। 80G कर छूट या विदेशी दान की सुविधा का कोई दावा नहीं किया जा रहा है।";
-  }
-
-  set("#faq .heading h2", english ? "Frequently Asked Questions" : "अक्सर पूछे जाने वाले सवाल");
-  set("#faq .heading p", english ? "Important information before joining the foundation." : "फाउंडेशन से जुड़ने से पहले जरूरी जानकारी।");
-  const faqItems = document.querySelectorAll("#faq details");
-  const faqEnglish = [
-    ["Is the foundation registered?", "The registration process is not yet complete. Verified details will be updated after registration and required permissions."],
-    ["Can I donate now?", "No. The website is currently informational only. No real donations or payments are being accepted."],
-    ["How can I join as a volunteer?", "You can view the interest form. Until a database is connected, it is a demo and your information is not saved or sent."],
-    ["Are any service programs currently running?", "No ongoing program or beneficiary claim is being made on this website. Verified information will be added when available."]
-  ];
-  const faqHindi = [
-    ["क्या फाउंडेशन का पंजीकरण हो चुका है?", "पंजीकरण की प्रक्रिया अभी पूरी नहीं हुई है। पंजीकरण और आवश्यक अनुमतियाँ पूरी होने के बाद सही जानकारी यहाँ अपडेट की जाएगी।"],
-    ["क्या अभी दान दिया जा सकता है?", "नहीं। फिलहाल वेबसाइट केवल जानकारी के लिए है। अभी कोई वास्तविक दान या भुगतान स्वीकार नहीं किया जा रहा है।"],
-    ["मैं स्वयंसेवक के रूप में कैसे जुड़ सकता/सकती हूँ?", "आप रुचि फॉर्म देख सकते हैं। डेटाबेस जुड़ने तक यह डेमो है और आपकी जानकारी सेव या भेजी नहीं जाती।"],
-    ["क्या अभी कोई सेवा कार्यक्रम चल रहा है?", "इस वेबसाइट पर अभी किसी चल रहे कार्यक्रम या लाभार्थी का दावा नहीं किया जा रहा है। सत्यापित जानकारी उपलब्ध होने पर अपडेट की जाएगी।"]
-  ];
-  faqItems.forEach((item, i) => {
-    const pair = (english ? faqEnglish : faqHindi)[i];
-    if (pair) { const s = item.querySelector("summary"), p = item.querySelector("p"); if (s) s.textContent = pair[0]; if (p) p.textContent = pair[1]; }
-  });
-
-  set("#donateStepsTitle", english ? "Steps Before Donations Can Open" : "दान व्यवस्था शुरू करने के चरण");
-  set("#donateStepsIntro", english ? "Each stage must be verified before moving to the next." : "हर चरण की पुष्टि के बाद ही अगला कदम उठाया जाएगा।");
-  set("#donateStep1Title", english ? "1. Legal Registration" : "1. कानूनी पंजीकरण");
-  set("#donateStep1Text", english ? "Complete the appropriate legal structure and registration for the organisation." : "संस्था का सही कानूनी स्वरूप और पंजीकरण पूरा करना।");
-  set("#donateStep2Title", english ? "2. Bank and Permissions" : "2. बैंक और अनुमति");
-  set("#donateStep2Text", english ? "Arrange an organisation bank account and confirm applicable permissions." : "संस्था के नाम का बैंक खाता और लागू अनुमतियाँ सुनिश्चित करना।");
-  set("#donateStep3Title", english ? "3. Secure Payments" : "3. सुरक्षित भुगतान");
-  set("#donateStep3Text", english ? "Review an authorised payment provider, privacy safeguards and bookkeeping." : "अधिकृत भुगतान सेवा, गोपनीयता और हिसाब-किताब की जाँच करना।");
-  set("#donateStep4Title", english ? "4. Receipts and Reports" : "4. रसीद और रिपोर्ट");
-  set("#donateStep4Text", english ? "Set up numbered receipts and transparent reporting after verified payments." : "सत्यापित भुगतान के बाद क्रमांकित रसीद और पारदर्शी रिपोर्ट की व्यवस्था।");
-
-  set("#donateNav", english ? "Donation" : "दान व्यवस्था");
-  set("#donateTitle", english ? "Donations and Online Receipts" : "दान और ऑनलाइन रसीद");
-  set("#donateIntro", english ? "Preparing a transparent and responsible donation process." : "पारदर्शी और जिम्मेदार दान व्यवस्था की तैयारी।");
-  set("#donateStatusTitle", english ? "Donations are not open yet" : "दान अभी शुरू नहीं हुआ है");
-  set("#donateStatusText", english ? "No payments or donations will be accepted until legal registration, an organisation bank account and required permissions are in place." : "फाउंडेशन का कानूनी पंजीकरण, संस्था के नाम का बैंक खाता और आवश्यक अनुमतियाँ पूरी होने तक कोई भुगतान या दान स्वीकार नहीं किया जाएगा।");
-  set("#receiptTitle", english ? "Online Receipt — Sample" : "ऑनलाइन रसीद — नमूना");
-  set("#receiptText", english ? "Real receipts will be issued only after registration and an authorised receipt process are in place. No receipt or payment certificate is issued at this stage." : "पंजीकरण और अधिकृत रसीद व्यवस्था पूरी होने के बाद ही वास्तविक रसीद जारी होगी। अभी कोई रसीद या भुगतान प्रमाणपत्र जारी नहीं किया जाता।");
-  set("#receiptDemoLabel", english ? "DEMO — NOT A VALID RECEIPT" : "DEMO — मान्य रसीद नहीं");
-  set("#receiptDemoText", english ? "Mitti Ki Mahak Foundation | Donor: Sample | Amount: ₹0 | Receipt No.: Not issued" : "मिट्टी की महक फाउंडेशन | दानकर्ता: नमूना | राशि: ₹0 | रसीद संख्या: जारी नहीं");
-  set("#donateTransparencyTitle", english ? "Donation Records" : "दान का हिसाब");
-  set("#donateTransparencyText", english ? "Verified records of future donations and spending will be shared in line with applicable rules and donor privacy." : "भविष्य में प्राप्त दान और खर्च का सत्यापित रिकॉर्ड, लागू नियमों और दानदाताओं की गोपनीयता का ध्यान रखते हुए साझा किया जाएगा।");
-  set("#donateSafetyTitle", english ? "Important Notice:" : "जरूरी सूचना:");
-  set("#donateSafetyText", english ? "Please do not send money to any personal account or unofficial link at this stage. No 80G or tax deduction claim is being made." : "कृपया अभी किसी व्यक्तिगत खाते या अनौपचारिक लिंक पर पैसे न भेजें। 80G या टैक्स छूट का कोई दावा नहीं किया जा रहा है।");
-
-  set("#contact .heading h2", english ? "Contact Us" : "संपर्क करें");
-  set("#contact .heading p", english ? "Mitti Ki Mahak Foundation" : "मिट्टी की महक फाउंडेशन");
-  set("#contactOfficialTitle", english ? "Official Contact" : "आधिकारिक संपर्क");
-  set("#contactOfficialText", english
-    ? "The foundation's official email and secure contact channel will be published here once they are ready."
-    : "फाउंडेशन का आधिकारिक ईमेल और सुरक्षित संपर्क माध्यम तैयार होने पर यहाँ प्रकाशित किया जाएगा।");
-  set("#contactPrivacyText", english
-    ? "For now, no personal mobile number is being published."
-    : "फिलहाल व्यक्तिगत मोबाइल नंबर सार्वजनिक नहीं किया जा रहा है।");
-  set("#contactLocationText", english ? "Location: India" : "स्थान: भारत");
-  set("#helpdeskNav", english ? "Help Desk" : "सहायता केंद्र");
-  set("#helpdeskTitle", english ? "Contact and Grievance Help Desk" : "संपर्क और शिकायत सहायता केंद्र");
-  set("#helpdeskIntro", english ? "Your suggestions, questions and complaints matter. An official contact channel will be published here when ready." : "आपका सुझाव, सवाल या शिकायत हमारे लिए महत्वपूर्ण है। आधिकारिक संपर्क माध्यम तैयार होने पर यहाँ प्रकाशित किया जाएगा।");
-  set("#helpdeskStatusTitle", english ? "Help requests are not being accepted yet." : "अभी सहायता अनुरोध जमा नहीं हो रहे हैं।");
-  set("#helpdeskStatusText", english ? "This is an information section; no online complaint form is active. Do not share your mobile number, address, identity documents, passwords or bank details here or with unofficial contacts." : "यह जानकारी वाला सेक्शन है, कोई ऑनलाइन शिकायत फॉर्म अभी सक्रिय नहीं है। कृपया यहाँ या किसी अनौपचारिक व्यक्ति को अपना मोबाइल नंबर, पता, पहचान पत्र, पासवर्ड या बैंक जानकारी न भेजें।");
-  set("#helpdeskStepsTitle", english ? "Next Steps" : "आगे की प्रक्रिया");
-  set("#helpdeskStep1", english ? "The official email and responsible contact person will be verified." : "आधिकारिक ईमेल और जिम्मेदार संपर्क व्यक्ति की पुष्टि की जाएगी।");
-  set("#helpdeskStep2", english ? "A secure channel for suggestions and complaints will be prepared." : "सुझाव और शिकायतों के लिए सुरक्षित माध्यम बनाया जाएगा।");
-  set("#helpdeskStep3", english ? "Submitted information will be handled with privacy and appropriate consent." : "मिली जानकारी को गोपनीयता और उचित सहमति के साथ संभाला जाएगा।");
-
-
-
-
-  set("#profileTitle", english ? "Organisation Profile" : "संस्था का परिचय-पत्र");
-  set("#profileIntro", english ? "Mitti Ki Mahak Foundation — purpose, focus areas and current status." : "मिट्टी की महक फाउंडेशन — उद्देश्य, कार्यक्षेत्र और वर्तमान स्थिति।");
-  set("#profileNameTitle", english ? "Organisation name" : "संस्था का नाम");
-  set("#profileNameText", english ? "Mitti Ki Mahak Foundation (मिट्टी की महक फाउंडेशन)" : "मिट्टी की महक फाउंडेशन (Mitti Ki Mahak Foundation)");
-  set("#profileVisionTitle", english ? "Our vision" : "हमारी सोच");
-  set("#profileVisionText", english ? "To contribute positively to society through dignity, cooperation and humanity." : "सम्मान, सहयोग और इंसानियत के मूल्यों के साथ समाज में सकारात्मक योगदान देने की आकांक्षा।");
-  set("#profileFocusTitle", english ? "Proposed focus areas" : "प्रस्तावित कार्यक्षेत्र");
-  set("#profileFocusText", english ? "Education awareness, food support, health awareness and community participation. These are proposed future areas." : "शिक्षा जागरूकता, भोजन सहयोग, स्वास्थ्य जागरूकता और सामुदायिक सहभागिता। ये भविष्य के प्रस्तावित क्षेत्र हैं।");
-  set("#profileStatusTitle", english ? "Current organisational status" : "वर्तमान संस्थागत स्थिति");
-  set("#profileStatusText", english ? "This website represents an early-stage social-service initiative. It does not claim that legal registration or required permissions are complete, or that any service programme is active. Donations, payments and official memberships are not currently being accepted." : "यह एक प्रारंभिक सामाजिक सेवा पहल की वेबसाइट है। कानूनी पंजीकरण पूरा होने, आवश्यक अनुमतियाँ मिलने या कोई सेवा कार्यक्रम सक्रिय होने का दावा नहीं किया जा रहा है। अभी दान, भुगतान या आधिकारिक सदस्यता स्वीकार नहीं की जा रही है।");
-  set("#profileGovernanceTitle", english ? "Operations and accountability" : "संचालन और जवाबदेही");
-  set("#profileGovernanceText", english ? "Verified details about legal structure, responsible office-bearers, contact information and administrative processes will be published only after confirmation. No person's name or private contact will be published without consent." : "कानूनी स्वरूप, जिम्मेदार पदाधिकारियों, संपर्क विवरण और प्रशासनिक प्रक्रियाओं की पुष्टि होने के बाद ही सत्यापित जानकारी प्रकाशित की जाएगी। किसी व्यक्ति का नाम या निजी संपर्क बिना सहमति सार्वजनिक नहीं किया जाएगा।");
-  set("#profileNoteTitle", english ? "Important notice:" : "महत्वपूर्ण सूचना:");
-  set("#profileNoteText", english ? "This profile is preliminary information, not a registration certificate or proof of legal entity status." : "यह परिचय-पत्र प्रारंभिक जानकारी के लिए है, पंजीकरण प्रमाणपत्र या कानूनी संस्था होने का प्रमाण नहीं।");
-
-  set("#safetyTitle", english ? "Safety, Respect and Responsible Service" : "सुरक्षा, सम्मान और जिम्मेदार सेवा");
-  set("#safetyIntro", english ? "Every person's dignity, consent and safety come first." : "हर व्यक्ति की गरिमा, सहमति और सुरक्षा सबसे पहले है।");
-  set("#safety1Title", english ? "Respect and consent" : "सम्मान और सहमति");
-  set("#safety1Text", english ? "Clear permission must be obtained before publishing anyone's photo, story or private information. No one should be pressured to seek or provide assistance." : "किसी की फोटो, कहानी या निजी जानकारी प्रकाशित करने से पहले स्पष्ट अनुमति लेना जरूरी होगा। किसी पर सहायता लेने या देने का दबाव नहीं बनाया जाएगा।");
-  set("#safety2Title", english ? "Child safeguarding" : "बच्चों की सुरक्षा");
-  set("#safety2Text", english ? "The safety and dignity of children must come first in any future activity. Identifiable photos or information about children should not be shared without appropriate guardian consent and a safeguarding review." : "बच्चों से जुड़ी किसी गतिविधि में उनकी सुरक्षा और गरिमा प्राथमिक होगी। पहचान बताने वाली तस्वीर या जानकारी उचित अभिभावकीय सहमति और सुरक्षा समीक्षा के बिना साझा नहीं की जाएगी।");
-  set("#safety3Title", english ? "Accountability" : "जवाबदेही");
-  set("#safety3Text", english ? "Future activities should begin only with applicable rules, verified partners and clear responsibilities. A verified official contact channel for complaints or safety concerns will be provided when ready." : "भविष्य की गतिविधियाँ लागू नियमों, सत्यापित सहयोगियों और स्पष्ट जिम्मेदारियों के साथ ही शुरू की जाएँगी। शिकायत या सुरक्षा चिंता के लिए सत्यापित आधिकारिक संपर्क माध्यम उपलब्ध कराया जाएगा।");
-  set("#safetyNoticeTitle", english ? "Current status:" : "वर्तमान स्थिति:");
-  set("#safetyNoticeText", english ? "This is a proposed safeguarding commitment. No service programme or complaint process is active yet. Before operations begin, a responsible adult and qualified adviser should review this policy. In immediate danger, contact local emergency services." : "यह हमारी प्रस्तावित सुरक्षा प्रतिबद्धता है। अभी कोई सेवा कार्यक्रम या शिकायत व्यवस्था सक्रिय नहीं है। वास्तविक संचालन से पहले इस नीति की जिम्मेदार वयस्क और योग्य सलाहकार से समीक्षा कराई जाएगी। तत्काल खतरे में स्थानीय आपातकालीन सेवाओं से संपर्क करें।");
-
-  set("#privacyTitle", english ? "Privacy Policy" : "गोपनीयता नीति");
-  set("#privacyIntro", english ? "Protecting your personal information is important." : "आपकी निजी जानकारी की सुरक्षा महत्वपूर्ण है।");
-  set("#privacyWhatTitle", english ? "What information does this website collect?" : "यह वेबसाइट कौन-सी जानकारी लेती है?");
-  set("#privacyWhatText", english ? "This website is currently informational only. The volunteer interest form is a demo; information entered there is not saved or sent by the website. Please do not enter real names, mobile numbers, addresses, identity documents or other private information." : "यह वेबसाइट फिलहाल केवल जानकारी देती है। स्वयंसेवक रुचि फॉर्म डेमो है; उसमें भरी जानकारी वेबसाइट द्वारा सेव या भेजी नहीं जाती। कृपया उसमें वास्तविक नाम, मोबाइल नंबर, पता, पहचान पत्र या अन्य निजी जानकारी न डालें।");
-  set("#privacyUseTitle", english ? "Use of information and technical records" : "जानकारी का उपयोग और तकनीकी रिकॉर्ड");
-  set("#privacyUseText", english ? "No active online membership, grievance or donation form is currently operated on this website. The website hosting provider may process technical logs or limited data for security and operation, subject to that provider's policies." : "हम इस वेबसाइट पर अभी कोई सक्रिय ऑनलाइन सदस्यता, शिकायत या दान फॉर्म नहीं चला रहे हैं। वेबसाइट होस्टिंग सेवा सुरक्षा और संचालन के लिए तकनीकी लॉग या अन्य सीमित डेटा संसाधित कर सकती है; इसकी प्रक्रिया संबंधित होस्टिंग प्रदाता की नीतियों के अधीन है।");
-  set("#privacyShareTitle", english ? "Sharing and contact" : "साझाकरण और संपर्क");
-  set("#privacyShareText", english ? "We do not receive information through this website's demo form. Until an official contact channel is published, do not send private or financial information to unofficial individuals." : "हम इस वेबसाइट के डेमो फॉर्म से कोई जानकारी प्राप्त नहीं करते। आधिकारिक संपर्क माध्यम प्रकाशित होने तक किसी अनौपचारिक व्यक्ति को निजी या वित्तीय जानकारी न भेजें।");
-  set("#privacyUpdateTitle", english ? "Policy updates" : "नीति में बदलाव");
-  set("#privacyUpdateText", english ? "If real data collection or online services begin, this policy will be updated and the relevant information will be explained before use." : "यदि वेबसाइट पर वास्तविक डेटा संग्रह या ऑनलाइन सेवाएँ शुरू होती हैं, तो उपयोग से पहले इस नीति को अपडेट किया जाएगा और आवश्यक जानकारी स्पष्ट की जाएगी।");
-  set("#privacyDraftTitle", english ? "Important:" : "महत्वपूर्ण:");
-  set("#privacyDraftText", english ? "This is preliminary general information, not a final legal policy. Before any real service or data collection begins, have it reviewed by a responsible adult and a qualified legal adviser." : "यह प्रारंभिक सामान्य जानकारी है, अंतिम कानूनी नीति नहीं। किसी वास्तविक सेवा या डेटा संग्रह से पहले जिम्मेदार वयस्क और योग्य कानूनी सलाहकार से इसकी समीक्षा कराएँ।");
-  set("#termsTitle", english ? "Website Terms of Use" : "वेबसाइट उपयोग की शर्तें");
-  set("#termsIntro", english ? "Please keep the following points in mind while using this website." : "इस वेबसाइट का उपयोग करते समय कृपया नीचे दी गई बातों का ध्यान रखें।");
-  set("#termsInfoTitle", english ? "For information only" : "केवल जानकारी के लिए");
-  set("#termsInfoText", english ? "Content on this website describes general information and future plans. It is not a guarantee of any service, assistance, membership or benefit." : "वेबसाइट पर दी गई सामग्री सामान्य जानकारी और भविष्य की योजनाओं का परिचय है। इसे किसी सेवा, सहायता, सदस्यता या लाभ की गारंटी न समझें।");
-  set("#termsStatusTitle", english ? "Current status" : "वर्तमान स्थिति");
-  set("#termsStatusText", english ? "No claim is made that foundation registration, required permissions or operational arrangements are complete. Donations, payments, official memberships and grievance applications are not currently being accepted." : "फाउंडेशन का पंजीकरण पूरा होने, आवश्यक अनुमतियाँ मिलने और व्यवस्थाएँ तैयार होने का दावा नहीं किया जा रहा है। अभी दान, भुगतान, आधिकारिक सदस्यता या शिकायत आवेदन स्वीकार नहीं किए जा रहे हैं।");
-  set("#termsConductTitle", english ? "Responsible use" : "उचित उपयोग");
-  set("#termsConductText", english ? "Use this website lawfully and respectfully. Do not share another person's private information without permission, and do not trust unofficial payment requests." : "वेबसाइट का उपयोग कानूनसम्मत और सम्मानजनक तरीके से करें। किसी अन्य व्यक्ति की निजी जानकारी उसकी अनुमति के बिना साझा न करें और किसी अनौपचारिक भुगतान अनुरोध पर भरोसा न करें।");
-  set("#termsChangesTitle", english ? "Updates" : "अपडेट");
-  set("#termsChangesText", english ? "Website information and these terms may change over time. Important updates will be published on this website." : "वेबसाइट की जानकारी और ये शर्तें समय-समय पर बदली जा सकती हैं। किसी महत्वपूर्ण बदलाव के बाद नया संस्करण इसी वेबसाइट पर प्रकाशित किया जाएगा।");
-  set("#termsDraftTitle", english ? "Notice:" : "सूचना:");
-  set("#termsDraftText", english ? "These are preliminary website terms, not legal advice or formal terms of a registered organisation. Appropriate review is needed before actual operations begin." : "ये प्रारंभिक वेबसाइट शर्तें हैं, कानूनी सलाह या किसी पंजीकृत संस्था की औपचारिक शर्तें नहीं। वास्तविक संचालन शुरू करने से पहले उचित समीक्षा आवश्यक है।");
-
-  set("#profileLink", english ? "Organisation Profile" : "संस्था का परिचय");
-  set("#safetyLink", english ? "Safety Policy" : "सुरक्षा नीति");
-  set("#privacyLink", english ? "Privacy Policy" : "गोपनीयता नीति");
-  set("#termsLink", english ? "Terms of Use" : "उपयोग की शर्तें");
-  set("footer h2", english ? "🌱 Mitti Ki Mahak Foundation" : "🌱 मिट्टी की महक फाउंडेशन");
-  many("footer p", english
-    ? ["The fragrance of humanity, a promise of service.", "", "All rights reserved."]
-    : ["इंसानियत की खुशबू, सेवा का संकल्प।", "", "सभी अधिकार सुरक्षित।"]);
-  document.documentElement.lang = english ? "en" : "hi";
-}
+let english=false;
+const langBtn=document.getElementById('langBtn');
+function setLanguage(toEnglish){english=toEnglish;document.documentElement.lang=english?'en':'hi';document.querySelectorAll('[data-hi][data-en]').forEach(el=>{el.innerHTML=english?el.dataset.en:el.dataset.hi});langBtn.textContent=english?'हिंदी':'English';document.getElementById('menuBtn').textContent=english?'Menu ☰':'मेन्यू ☰';}
+langBtn.addEventListener('click',()=>setLanguage(!english));
+const menuBtn=document.getElementById('menuBtn'), nav=document.getElementById('mainNav');
+menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
 </script>
-
-</body>
-</html>
+</body></html>
