@@ -80,6 +80,7 @@ footer a{color:white}
 <a href="#membership" id="membershipNav">सदस्यता</a>
 <a href="#goals">उद्देश्य और योजनाएँ</a>
 <a href="#gallery">गैलरी और रिपोर्ट</a>
+<a href="#transparency" id="transparencyNav">पारदर्शिता</a>
 <a href="#work">हमारे कार्य</a>
 <a href="#donate" id="donateNav">दान व्यवस्था</a>
 <a href="#volunteer">जुड़ें</a>
@@ -161,6 +162,22 @@ footer a{color:white}
 <div class="card"><div class="emoji">🌍</div><h3 id="goal3Title">जिम्मेदार विस्तार</h3><p id="goal3Text">उचित पंजीकरण, आवश्यक अनुमतियों और सक्षम टीम के बाद ही गतिविधियों को चरणबद्ध तरीके से आगे बढ़ाना।</p></div>
 </div>
 <div class="notice" style="max-width:900px;margin:24px auto 0"><strong id="roadmapLabel">आगे की राह:</strong> <span id="roadmapText">पहले कानूनी और प्रशासनिक तैयारी, फिर स्थानीय जरूरतों का आकलन, उसके बाद उपलब्ध संसाधनों के अनुसार छोटी और सत्यापित सेवा पहल। ये भविष्य की योजनाएँ हैं, अभी चल रहे कार्यक्रम नहीं।</span></div>
+</div>
+</section>
+
+
+<section id="transparency">
+<div class="container">
+<div class="heading">
+<h2 id="transparencyTitle">पारदर्शिता और वार्षिक रिपोर्ट</h2>
+<p id="transparencyIntro">विश्वास का आधार सही जानकारी, जवाबदेही और सत्यापित रिकॉर्ड हैं।</p>
+</div>
+<div class="cards">
+<div class="card"><div class="emoji">📑</div><h3 id="transparencyAnnualTitle">वार्षिक रिपोर्ट</h3><p id="transparencyAnnualText">संस्था की गतिविधियाँ शुरू होने और सत्यापित रिकॉर्ड उपलब्ध होने के बाद ही वार्षिक रिपोर्ट यहाँ प्रकाशित की जाएगी।</p></div>
+<div class="card"><div class="emoji">💰</div><h3 id="transparencyFinanceTitle">आय-व्यय विवरण</h3><p id="transparencyFinanceText">लागू नियमों के अनुसार अधिकृत वित्तीय रिकॉर्ड तैयार होने पर ही सही आय-व्यय विवरण साझा किया जाएगा। अभी कोई दान स्वीकार नहीं किया जा रहा है।</p></div>
+<div class="card"><div class="emoji">🛡️</div><h3 id="transparencyAuditTitle">जाँच और जवाबदेही</h3><p id="transparencyAuditText">जहाँ आवश्यक होगा, संबंधित रिकॉर्ड और रिपोर्ट उचित समीक्षा के बाद साझा किए जाएँगे। किसी अप्रमाणित आँकड़े या उपलब्धि का दावा नहीं किया जाएगा।</p></div>
+</div>
+<div class="notice" style="max-width:900px;margin:24px auto 0"><strong id="transparencyNoticeTitle">वर्तमान स्थिति:</strong> <span id="transparencyNoticeText">यह सेक्शन भविष्य की रिपोर्टिंग व्यवस्था के लिए है। अभी कोई वार्षिक रिपोर्ट, ऑडिट या वित्तीय आँकड़ा उपलब्ध होने का दावा नहीं है।</span></div>
 </div>
 </section>
 
@@ -447,6 +464,18 @@ function toggleLanguage() {
   set("#goal3Text", english ? "Expanding activities step by step only after proper registration, required permissions and a capable team are in place." : "उचित पंजीकरण, आवश्यक अनुमतियों और सक्षम टीम के बाद ही गतिविधियों को चरणबद्ध तरीके से आगे बढ़ाना।");
   set("#roadmapLabel", english ? "The Road Ahead:" : "आगे की राह:");
   set("#roadmapText", english ? "First, legal and administrative preparation; then assessment of local needs; and only then small, verified service initiatives based on available resources. These are future plans, not ongoing programs." : "पहले कानूनी और प्रशासनिक तैयारी, फिर स्थानीय जरूरतों का आकलन, उसके बाद उपलब्ध संसाधनों के अनुसार छोटी और सत्यापित सेवा पहल। ये भविष्य की योजनाएँ हैं, अभी चल रहे कार्यक्रम नहीं।");
+
+  set("#transparencyNav", english ? "Transparency" : "पारदर्शिता");
+  set("#transparencyTitle", english ? "Transparency and Annual Reports" : "पारदर्शिता और वार्षिक रिपोर्ट");
+  set("#transparencyIntro", english ? "Trust is built on accurate information, accountability and verified records." : "विश्वास का आधार सही जानकारी, जवाबदेही और सत्यापित रिकॉर्ड हैं।");
+  set("#transparencyAnnualTitle", english ? "Annual Reports" : "वार्षिक रिपोर्ट");
+  set("#transparencyAnnualText", english ? "Annual reports will be published here only after activities begin and verified records are available." : "संस्था की गतिविधियाँ शुरू होने और सत्यापित रिकॉर्ड उपलब्ध होने के बाद ही वार्षिक रिपोर्ट यहाँ प्रकाशित की जाएगी।");
+  set("#transparencyFinanceTitle", english ? "Income and Expenditure" : "आय-व्यय विवरण");
+  set("#transparencyFinanceText", english ? "Accurate financial statements will be shared only when authorised records are prepared under applicable rules. No donations are being accepted at present." : "लागू नियमों के अनुसार अधिकृत वित्तीय रिकॉर्ड तैयार होने पर ही सही आय-व्यय विवरण साझा किया जाएगा। अभी कोई दान स्वीकार नहीं किया जा रहा है।");
+  set("#transparencyAuditTitle", english ? "Review and Accountability" : "जाँच और जवाबदेही");
+  set("#transparencyAuditText", english ? "Relevant records and reports will be shared after appropriate review where required. No unverified figures or achievements will be claimed." : "जहाँ आवश्यक होगा, संबंधित रिकॉर्ड और रिपोर्ट उचित समीक्षा के बाद साझा किए जाएँगे। किसी अप्रमाणित आँकड़े या उपलब्धि का दावा नहीं किया जाएगा।");
+  set("#transparencyNoticeTitle", english ? "Current Status:" : "वर्तमान स्थिति:");
+  set("#transparencyNoticeText", english ? "This section is for future reporting. No annual report, audit or financial figures are currently claimed to be available." : "यह सेक्शन भविष्य की रिपोर्टिंग व्यवस्था के लिए है। अभी कोई वार्षिक रिपोर्ट, ऑडिट या वित्तीय आँकड़ा उपलब्ध होने का दावा नहीं है।");
 
   set("#galleryTitle", english ? "Photo Gallery and Activity Reports" : "फोटो गैलरी और गतिविधियों की रिपोर्ट");
   set("#galleryIntro", english ? "We will share information only about real and verified activities." : "हम केवल वास्तविक और सत्यापित गतिविधियों की जानकारी साझा करेंगे।");
