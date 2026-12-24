@@ -212,8 +212,94 @@ function volunteerSubmit(event){
  '<div class="notice">यह डेमो फॉर्म है। आपकी जानकारी कहीं भेजी या सेव नहीं हुई है। वास्तविक फॉर्म जल्द उपलब्ध होगा।</div>';
 }
 
-let english=false;
-function toggleLanguage(){
+
+let english = false;
+
+function toggleLanguage() {
+  english = !english;
+
+  const translations = {
+    ".logo span": ["इंसानियत की खुशबू, सेवा का संकल्प", "The fragrance of humanity, a commitment to service"],
+    "nav a:nth-child(1)": ["होम", "Home"],
+    "nav a:nth-child(2)": ["हमारे बारे में", "About Us"],
+    "nav a:nth-child(3)": ["हमारे कार्य", "Our Work"],
+    "nav a:nth-child(4)": ["जुड़ें", "Join Us"],
+    "nav a:nth-child(5)": ["संपर्क", "Contact"],
+    ".hero h1": ["इंसानियत की खुशबू,<br>सेवा का संकल्प", "The fragrance of humanity,<br>A promise of service"],
+    ".hero p": ["एक बेहतर समाज बनाने की छोटी-सी पहल। हमारा उद्देश्य जरूरतमंद लोगों तक शिक्षा, भोजन और स्वास्थ्य सहायता के अवसर पहुँचाना है।", "A small initiative to build a better society. Our goal is to connect people in need with education, food and healthcare support."],
+    ".hero .btn-white": ["हमारे बारे में जानें", "Learn About Us"],
+    ".hero .btn-outline": ["हमसे जुड़ें", "Join Us"],
+    "#about h2": ["हमारा परिचय", "About Our Foundation"],
+    "#about p:nth-of-type(1)": ["मिट्टी की महक फाउंडेशन एक समाज सेवा की पहल है। हमारा सपना है कि हर जरूरतमंद व्यक्ति को सम्मान, सहयोग और आगे बढ़ने का अवसर मिले।", "Mitti Ki Mahak Foundation is a social service initiative. Our dream is to give every person in need dignity, support and opportunities to grow."],
+    "#about p:nth-of-type(2)": ["हम शिक्षा, भोजन, स्वास्थ्य जागरूकता और सामाजिक सहयोग जैसे क्षेत्रों में सकारात्मक बदलाव लाने का संकल्प रखते हैं।", "We are committed to bringing positive change through education, food, health awareness and community support."],
+    "#work .heading h2": ["हमारे सेवा क्षेत्र", "Our Areas of Service"],
+    "#work .heading p": ["छोटे प्रयासों से बड़े बदलाव की ओर।", "Small efforts towards big changes."],
+    "#work .card:nth-child(1) h3": ["शिक्षा सहायता", "Education Support"],
+    "#work .card:nth-child(1) p": ["बच्चों की शिक्षा के प्रति जागरूकता और जरूरतमंद विद्यार्थियों को सहयोग देने की पहल।", "Promoting education awareness and supporting students in need."],
+    "#work .card:nth-child(2) h3": ["भोजन सेवा", "Food Service"],
+    "#work .card:nth-child(2) p": ["जरूरतमंद परिवारों तक भोजन और राशन सहायता पहुँचाने का प्रयास।", "An effort to provide food and ration support to families in need."],
+    "#work .card:nth-child(3) h3": ["स्वास्थ्य जागरूकता", "Health Awareness"],
+    "#work .card:nth-child(3) p": ["स्वास्थ्य संबंधी जानकारी, जागरूकता और जरूरतमंदों को उचित सहायता से जोड़ना।", "Sharing health information and connecting people with appropriate support."],
+    ".mission h2": ["हमारा संकल्प", "Our Commitment"],
+    ".mission > .container > p": ["हम ऐसा समाज बनाना चाहते हैं जहाँ कोई भी व्यक्ति अकेला महसूस न करे। सेवा, सहयोग और इंसानियत ही हमारी सबसे बड़ी पहचान हो।", "We want to build a society where no one feels alone. Service, support and humanity are our greatest values."],
+    ".step:nth-child(1) h3": ["❤️ सेवा", "❤️ Service"],
+    ".step:nth-child(1) p": ["जरूरतमंदों की मदद करना।", "Helping people in need."],
+    ".step:nth-child(2) h3": ["🤝 सहयोग", "🤝 Cooperation"],
+    ".step:nth-child(2) p": ["लोगों को अच्छे कार्यों से जोड़ना।", "Bringing people together for good work."],
+    ".step:nth-child(3) h3": ["🌱 बदलाव", "🌱 Change"],
+    ".step:nth-child(3) p": ["समाज में सकारात्मक बदलाव लाना।", "Creating positive change in society."],
+    "#volunteer .heading h2": ["हमसे जुड़ें", "Join Us"],
+    "#volunteer .heading p": ["आपका समय और सहयोग समाज के लिए उपयोगी हो सकता है।", "Your time and support can make a difference in society."],
+    "#volunteer label:nth-of-type(1)": ["आपका नाम", "Your Name"],
+    "#volunteer label:nth-of-type(2)": ["मोबाइल नंबर", "Mobile Number"],
+    "#volunteer label:nth-of-type(3)": ["आपका शहर", "Your City"],
+    "#volunteer label:nth-of-type(4)": ["आप कैसे जुड़ना चाहते हैं?", "How would you like to participate?"],
+    "#volunteer form button": ["अपनी रुचि दर्ज करें", "Submit Your Interest"],
+    "#volunteer .formbox > p": ["यह अभी केवल डेमो फॉर्म है। जानकारी किसी सर्वर पर जमा नहीं होती।", "This is currently a demo form. Your information is not stored on a server."],
+    ".green .heading h2": ["पारदर्शिता और विश्वास", "Transparency and Trust"],
+    ".green .heading p": ["हर सामाजिक पहल में ईमानदारी और जवाबदेही जरूरी है।", "Honesty and accountability are essential in every social initiative."],
+    ".green .card h3": ["हमारी प्रतिबद्धता", "Our Commitment"],
+    ".green .card p:nth-of-type(1)": ["फाउंडेशन के पंजीकरण, बैंक खाते, अधिकृत कार्यों और आवश्यक अनुमतियों की प्रक्रिया पूरी होने के बाद ही वास्तविक गतिविधियों और वित्तीय रिपोर्ट की जानकारी यहाँ प्रकाशित की जाएगी।", "Information about actual activities and financial reports will be published here only after foundation registration, banking arrangements and required permissions are completed."],
+    ".green .card p:nth-of-type(2)": ["हम बिना प्रमाण के दान, लाभार्थियों या खर्च के आँकड़े प्रकाशित नहीं करेंगे।", "We will not publish unverified donation, beneficiary or expense figures."],
+    ".notice": ["<strong>महत्वपूर्ण सूचना:</strong> फाउंडेशन का पंजीकरण और भुगतान व्यवस्था पूरी होने तक यह वेबसाइट जानकारी देने के लिए है। अभी इस वेबसाइट पर वास्तविक दान स्वीकार नहीं किया जा रहा है। 80G कर छूट या विदेशी दान की सुविधा का कोई दावा नहीं किया जा रहा है।", "<strong>Important Notice:</strong> Until foundation registration and payment arrangements are completed, this website is for information only. Real donations are not being accepted here. No claim is made about 80G tax benefits or foreign donations."],
+    "#contact .heading h2": ["संपर्क करें", "Contact Us"],
+    "#contact .heading p": ["मिट्टी की महक फाउंडेशन", "Mitti Ki Mahak Foundation"],
+    "#contact p:nth-of-type(1)": ["ईमेल: संपर्क विवरण जल्द अपडेट किया जाएगा।", "Email: Contact details will be updated soon."],
+    "#contact p:nth-of-type(2)": ["स्थान: भारत", "Location: India"],
+    "#contact p:nth-of-type(3)": ["वेबसाइट: Mitti Ki Mahak Foundation", "Website: Mitti Ki Mahak Foundation"],
+    "footer h2": ["🌱 मिट्टी की महक फाउंडेशन", "🌱 Mitti Ki Mahak Foundation"],
+    "footer p:nth-of-type(1)": ["इंसानियत की खुशबू, सेवा का संकल्प।", "The fragrance of humanity, a promise of service."],
+    "footer p:nth-of-type(3)": ["सभी अधिकार सुरक्षित।", "All rights reserved."]
+  };
+
+  for (const selector in translations) {
+    const element = document.querySelector(selector);
+    if (element) element.innerHTML = translations[selector][english ? 1 : 0];
+  }
+
+  const button = document.querySelector(".lang");
+  button.textContent = english ? "हिंदी" : "English";
+  document.documentElement.lang = english ? "en" : "hi";
+
+  const inputs = [
+    ["#vname", "अपना नाम लिखें", "Enter your name"],
+    ["#vphone", "मोबाइल नंबर लिखें", "Enter mobile number"],
+    ["#vcity", "शहर या गाँव का नाम", "Enter city or village"]
+  ];
+
+  inputs.forEach(([id, hi, en]) => {
+    document.querySelector(id).placeholder = english ? en : hi;
+  });
+
+  const options = document.querySelectorAll("#vtype option");
+  const hindiOptions = ["स्वयंसेवक", "सेवा सहयोग", "सामाजिक अभियान"];
+  const englishOptions = ["Volunteer", "Service Support", "Social Campaign"];
+
+  options.forEach((option, i) => {
+    option.textContent = english ? englishOptions[i] : hindiOptions[i];
+  });
+}
+
  english=!english;
  document.querySelector(".lang").textContent=english?"हिंदी":"English";
  document.getElementById("heroTitle").innerHTML=english?"The fragrance of humanity,<br>A promise of service":"इंसानियत की खुशबू,<br>सेवा का संकल्प";
