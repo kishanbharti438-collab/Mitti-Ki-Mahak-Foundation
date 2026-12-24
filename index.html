@@ -158,10 +158,14 @@ footer a{color:white}
 <option>सेवा सहयोग</option>
 <option>सामाजिक अभियान</option>
 </select>
+<label style="display:flex;align-items:flex-start;gap:9px;font-weight:normal;margin:5px 0 15px">
+<input type="checkbox" id="vconsent" required style="width:auto;margin:4px 0 0">
+<span id="consentText">मैं समझता/समझती हूँ कि यह अभी डेमो फॉर्म है और मेरी जानकारी कहीं जमा नहीं होगी।</span>
+</label>
 <button type="submit">अपनी रुचि दर्ज करें</button>
 </form>
 <div id="formMessage"></div>
-<p style="font-size:12px;color:#777;margin-top:12px">यह अभी केवल डेमो फॉर्म है। जानकारी किसी सर्वर पर जमा नहीं होती।</p>
+<p style="font-size:12px;color:#777;margin-top:12px" id="privacyNote">महत्वपूर्ण: डेटाबेस जुड़ने तक यह फॉर्म केवल प्रदर्शन के लिए है। कृपया अभी वास्तविक मोबाइल नंबर या निजी जानकारी दर्ज न करें।</p>
 </div>
 </div>
 </section>
@@ -305,7 +309,12 @@ function toggleLanguage() {
   inputs.forEach(([id, hi, en]) => { const el = document.querySelector(id); if (el) el.placeholder = english ? en : hi; });
   many("#vtype option", english ? ["Volunteer", "Service Support", "Social Campaign"] : ["स्वयंसेवक", "सेवा सहयोग", "सामाजिक अभियान"]);
   set("#volunteer form button", english ? "Submit Your Interest" : "अपनी रुचि दर्ज करें");
-  set(".formbox > p", english ? "This is a demo form. Information is not stored on a server." : "यह अभी केवल डेमो फॉर्म है। जानकारी किसी सर्वर पर जमा नहीं होती।");
+  set("#consentText", english
+    ? "I understand this is currently a demo form and my information will not be saved."
+    : "मैं समझता/समझती हूँ कि यह अभी डेमो फॉर्म है और मेरी जानकारी कहीं जमा नहीं होगी।");
+  set("#privacyNote", english
+    ? "Important: Until a database is connected, this form is for demonstration only. Please do not enter a real mobile number or private information."
+    : "महत्वपूर्ण: डेटाबेस जुड़ने तक यह फॉर्म केवल प्रदर्शन के लिए है। कृपया अभी वास्तविक मोबाइल नंबर या निजी जानकारी दर्ज न करें.");
 
   const panel = document.querySelectorAll("section.green")[1];
   if (panel) {
