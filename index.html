@@ -80,6 +80,7 @@ footer a{color:white}
 <a href="#goals">उद्देश्य और योजनाएँ</a>
 <a href="#gallery">गैलरी और रिपोर्ट</a>
 <a href="#work">हमारे कार्य</a>
+<a href="#donate" id="donateNav">दान व्यवस्था</a>
 <a href="#volunteer">जुड़ें</a>
 <a href="#faq">सवाल-जवाब</a>
 <a href="#contact">संपर्क</a>
@@ -195,6 +196,38 @@ footer a{color:white}
 <div class="step"><h3>❤️ सेवा</h3><p>जरूरतमंदों की मदद करना।</p></div>
 <div class="step"><h3>🤝 सहयोग</h3><p>लोगों को अच्छे कार्यों से जोड़ना।</p></div>
 <div class="step"><h3>🌱 बदलाव</h3><p>समाज में सकारात्मक बदलाव लाना।</p></div>
+</div>
+</div>
+</section>
+
+
+<section id="donate" class="green">
+<div class="container">
+<div class="heading">
+<h2 id="donateTitle">दान और ऑनलाइन रसीद</h2>
+<p id="donateIntro">पारदर्शी और जिम्मेदार दान व्यवस्था की तैयारी।</p>
+</div>
+<div class="cards">
+<div class="card">
+<div class="emoji">🤝</div>
+<h3 id="donateStatusTitle">दान अभी शुरू नहीं हुआ है</h3>
+<p id="donateStatusText">फाउंडेशन का कानूनी पंजीकरण, संस्था के नाम का बैंक खाता और आवश्यक अनुमतियाँ पूरी होने तक कोई भुगतान या दान स्वीकार नहीं किया जाएगा।</p>
+</div>
+<div class="card">
+<div class="emoji">🧾</div>
+<h3 id="receiptTitle">ऑनलाइन रसीद — नमूना</h3>
+<p id="receiptText">पंजीकरण और अधिकृत रसीद व्यवस्था पूरी होने के बाद ही वास्तविक रसीद जारी होगी। अभी कोई रसीद या भुगतान प्रमाणपत्र जारी नहीं किया जाता।</p>
+<div class="notice" style="margin-top:14px"><strong id="receiptDemoLabel">DEMO — मान्य रसीद नहीं</strong><p id="receiptDemoText">मिट्टी की महक फाउंडेशन | दानकर्ता: नमूना | राशि: ₹0 | रसीद संख्या: जारी नहीं</p></div>
+</div>
+<div class="card">
+<div class="emoji">📊</div>
+<h3 id="donateTransparencyTitle">दान का हिसाब</h3>
+<p id="donateTransparencyText">भविष्य में प्राप्त दान और खर्च का सत्यापित रिकॉर्ड, लागू नियमों और दानदाताओं की गोपनीयता का ध्यान रखते हुए साझा किया जाएगा।</p>
+</div>
+</div>
+<div class="notice" style="max-width:900px;margin:24px auto 0">
+<strong id="donateSafetyTitle">जरूरी सूचना:</strong>
+<span id="donateSafetyText">कृपया अभी किसी व्यक्तिगत खाते या अनौपचारिक लिंक पर पैसे न भेजें। 80G या टैक्स छूट का कोई दावा नहीं किया जा रहा है।</span>
 </div>
 </div>
 </section>
@@ -471,6 +504,20 @@ function toggleLanguage() {
     const pair = (english ? faqEnglish : faqHindi)[i];
     if (pair) { const s = item.querySelector("summary"), p = item.querySelector("p"); if (s) s.textContent = pair[0]; if (p) p.textContent = pair[1]; }
   });
+
+  set("#donateNav", english ? "Donation" : "दान व्यवस्था");
+  set("#donateTitle", english ? "Donations and Online Receipts" : "दान और ऑनलाइन रसीद");
+  set("#donateIntro", english ? "Preparing a transparent and responsible donation process." : "पारदर्शी और जिम्मेदार दान व्यवस्था की तैयारी।");
+  set("#donateStatusTitle", english ? "Donations are not open yet" : "दान अभी शुरू नहीं हुआ है");
+  set("#donateStatusText", english ? "No payments or donations will be accepted until legal registration, an organisation bank account and required permissions are in place." : "फाउंडेशन का कानूनी पंजीकरण, संस्था के नाम का बैंक खाता और आवश्यक अनुमतियाँ पूरी होने तक कोई भुगतान या दान स्वीकार नहीं किया जाएगा।");
+  set("#receiptTitle", english ? "Online Receipt — Sample" : "ऑनलाइन रसीद — नमूना");
+  set("#receiptText", english ? "Real receipts will be issued only after registration and an authorised receipt process are in place. No receipt or payment certificate is issued at this stage." : "पंजीकरण और अधिकृत रसीद व्यवस्था पूरी होने के बाद ही वास्तविक रसीद जारी होगी। अभी कोई रसीद या भुगतान प्रमाणपत्र जारी नहीं किया जाता।");
+  set("#receiptDemoLabel", english ? "DEMO — NOT A VALID RECEIPT" : "DEMO — मान्य रसीद नहीं");
+  set("#receiptDemoText", english ? "Mitti Ki Mahak Foundation | Donor: Sample | Amount: ₹0 | Receipt No.: Not issued" : "मिट्टी की महक फाउंडेशन | दानकर्ता: नमूना | राशि: ₹0 | रसीद संख्या: जारी नहीं");
+  set("#donateTransparencyTitle", english ? "Donation Records" : "दान का हिसाब");
+  set("#donateTransparencyText", english ? "Verified records of future donations and spending will be shared in line with applicable rules and donor privacy." : "भविष्य में प्राप्त दान और खर्च का सत्यापित रिकॉर्ड, लागू नियमों और दानदाताओं की गोपनीयता का ध्यान रखते हुए साझा किया जाएगा।");
+  set("#donateSafetyTitle", english ? "Important Notice:" : "जरूरी सूचना:");
+  set("#donateSafetyText", english ? "Please do not send money to any personal account or unofficial link at this stage. No 80G or tax deduction claim is being made." : "कृपया अभी किसी व्यक्तिगत खाते या अनौपचारिक लिंक पर पैसे न भेजें। 80G या टैक्स छूट का कोई दावा नहीं किया जा रहा है।");
 
   set("#contact .heading h2", english ? "Contact Us" : "संपर्क करें");
   set("#contact .heading p", english ? "Mitti Ki Mahak Foundation" : "मिट्टी की महक फाउंडेशन");
